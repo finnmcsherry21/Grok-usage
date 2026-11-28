@@ -1,0 +1,4048 @@
+{
+ "generated_at": "2026-11-28T16:29:29-05:00",
+ "timezone": "America/New_York",
+ "coverage": {
+  "first_timestamped_turn_et": "2026-11-17T14:41:00",
+  "last_timestamped_turn_et": "2026-11-28T16:19:00",
+  "days_with_activity": [
+   "2026-11-17",
+   "2026-11-18",
+   "2026-11-19",
+   "2026-11-20",
+   "2026-11-21",
+   "2026-11-22",
+   "2026-11-23",
+   "2026-11-24",
+   "2026-11-25",
+   "2026-11-26",
+   "2026-11-27",
+   "2026-11-28"
+  ],
+  "agents_counted": [
+   "The Wolf",
+   "Starlinker",
+   "Top G",
+   "Santa",
+   "JAWS LUVR",
+   "Travel Agent",
+   "Sports Bot",
+   "206 Tracker",
+   "Mechatronics"
+  ],
+  "agents_counted_n": 9,
+  "agents_unavailable": [
+   {
+    "agent": "4chan",
+    "reason": "the collector runs inside 4chan, so its own transcript is not readable from the collector (reported by transcript tool as no record); only its subscription usage share is available"
+   },
+   {
+    "agent": "deleted bots / group chats / other people's bots",
+    "reason": "not listed as teammates and not readable; reported only as a 2% share of 30-day usage"
+   }
+  ],
+  "unit_definitions": {
+   "message": "a user or assistant text message visible to SearchTranscripts (tool calls and reasoning excluded)",
+   "turn": "one wake-up of an agent = one user-role entry in its transcript (user message, bot-to-bot message, routine-run notice, background-task completion, or system prompt)",
+   "session": "not exposed by the available tools; an agent has one continuous transcript, so agents are counted instead of sessions"
+  }
+ },
+ "per_agent_totals": {
+  "The Wolf": {
+   "messages_searchtranscripts": 236,
+   "turns_readtranscript": 644,
+   "turns_by_type": {
+    "system": 12,
+    "user_direct": 36,
+    "background_task": 78,
+    "routine_run": 500,
+    "bot_to_bot": 18
+   },
+   "routine_runs_by_routine": {
+    "social signal scan": 51,
+    "trading bot keepalive": 447,
+    "strategy lab health check": 2
+   }
+  },
+  "Starlinker": {
+   "messages_searchtranscripts": 171,
+   "turns_readtranscript": 61,
+   "turns_by_type": {
+    "system": 10,
+    "user_direct": 17,
+    "background_task": 25,
+    "bot_to_bot": 9
+   },
+   "routine_runs_by_routine": {}
+  },
+  "Top G": {
+   "messages_searchtranscripts": 165,
+   "turns_readtranscript": 129,
+   "turns_by_type": {
+    "system": 10,
+    "user_direct": 22,
+    "bot_to_bot": 62,
+    "background_task": 25,
+    "routine_run": 10
+   },
+   "routine_runs_by_routine": {
+    "engineering sprint runner": 10
+   }
+  },
+  "Santa": {
+   "messages_searchtranscripts": 124,
+   "turns_readtranscript": 53,
+   "turns_by_type": {
+    "system": 8,
+    "user_direct": 29,
+    "background_task": 13,
+    "bot_to_bot": 3
+   },
+   "routine_runs_by_routine": {}
+  },
+  "JAWS LUVR": {
+   "messages_searchtranscripts": 88,
+   "turns_readtranscript": 43,
+   "turns_by_type": {
+    "system": 6,
+    "user_direct": 27,
+    "background_task": 8,
+    "bot_to_bot": 2
+   },
+   "routine_runs_by_routine": {}
+  },
+  "Travel Agent": {
+   "messages_searchtranscripts": 68,
+   "turns_readtranscript": 36,
+   "turns_by_type": {
+    "system": 7,
+    "user_direct": 19,
+    "background_task": 7,
+    "routine_run": 1,
+    "bot_to_bot": 2
+   },
+   "routine_runs_by_routine": {
+    "local news watch": 1
+   }
+  },
+  "Sports Bot": {
+   "messages_searchtranscripts": 28,
+   "turns_readtranscript": 16,
+   "turns_by_type": {
+    "system": 3,
+    "user_direct": 6,
+    "background_task": 5,
+    "bot_to_bot": 2
+   },
+   "routine_runs_by_routine": {}
+  },
+  "206 Tracker": {
+   "messages_searchtranscripts": 18,
+   "turns_readtranscript": 11,
+   "turns_by_type": {
+    "system": 3,
+    "user_direct": 4,
+    "bot_to_bot": 3,
+    "background_task": 1
+   },
+   "routine_runs_by_routine": {}
+  },
+  "Mechatronics": {
+   "messages_searchtranscripts": 17,
+   "turns_readtranscript": 9,
+   "turns_by_type": {
+    "system": 3,
+    "user_direct": 3,
+    "background_task": 1,
+    "bot_to_bot": 2
+   },
+   "routine_runs_by_routine": {}
+  }
+ },
+ "totals": {
+  "messages_searchtranscripts": 915,
+  "turns_readtranscript": 1002,
+  "turns_by_type": {
+   "system": 62,
+   "user_direct": 163,
+   "background_task": 163,
+   "routine_run": 511,
+   "bot_to_bot": 103
+  }
+ },
+ "routine_vs_direct": {
+  "definition": "turn_type counts from ReadTranscript user-role entries; routine_run = Automation completion notices delivered to the agent; user_direct = turns typed or answered by the user; bot_to_bot = messages from other agents; background_task = completion of work the agent started; system = platform prompts",
+  "user_direct": 163,
+  "routine_triggered": 511,
+  "bot_to_bot": 103,
+  "background_task": 163,
+  "system": 62,
+  "by_agent": {
+   "The Wolf": {
+    "user_direct": 36,
+    "routine_triggered": 500,
+    "bot_to_bot": 18,
+    "background_task": 78,
+    "system": 12
+   },
+   "Starlinker": {
+    "user_direct": 17,
+    "routine_triggered": 0,
+    "bot_to_bot": 9,
+    "background_task": 25,
+    "system": 10
+   },
+   "Top G": {
+    "user_direct": 22,
+    "routine_triggered": 10,
+    "bot_to_bot": 62,
+    "background_task": 25,
+    "system": 10
+   },
+   "Santa": {
+    "user_direct": 29,
+    "routine_triggered": 0,
+    "bot_to_bot": 3,
+    "background_task": 13,
+    "system": 8
+   },
+   "JAWS LUVR": {
+    "user_direct": 27,
+    "routine_triggered": 0,
+    "bot_to_bot": 2,
+    "background_task": 8,
+    "system": 6
+   },
+   "Travel Agent": {
+    "user_direct": 19,
+    "routine_triggered": 1,
+    "bot_to_bot": 2,
+    "background_task": 7,
+    "system": 7
+   },
+   "Sports Bot": {
+    "user_direct": 6,
+    "routine_triggered": 0,
+    "bot_to_bot": 2,
+    "background_task": 5,
+    "system": 3
+   },
+   "206 Tracker": {
+    "user_direct": 4,
+    "routine_triggered": 0,
+    "bot_to_bot": 3,
+    "background_task": 1,
+    "system": 3
+   },
+   "Mechatronics": {
+    "user_direct": 3,
+    "routine_triggered": 0,
+    "bot_to_bot": 2,
+    "background_task": 1,
+    "system": 3
+   }
+  },
+  "usage_share_by_activity_30d": {
+   "Routines": "40%",
+   "Chats with the user": "38%",
+   "Bot-to-Bot": "22%"
+  }
+ },
+ "per_day": {
+  "messages_searchtranscripts": {
+   "The Wolf": {
+    "2026-11-17": 22,
+    "2026-11-18": 49,
+    "2026-11-19": 46,
+    "2026-11-20": 4,
+    "2026-11-21": 6,
+    "2026-11-22": 36,
+    "2026-11-23": 6,
+    "2026-11-24": 22,
+    "2026-11-25": 11,
+    "2026-11-26": 7,
+    "2026-11-27": 14,
+    "2026-11-28": 13
+   },
+   "Starlinker": {
+    "2026-11-24": 62,
+    "2026-11-25": 11,
+    "2026-11-26": 44,
+    "2026-11-27": 49,
+    "2026-11-28": 5
+   },
+   "Top G": {
+    "2026-11-24": 55,
+    "2026-11-25": 6,
+    "2026-11-26": 14,
+    "2026-11-28": 90
+   },
+   "Santa": {
+    "2026-11-24": 11,
+    "2026-11-25": 2,
+    "2026-11-26": 103,
+    "2026-11-28": 8
+   },
+   "JAWS LUVR": {
+    "2026-11-26": 66,
+    "2026-11-27": 2,
+    "2026-11-28": 20
+   },
+   "Travel Agent": {
+    "2026-11-24": 24,
+    "2026-11-26": 12,
+    "2026-11-27": 22,
+    "2026-11-28": 10
+   },
+   "Sports Bot": {
+    "2026-11-24": 5,
+    "2026-11-25": 1,
+    "2026-11-26": 14,
+    "2026-11-27": 2,
+    "2026-11-28": 6
+   },
+   "206 Tracker": {
+    "2026-11-28": 18
+   },
+   "Mechatronics": {
+    "2026-11-28": 17
+   }
+  },
+  "turns_with_timestamp_by_type": {
+   "The Wolf": {
+    "2026-11-17": {
+     "system": 3,
+     "user_direct": 5
+    },
+    "2026-11-18": {
+     "user_direct": 14,
+     "system": 3,
+     "background_task": 7
+    },
+    "2026-11-19": {
+     "background_task": 17,
+     "user_direct": 9
+    },
+    "2026-11-20": {
+     "background_task": 4
+    },
+    "2026-11-21": {
+     "background_task": 3,
+     "user_direct": 1
+    },
+    "2026-11-22": {
+     "background_task": 17,
+     "user_direct": 5,
+     "system": 1
+    },
+    "2026-11-23": {
+     "background_task": 3,
+     "user_direct": 1
+    },
+    "2026-11-24": {
+     "background_task": 10,
+     "bot_to_bot": 8
+    },
+    "2026-11-25": {
+     "background_task": 5,
+     "bot_to_bot": 2
+    },
+    "2026-11-26": {
+     "background_task": 3,
+     "bot_to_bot": 1
+    },
+    "2026-11-27": {
+     "background_task": 5,
+     "bot_to_bot": 2,
+     "user_direct": 1
+    },
+    "2026-11-28": {
+     "background_task": 4,
+     "bot_to_bot": 5
+    }
+   },
+   "Starlinker": {
+    "2026-11-24": {
+     "system": 2,
+     "user_direct": 6,
+     "background_task": 8,
+     "bot_to_bot": 7
+    },
+    "2026-11-25": {
+     "background_task": 3
+    },
+    "2026-11-26": {
+     "user_direct": 5,
+     "system": 1,
+     "background_task": 7
+    },
+    "2026-11-27": {
+     "background_task": 6,
+     "user_direct": 6
+    },
+    "2026-11-28": {
+     "background_task": 1,
+     "bot_to_bot": 2
+    }
+   },
+   "Top G": {
+    "2026-11-24": {
+     "system": 5,
+     "user_direct": 9,
+     "bot_to_bot": 4,
+     "background_task": 17
+    },
+    "2026-11-25": {
+     "background_task": 2
+    },
+    "2026-11-26": {
+     "background_task": 2,
+     "user_direct": 2
+    },
+    "2026-11-27": {
+     "background_task": 2
+    },
+    "2026-11-28": {
+     "background_task": 2,
+     "user_direct": 11,
+     "bot_to_bot": 5,
+     "system": 2
+    }
+   },
+   "Santa": {
+    "2026-11-24": {
+     "system": 2,
+     "user_direct": 2,
+     "background_task": 1
+    },
+    "2026-11-25": {
+     "background_task": 1
+    },
+    "2026-11-26": {
+     "user_direct": 27,
+     "background_task": 11,
+     "system": 3
+    },
+    "2026-11-28": {
+     "bot_to_bot": 3
+    }
+   },
+   "JAWS LUVR": {
+    "2026-11-26": {
+     "system": 4,
+     "user_direct": 20,
+     "background_task": 7
+    },
+    "2026-11-27": {
+     "user_direct": 1
+    },
+    "2026-11-28": {
+     "user_direct": 6,
+     "background_task": 1,
+     "system": 1,
+     "bot_to_bot": 2
+    }
+   },
+   "Travel Agent": {
+    "2026-11-24": {
+     "system": 4,
+     "user_direct": 5,
+     "background_task": 2
+    },
+    "2026-11-26": {
+     "user_direct": 3,
+     "background_task": 3
+    },
+    "2026-11-27": {
+     "user_direct": 8,
+     "background_task": 2
+    },
+    "2026-11-28": {
+     "user_direct": 3,
+     "system": 2,
+     "bot_to_bot": 2
+    }
+   },
+   "Sports Bot": {
+    "2026-11-24": {
+     "system": 2,
+     "user_direct": 1
+    },
+    "2026-11-25": {
+     "background_task": 1
+    },
+    "2026-11-26": {
+     "background_task": 1,
+     "user_direct": 5
+    },
+    "2026-11-27": {
+     "background_task": 2
+    },
+    "2026-11-28": {
+     "background_task": 1,
+     "bot_to_bot": 2
+    }
+   },
+   "206 Tracker": {
+    "2026-11-28": {
+     "system": 2,
+     "user_direct": 4,
+     "bot_to_bot": 2,
+     "background_task": 1
+    }
+   },
+   "Mechatronics": {
+    "2026-11-28": {
+     "system": 2,
+     "user_direct": 3,
+     "background_task": 1,
+     "bot_to_bot": 2
+    }
+   }
+  },
+  "note": "routine_run notices carry no timestamp so they are absent from turns_with_timestamp_by_type and from hour/weekday grids; their totals are in per_agent_totals"
+ },
+ "hour_weekday_et": {
+  "weekday_order": [
+   "Mon",
+   "Tue",
+   "Wed",
+   "Thu",
+   "Fri",
+   "Sat",
+   "Sun"
+  ],
+  "hours": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14,
+   15,
+   16,
+   17,
+   18,
+   19,
+   20,
+   21,
+   22,
+   23
+  ],
+  "all_timestamped_turns": [
+   [
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    2,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1
+   ],
+   [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    4,
+    21,
+    21,
+    15,
+    29,
+    3,
+    2,
+    0,
+    0,
+    5,
+    1,
+    1
+   ],
+   [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    3,
+    3,
+    14,
+    0,
+    0,
+    0,
+    0,
+    5,
+    4,
+    0,
+    2,
+    0,
+    0,
+    6
+   ],
+   [
+    7,
+    3,
+    0,
+    0,
+    1,
+    0,
+    1,
+    4,
+    0,
+    2,
+    7,
+    3,
+    10,
+    13,
+    13,
+    21,
+    2,
+    5,
+    24,
+    11,
+    3,
+    0,
+    0,
+    1
+   ],
+   [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    9,
+    2,
+    4,
+    5,
+    2,
+    1,
+    0,
+    6,
+    6,
+    0,
+    1,
+    0,
+    0,
+    2
+   ],
+   [
+    5,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    4,
+    1,
+    2,
+    0,
+    0,
+    26,
+    36,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0
+   ],
+   [
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    12,
+    2,
+    1,
+    2,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    2,
+    0,
+    2
+   ]
+  ],
+  "user_direct_turns": [
+   [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    7,
+    6,
+    2,
+    8,
+    0,
+    0,
+    0,
+    0,
+    3,
+    1,
+    0
+   ],
+   [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    7,
+    0,
+    0,
+    0,
+    0,
+    1,
+    2,
+    0,
+    1,
+    0,
+    0,
+    3
+   ],
+   [
+    5,
+    2,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    2,
+    0,
+    5,
+    9,
+    5,
+    14,
+    0,
+    1,
+    17,
+    9,
+    1,
+    0,
+    0,
+    0
+   ],
+   [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    3,
+    0,
+    1,
+    3,
+    1,
+    0,
+    0,
+    3,
+    3,
+    0,
+    0,
+    0,
+    0,
+    1
+   ],
+   [
+    3,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    13,
+    11,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    4,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0
+   ]
+  ],
+  "per_agent_hour_all_turns": {
+   "The Wolf": [
+    8,
+    3,
+    0,
+    1,
+    1,
+    0,
+    1,
+    1,
+    0,
+    2,
+    13,
+    18,
+    18,
+    6,
+    12,
+    11,
+    4,
+    11,
+    6,
+    0,
+    2,
+    8,
+    1,
+    12
+   ],
+   "Starlinker": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    3,
+    0,
+    0,
+    4,
+    0,
+    14,
+    10,
+    5,
+    1,
+    8,
+    2,
+    7,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "Top G": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    3,
+    1,
+    10,
+    7,
+    16,
+    21,
+    4,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "Santa": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    3,
+    5,
+    6,
+    9,
+    8,
+    0,
+    18,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "JAWS LUVR": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    4,
+    16,
+    4,
+    0,
+    4,
+    11,
+    2,
+    0,
+    0,
+    0
+   ],
+   "Travel Agent": [
+    5,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    4,
+    0,
+    0,
+    4,
+    4,
+    1,
+    12,
+    2,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1
+   ],
+   "Sports Bot": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    5,
+    0,
+    0,
+    5,
+    0,
+    0,
+    2,
+    0,
+    1,
+    0,
+    2,
+    0,
+    0,
+    0
+   ],
+   "206 Tracker": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    3,
+    6,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "Mechatronics": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    6,
+    2,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "message_6h_bins_by_agent_day": {
+   "bins": [
+    "00-06",
+    "06-12",
+    "12-18",
+    "18-24"
+   ],
+   "data": {
+    "The Wolf": {
+     "2026-11-17": [
+      0,
+      0,
+      7,
+      15
+     ],
+     "2026-11-18": [
+      0,
+      0,
+      30,
+      19
+     ],
+     "2026-11-19": [
+      25,
+      11,
+      9,
+      1
+     ],
+     "2026-11-20": [
+      0,
+      1,
+      2,
+      1
+     ],
+     "2026-11-21": [
+      0,
+      4,
+      1,
+      1
+     ],
+     "2026-11-22": [
+      1,
+      20,
+      5,
+      10
+     ],
+     "2026-11-23": [
+      1,
+      4,
+      0,
+      1
+     ],
+     "2026-11-24": [
+      0,
+      0,
+      19,
+      3
+     ],
+     "2026-11-25": [
+      0,
+      5,
+      2,
+      4
+     ],
+     "2026-11-26": [
+      0,
+      3,
+      2,
+      2
+     ],
+     "2026-11-27": [
+      0,
+      1,
+      9,
+      4
+     ],
+     "2026-11-28": [
+      0,
+      0,
+      13,
+      0
+     ]
+    },
+    "Starlinker": {
+     "2026-11-24": [
+      0,
+      0,
+      59,
+      3
+     ],
+     "2026-11-25": [
+      0,
+      3,
+      5,
+      3
+     ],
+     "2026-11-26": [
+      0,
+      10,
+      30,
+      4
+     ],
+     "2026-11-27": [
+      0,
+      3,
+      30,
+      16
+     ],
+     "2026-11-28": [
+      0,
+      1,
+      4,
+      0
+     ]
+    },
+    "Top G": {
+     "2026-11-24": [
+      0,
+      0,
+      55,
+      0
+     ],
+     "2026-11-25": [
+      0,
+      3,
+      3,
+      0
+     ],
+     "2026-11-26": [
+      0,
+      3,
+      11,
+      0
+     ],
+     "2026-11-28": [
+      4,
+      2,
+      84,
+      0
+     ]
+    },
+    "Santa": {
+     "2026-11-24": [
+      0,
+      0,
+      11,
+      0
+     ],
+     "2026-11-25": [
+      0,
+      2,
+      0,
+      0
+     ],
+     "2026-11-26": [
+      0,
+      0,
+      56,
+      47
+     ],
+     "2026-11-28": [
+      0,
+      0,
+      8,
+      0
+     ]
+    },
+    "JAWS LUVR": {
+     "2026-11-26": [
+      0,
+      0,
+      27,
+      39
+     ],
+     "2026-11-27": [
+      0,
+      2,
+      0,
+      0
+     ],
+     "2026-11-28": [
+      0,
+      0,
+      20,
+      0
+     ]
+    },
+    "Travel Agent": {
+     "2026-11-24": [
+      0,
+      0,
+      24,
+      0
+     ],
+     "2026-11-26": [
+      0,
+      0,
+      12,
+      0
+     ],
+     "2026-11-27": [
+      0,
+      10,
+      10,
+      2
+     ],
+     "2026-11-28": [
+      6,
+      0,
+      4,
+      0
+     ]
+    },
+    "Sports Bot": {
+     "2026-11-24": [
+      0,
+      0,
+      5,
+      0
+     ],
+     "2026-11-25": [
+      0,
+      1,
+      0,
+      0
+     ],
+     "2026-11-26": [
+      0,
+      4,
+      4,
+      6
+     ],
+     "2026-11-27": [
+      0,
+      1,
+      0,
+      1
+     ],
+     "2026-11-28": [
+      0,
+      1,
+      5,
+      0
+     ]
+    },
+    "206 Tracker": {
+     "2026-11-28": [
+      0,
+      0,
+      18,
+      0
+     ]
+    },
+    "Mechatronics": {
+     "2026-11-28": [
+      0,
+      0,
+      17,
+      0
+     ]
+    }
+   },
+   "note": "SearchTranscripts-based message counts; windows after the collection time on 2026-11-28 are empty"
+  }
+ },
+ "topics": [
+  {
+   "label": "memecoin trading bot",
+   "count": 90,
+   "routine_run_count": 499,
+   "agents": [
+    "The Wolf",
+    "Top G"
+   ],
+   "per_agent": {
+    "The Wolf": 65,
+    "Top G": 25
+   }
+  },
+  {
+   "label": "GitHub repo checks",
+   "count": 79,
+   "routine_run_count": 0,
+   "agents": [
+    "JAWS LUVR",
+    "Starlinker",
+    "Top G",
+    "Santa",
+    "Travel Agent",
+    "Mechatronics"
+   ],
+   "per_agent": {
+    "JAWS LUVR": 25,
+    "Starlinker": 23,
+    "Top G": 18,
+    "Santa": 9,
+    "Travel Agent": 2,
+    "Mechatronics": 2
+   }
+  },
+  {
+   "label": "engineering calculator toolkit",
+   "count": 77,
+   "routine_run_count": 2,
+   "agents": [
+    "Starlinker",
+    "Top G"
+   ],
+   "per_agent": {
+    "Starlinker": 46,
+    "Top G": 31
+   }
+  },
+  {
+   "label": "email and inbox tasks",
+   "count": 71,
+   "routine_run_count": 0,
+   "agents": [
+    "The Wolf",
+    "Santa",
+    "JAWS LUVR",
+    "Starlinker",
+    "Travel Agent",
+    "Top G",
+    "206 Tracker",
+    "Mechatronics"
+   ],
+   "per_agent": {
+    "The Wolf": 21,
+    "Santa": 13,
+    "JAWS LUVR": 13,
+    "Starlinker": 10,
+    "Travel Agent": 7,
+    "Top G": 4,
+    "206 Tracker": 2,
+    "Mechatronics": 1
+   }
+  },
+  {
+   "label": "trading strategy research",
+   "count": 64,
+   "routine_run_count": 2,
+   "agents": [
+    "The Wolf",
+    "Top G"
+   ],
+   "per_agent": {
+    "The Wolf": 51,
+    "Top G": 13
+   }
+  },
+  {
+   "label": "alert time standardization",
+   "count": 43,
+   "routine_run_count": 1,
+   "agents": [
+    "Top G",
+    "The Wolf",
+    "Starlinker",
+    "Santa",
+    "Travel Agent",
+    "JAWS LUVR",
+    "Sports Bot",
+    "206 Tracker",
+    "Mechatronics"
+   ],
+   "per_agent": {
+    "Top G": 15,
+    "The Wolf": 5,
+    "Starlinker": 4,
+    "Santa": 4,
+    "Travel Agent": 4,
+    "JAWS LUVR": 3,
+    "Sports Bot": 3,
+    "206 Tracker": 3,
+    "Mechatronics": 2
+   }
+  },
+  {
+   "label": "Starlink briefings",
+   "count": 37,
+   "routine_run_count": 0,
+   "agents": [
+    "Starlinker",
+    "Top G"
+   ],
+   "per_agent": {
+    "Starlinker": 30,
+    "Top G": 7
+   }
+  },
+  {
+   "label": "puzzle game apps",
+   "count": 35,
+   "routine_run_count": 0,
+   "agents": [
+    "Santa",
+    "JAWS LUVR",
+    "Top G",
+    "Starlinker"
+   ],
+   "per_agent": {
+    "Santa": 19,
+    "JAWS LUVR": 11,
+    "Top G": 4,
+    "Starlinker": 1
+   }
+  },
+  {
+   "label": "travel trip planning",
+   "count": 26,
+   "routine_run_count": 0,
+   "agents": [
+    "Travel Agent",
+    "Top G",
+    "JAWS LUVR",
+    "Starlinker",
+    "Santa"
+   ],
+   "per_agent": {
+    "Travel Agent": 14,
+    "Top G": 5,
+    "JAWS LUVR": 3,
+    "Starlinker": 2,
+    "Santa": 2
+   }
+  },
+  {
+   "label": "cloud agent builds",
+   "count": 26,
+   "routine_run_count": 0,
+   "agents": [
+    "Starlinker",
+    "Top G"
+   ],
+   "per_agent": {
+    "Starlinker": 22,
+    "Top G": 4
+   }
+  },
+  {
+   "label": "sports news briefing",
+   "count": 19,
+   "routine_run_count": 0,
+   "agents": [
+    "Sports Bot",
+    "Travel Agent",
+    "Top G"
+   ],
+   "per_agent": {
+    "Sports Bot": 10,
+    "Travel Agent": 5,
+    "Top G": 4
+   }
+  },
+  {
+   "label": "usage dashboard project",
+   "count": 19,
+   "routine_run_count": 0,
+   "agents": [
+    "The Wolf",
+    "Top G",
+    "Starlinker"
+   ],
+   "per_agent": {
+    "The Wolf": 12,
+    "Top G": 5,
+    "Starlinker": 2
+   }
+  },
+  {
+   "label": "web app deployment",
+   "count": 19,
+   "routine_run_count": 0,
+   "agents": [
+    "Top G",
+    "Starlinker",
+    "JAWS LUVR",
+    "The Wolf",
+    "Santa"
+   ],
+   "per_agent": {
+    "Top G": 9,
+    "Starlinker": 4,
+    "JAWS LUVR": 4,
+    "The Wolf": 1,
+    "Santa": 1
+   }
+  },
+  {
+   "label": "gift idea research",
+   "count": 18,
+   "routine_run_count": 8,
+   "agents": [
+    "Santa",
+    "Top G"
+   ],
+   "per_agent": {
+    "Santa": 17,
+    "Top G": 1
+   }
+  },
+  {
+   "label": "mechatronics project ideas",
+   "count": 16,
+   "routine_run_count": 0,
+   "agents": [
+    "JAWS LUVR",
+    "Mechatronics",
+    "Top G",
+    "Starlinker",
+    "The Wolf"
+   ],
+   "per_agent": {
+    "JAWS LUVR": 5,
+    "Mechatronics": 5,
+    "Top G": 3,
+    "Starlinker": 2,
+    "The Wolf": 1
+   }
+  },
+  {
+   "label": "regional stats tracking",
+   "count": 13,
+   "routine_run_count": 0,
+   "agents": [
+    "Starlinker",
+    "Top G",
+    "206 Tracker",
+    "Santa",
+    "The Wolf",
+    "Sports Bot"
+   ],
+   "per_agent": {
+    "Starlinker": 3,
+    "Top G": 3,
+    "206 Tracker": 3,
+    "Santa": 2,
+    "The Wolf": 1,
+    "Sports Bot": 1
+   }
+  },
+  {
+   "label": "calendar and reminders",
+   "count": 11,
+   "routine_run_count": 0,
+   "agents": [
+    "Top G",
+    "The Wolf",
+    "Starlinker",
+    "JAWS LUVR",
+    "Travel Agent"
+   ],
+   "per_agent": {
+    "Top G": 6,
+    "The Wolf": 2,
+    "Starlinker": 1,
+    "JAWS LUVR": 1,
+    "Travel Agent": 1
+   }
+  },
+  {
+   "label": "local news watch",
+   "count": 10,
+   "routine_run_count": 1,
+   "agents": [
+    "Travel Agent",
+    "Top G",
+    "206 Tracker"
+   ],
+   "per_agent": {
+    "Travel Agent": 4,
+    "Top G": 3,
+    "206 Tracker": 3
+   }
+  },
+  {
+   "label": "agent coordination",
+   "count": 9,
+   "routine_run_count": 0,
+   "agents": [
+    "206 Tracker",
+    "Starlinker",
+    "Top G",
+    "Santa",
+    "JAWS LUVR",
+    "Travel Agent",
+    "Sports Bot",
+    "Mechatronics"
+   ],
+   "per_agent": {
+    "206 Tracker": 2,
+    "Starlinker": 1,
+    "Top G": 1,
+    "Santa": 1,
+    "JAWS LUVR": 1,
+    "Travel Agent": 1,
+    "Sports Bot": 1,
+    "Mechatronics": 1
+   }
+  },
+  {
+   "label": "prediction market picks",
+   "count": 8,
+   "routine_run_count": 0,
+   "agents": [
+    "Sports Bot",
+    "Top G"
+   ],
+   "per_agent": {
+    "Sports Bot": 6,
+    "Top G": 2
+   }
+  }
+ ],
+ "topic_edges_same_message": [
+  {
+   "source": "memecoin trading bot",
+   "target": "trading strategy research",
+   "weight": 42
+  },
+  {
+   "source": "Starlink briefings",
+   "target": "engineering calculator toolkit",
+   "weight": 32
+  },
+  {
+   "source": "GitHub repo checks",
+   "target": "engineering calculator toolkit",
+   "weight": 27
+  },
+  {
+   "source": "cloud agent builds",
+   "target": "engineering calculator toolkit",
+   "weight": 25
+  },
+  {
+   "source": "GitHub repo checks",
+   "target": "email and inbox tasks",
+   "weight": 22
+  },
+  {
+   "source": "GitHub repo checks",
+   "target": "cloud agent builds",
+   "weight": 21
+  },
+  {
+   "source": "email and inbox tasks",
+   "target": "puzzle game apps",
+   "weight": 19
+  },
+  {
+   "source": "Starlink briefings",
+   "target": "cloud agent builds",
+   "weight": 18
+  },
+  {
+   "source": "GitHub repo checks",
+   "target": "Starlink briefings",
+   "weight": 18
+  },
+  {
+   "source": "GitHub repo checks",
+   "target": "puzzle game apps",
+   "weight": 17
+  },
+  {
+   "source": "email and inbox tasks",
+   "target": "memecoin trading bot",
+   "weight": 12
+  },
+  {
+   "source": "email and inbox tasks",
+   "target": "travel trip planning",
+   "weight": 11
+  },
+  {
+   "source": "GitHub repo checks",
+   "target": "web app deployment",
+   "weight": 10
+  },
+  {
+   "source": "memecoin trading bot",
+   "target": "usage dashboard project",
+   "weight": 9
+  },
+  {
+   "source": "email and inbox tasks",
+   "target": "engineering calculator toolkit",
+   "weight": 9
+  },
+  {
+   "source": "email and inbox tasks",
+   "target": "usage dashboard project",
+   "weight": 8
+  },
+  {
+   "source": "Starlink briefings",
+   "target": "email and inbox tasks",
+   "weight": 8
+  },
+  {
+   "source": "GitHub repo checks",
+   "target": "mechatronics project ideas",
+   "weight": 8
+  },
+  {
+   "source": "email and inbox tasks",
+   "target": "gift idea research",
+   "weight": 8
+  },
+  {
+   "source": "email and inbox tasks",
+   "target": "trading strategy research",
+   "weight": 7
+  },
+  {
+   "source": "engineering calculator toolkit",
+   "target": "web app deployment",
+   "weight": 7
+  },
+  {
+   "source": "cloud agent builds",
+   "target": "email and inbox tasks",
+   "weight": 7
+  },
+  {
+   "source": "agent coordination",
+   "target": "alert time standardization",
+   "weight": 7
+  },
+  {
+   "source": "alert time standardization",
+   "target": "local news watch",
+   "weight": 7
+  },
+  {
+   "source": "email and inbox tasks",
+   "target": "web app deployment",
+   "weight": 6
+  },
+  {
+   "source": "sports news briefing",
+   "target": "travel trip planning",
+   "weight": 6
+  },
+  {
+   "source": "alert time standardization",
+   "target": "travel trip planning",
+   "weight": 6
+  },
+  {
+   "source": "alert time standardization",
+   "target": "sports news briefing",
+   "weight": 6
+  },
+  {
+   "source": "prediction market picks",
+   "target": "sports news briefing",
+   "weight": 6
+  },
+  {
+   "source": "gift idea research",
+   "target": "puzzle game apps",
+   "weight": 6
+  },
+  {
+   "source": "Starlink briefings",
+   "target": "web app deployment",
+   "weight": 5
+  },
+  {
+   "source": "email and inbox tasks",
+   "target": "mechatronics project ideas",
+   "weight": 5
+  },
+  {
+   "source": "memecoin trading bot",
+   "target": "web app deployment",
+   "weight": 5
+  },
+  {
+   "source": "alert time standardization",
+   "target": "mechatronics project ideas",
+   "weight": 5
+  },
+  {
+   "source": "local news watch",
+   "target": "regional stats tracking",
+   "weight": 5
+  },
+  {
+   "source": "alert time standardization",
+   "target": "puzzle game apps",
+   "weight": 5
+  },
+  {
+   "source": "GitHub repo checks",
+   "target": "usage dashboard project",
+   "weight": 5
+  },
+  {
+   "source": "email and inbox tasks",
+   "target": "regional stats tracking",
+   "weight": 4
+  },
+  {
+   "source": "trading strategy research",
+   "target": "usage dashboard project",
+   "weight": 4
+  },
+  {
+   "source": "calendar and reminders",
+   "target": "email and inbox tasks",
+   "weight": 4
+  },
+  {
+   "source": "engineering calculator toolkit",
+   "target": "travel trip planning",
+   "weight": 4
+  },
+  {
+   "source": "local news watch",
+   "target": "travel trip planning",
+   "weight": 4
+  },
+  {
+   "source": "alert time standardization",
+   "target": "email and inbox tasks",
+   "weight": 4
+  },
+  {
+   "source": "alert time standardization",
+   "target": "prediction market picks",
+   "weight": 4
+  },
+  {
+   "source": "GitHub repo checks",
+   "target": "alert time standardization",
+   "weight": 4
+  },
+  {
+   "source": "email and inbox tasks",
+   "target": "sports news briefing",
+   "weight": 4
+  },
+  {
+   "source": "calendar and reminders",
+   "target": "memecoin trading bot",
+   "weight": 3
+  },
+  {
+   "source": "calendar and reminders",
+   "target": "trading strategy research",
+   "weight": 3
+  },
+  {
+   "source": "Starlink briefings",
+   "target": "travel trip planning",
+   "weight": 3
+  },
+  {
+   "source": "Starlink briefings",
+   "target": "regional stats tracking",
+   "weight": 3
+  },
+  {
+   "source": "engineering calculator toolkit",
+   "target": "regional stats tracking",
+   "weight": 3
+  },
+  {
+   "source": "GitHub repo checks",
+   "target": "travel trip planning",
+   "weight": 3
+  },
+  {
+   "source": "alert time standardization",
+   "target": "engineering calculator toolkit",
+   "weight": 3
+  },
+  {
+   "source": "Starlink briefings",
+   "target": "alert time standardization",
+   "weight": 3
+  },
+  {
+   "source": "engineering calculator toolkit",
+   "target": "trading strategy research",
+   "weight": 3
+  },
+  {
+   "source": "trading strategy research",
+   "target": "web app deployment",
+   "weight": 3
+  },
+  {
+   "source": "Starlink briefings",
+   "target": "memecoin trading bot",
+   "weight": 3
+  },
+  {
+   "source": "engineering calculator toolkit",
+   "target": "memecoin trading bot",
+   "weight": 3
+  },
+  {
+   "source": "gift idea research",
+   "target": "travel trip planning",
+   "weight": 3
+  },
+  {
+   "source": "calendar and reminders",
+   "target": "travel trip planning",
+   "weight": 3
+  },
+  {
+   "source": "alert time standardization",
+   "target": "regional stats tracking",
+   "weight": 3
+  },
+  {
+   "source": "puzzle game apps",
+   "target": "travel trip planning",
+   "weight": 3
+  },
+  {
+   "source": "puzzle game apps",
+   "target": "web app deployment",
+   "weight": 3
+  },
+  {
+   "source": "alert time standardization",
+   "target": "memecoin trading bot",
+   "weight": 2
+  },
+  {
+   "source": "Starlink briefings",
+   "target": "mechatronics project ideas",
+   "weight": 2
+  },
+  {
+   "source": "engineering calculator toolkit",
+   "target": "mechatronics project ideas",
+   "weight": 2
+  },
+  {
+   "source": "mechatronics project ideas",
+   "target": "travel trip planning",
+   "weight": 2
+  },
+  {
+   "source": "cloud agent builds",
+   "target": "web app deployment",
+   "weight": 2
+  },
+  {
+   "source": "Starlink briefings",
+   "target": "usage dashboard project",
+   "weight": 2
+  },
+  {
+   "source": "engineering calculator toolkit",
+   "target": "usage dashboard project",
+   "weight": 2
+  },
+  {
+   "source": "regional stats tracking",
+   "target": "usage dashboard project",
+   "weight": 2
+  },
+  {
+   "source": "calendar and reminders",
+   "target": "engineering calculator toolkit",
+   "weight": 2
+  },
+  {
+   "source": "gift idea research",
+   "target": "regional stats tracking",
+   "weight": 2
+  },
+  {
+   "source": "puzzle game apps",
+   "target": "regional stats tracking",
+   "weight": 2
+  },
+  {
+   "source": "alert time standardization",
+   "target": "gift idea research",
+   "weight": 2
+  }
+ ],
+ "topic_edges_same_agent": [
+  {
+   "source": "agent coordination",
+   "target": "alert time standardization",
+   "weight": 8,
+   "agents": [
+    "Starlinker",
+    "Top G",
+    "Santa",
+    "JAWS LUVR",
+    "Travel Agent",
+    "Sports Bot",
+    "206 Tracker",
+    "Mechatronics"
+   ]
+  },
+  {
+   "source": "alert time standardization",
+   "target": "email and inbox tasks",
+   "weight": 8,
+   "agents": [
+    "The Wolf",
+    "Starlinker",
+    "Top G",
+    "Santa",
+    "JAWS LUVR",
+    "Travel Agent",
+    "206 Tracker",
+    "Mechatronics"
+   ]
+  },
+  {
+   "source": "agent coordination",
+   "target": "email and inbox tasks",
+   "weight": 7,
+   "agents": [
+    "Starlinker",
+    "Top G",
+    "Santa",
+    "JAWS LUVR",
+    "Travel Agent",
+    "206 Tracker",
+    "Mechatronics"
+   ]
+  },
+  {
+   "source": "GitHub repo checks",
+   "target": "agent coordination",
+   "weight": 6,
+   "agents": [
+    "Starlinker",
+    "Top G",
+    "Santa",
+    "JAWS LUVR",
+    "Travel Agent",
+    "Mechatronics"
+   ]
+  },
+  {
+   "source": "GitHub repo checks",
+   "target": "alert time standardization",
+   "weight": 6,
+   "agents": [
+    "Starlinker",
+    "Top G",
+    "Santa",
+    "JAWS LUVR",
+    "Travel Agent",
+    "Mechatronics"
+   ]
+  },
+  {
+   "source": "GitHub repo checks",
+   "target": "email and inbox tasks",
+   "weight": 6,
+   "agents": [
+    "Starlinker",
+    "Top G",
+    "Santa",
+    "JAWS LUVR",
+    "Travel Agent",
+    "Mechatronics"
+   ]
+  },
+  {
+   "source": "alert time standardization",
+   "target": "regional stats tracking",
+   "weight": 6,
+   "agents": [
+    "The Wolf",
+    "Starlinker",
+    "Top G",
+    "Santa",
+    "Sports Bot",
+    "206 Tracker"
+   ]
+  },
+  {
+   "source": "GitHub repo checks",
+   "target": "travel trip planning",
+   "weight": 5,
+   "agents": [
+    "Starlinker",
+    "Top G",
+    "Santa",
+    "JAWS LUVR",
+    "Travel Agent"
+   ]
+  },
+  {
+   "source": "agent coordination",
+   "target": "regional stats tracking",
+   "weight": 5,
+   "agents": [
+    "Starlinker",
+    "Top G",
+    "Santa",
+    "Sports Bot",
+    "206 Tracker"
+   ]
+  },
+  {
+   "source": "agent coordination",
+   "target": "travel trip planning",
+   "weight": 5,
+   "agents": [
+    "Starlinker",
+    "Top G",
+    "Santa",
+    "JAWS LUVR",
+    "Travel Agent"
+   ]
+  },
+  {
+   "source": "alert time standardization",
+   "target": "calendar and reminders",
+   "weight": 5,
+   "agents": [
+    "The Wolf",
+    "Starlinker",
+    "Top G",
+    "JAWS LUVR",
+    "Travel Agent"
+   ]
+  },
+  {
+   "source": "alert time standardization",
+   "target": "mechatronics project ideas",
+   "weight": 5,
+   "agents": [
+    "The Wolf",
+    "Starlinker",
+    "Top G",
+    "JAWS LUVR",
+    "Mechatronics"
+   ]
+  },
+  {
+   "source": "alert time standardization",
+   "target": "travel trip planning",
+   "weight": 5,
+   "agents": [
+    "Starlinker",
+    "Top G",
+    "Santa",
+    "JAWS LUVR",
+    "Travel Agent"
+   ]
+  },
+  {
+   "source": "alert time standardization",
+   "target": "web app deployment",
+   "weight": 5,
+   "agents": [
+    "The Wolf",
+    "Starlinker",
+    "Top G",
+    "Santa",
+    "JAWS LUVR"
+   ]
+  },
+  {
+   "source": "calendar and reminders",
+   "target": "email and inbox tasks",
+   "weight": 5,
+   "agents": [
+    "The Wolf",
+    "Starlinker",
+    "Top G",
+    "JAWS LUVR",
+    "Travel Agent"
+   ]
+  },
+  {
+   "source": "email and inbox tasks",
+   "target": "mechatronics project ideas",
+   "weight": 5,
+   "agents": [
+    "The Wolf",
+    "Starlinker",
+    "Top G",
+    "JAWS LUVR",
+    "Mechatronics"
+   ]
+  },
+  {
+   "source": "email and inbox tasks",
+   "target": "regional stats tracking",
+   "weight": 5,
+   "agents": [
+    "The Wolf",
+    "Starlinker",
+    "Top G",
+    "Santa",
+    "206 Tracker"
+   ]
+  },
+  {
+   "source": "email and inbox tasks",
+   "target": "travel trip planning",
+   "weight": 5,
+   "agents": [
+    "Starlinker",
+    "Top G",
+    "Santa",
+    "JAWS LUVR",
+    "Travel Agent"
+   ]
+  },
+  {
+   "source": "email and inbox tasks",
+   "target": "web app deployment",
+   "weight": 5,
+   "agents": [
+    "The Wolf",
+    "Starlinker",
+    "Top G",
+    "Santa",
+    "JAWS LUVR"
+   ]
+  },
+  {
+   "source": "GitHub repo checks",
+   "target": "calendar and reminders",
+   "weight": 4,
+   "agents": [
+    "Starlinker",
+    "Top G",
+    "JAWS LUVR",
+    "Travel Agent"
+   ]
+  },
+  {
+   "source": "GitHub repo checks",
+   "target": "mechatronics project ideas",
+   "weight": 4,
+   "agents": [
+    "Starlinker",
+    "Top G",
+    "JAWS LUVR",
+    "Mechatronics"
+   ]
+  },
+  {
+   "source": "GitHub repo checks",
+   "target": "puzzle game apps",
+   "weight": 4,
+   "agents": [
+    "Starlinker",
+    "Top G",
+    "Santa",
+    "JAWS LUVR"
+   ]
+  },
+  {
+   "source": "GitHub repo checks",
+   "target": "web app deployment",
+   "weight": 4,
+   "agents": [
+    "Starlinker",
+    "Top G",
+    "Santa",
+    "JAWS LUVR"
+   ]
+  },
+  {
+   "source": "agent coordination",
+   "target": "calendar and reminders",
+   "weight": 4,
+   "agents": [
+    "Starlinker",
+    "Top G",
+    "JAWS LUVR",
+    "Travel Agent"
+   ]
+  },
+  {
+   "source": "agent coordination",
+   "target": "mechatronics project ideas",
+   "weight": 4,
+   "agents": [
+    "Starlinker",
+    "Top G",
+    "JAWS LUVR",
+    "Mechatronics"
+   ]
+  },
+  {
+   "source": "agent coordination",
+   "target": "puzzle game apps",
+   "weight": 4,
+   "agents": [
+    "Starlinker",
+    "Top G",
+    "Santa",
+    "JAWS LUVR"
+   ]
+  },
+  {
+   "source": "agent coordination",
+   "target": "web app deployment",
+   "weight": 4,
+   "agents": [
+    "Starlinker",
+    "Top G",
+    "Santa",
+    "JAWS LUVR"
+   ]
+  },
+  {
+   "source": "alert time standardization",
+   "target": "puzzle game apps",
+   "weight": 4,
+   "agents": [
+    "Starlinker",
+    "Top G",
+    "Santa",
+    "JAWS LUVR"
+   ]
+  },
+  {
+   "source": "calendar and reminders",
+   "target": "mechatronics project ideas",
+   "weight": 4,
+   "agents": [
+    "The Wolf",
+    "Starlinker",
+    "Top G",
+    "JAWS LUVR"
+   ]
+  },
+  {
+   "source": "calendar and reminders",
+   "target": "travel trip planning",
+   "weight": 4,
+   "agents": [
+    "Starlinker",
+    "Top G",
+    "JAWS LUVR",
+    "Travel Agent"
+   ]
+  },
+  {
+   "source": "calendar and reminders",
+   "target": "web app deployment",
+   "weight": 4,
+   "agents": [
+    "The Wolf",
+    "Starlinker",
+    "Top G",
+    "JAWS LUVR"
+   ]
+  },
+  {
+   "source": "email and inbox tasks",
+   "target": "puzzle game apps",
+   "weight": 4,
+   "agents": [
+    "Starlinker",
+    "Top G",
+    "Santa",
+    "JAWS LUVR"
+   ]
+  },
+  {
+   "source": "mechatronics project ideas",
+   "target": "web app deployment",
+   "weight": 4,
+   "agents": [
+    "The Wolf",
+    "Starlinker",
+    "Top G",
+    "JAWS LUVR"
+   ]
+  },
+  {
+   "source": "puzzle game apps",
+   "target": "travel trip planning",
+   "weight": 4,
+   "agents": [
+    "Starlinker",
+    "Top G",
+    "Santa",
+    "JAWS LUVR"
+   ]
+  },
+  {
+   "source": "puzzle game apps",
+   "target": "web app deployment",
+   "weight": 4,
+   "agents": [
+    "Starlinker",
+    "Top G",
+    "Santa",
+    "JAWS LUVR"
+   ]
+  },
+  {
+   "source": "regional stats tracking",
+   "target": "web app deployment",
+   "weight": 4,
+   "agents": [
+    "The Wolf",
+    "Starlinker",
+    "Top G",
+    "Santa"
+   ]
+  },
+  {
+   "source": "travel trip planning",
+   "target": "web app deployment",
+   "weight": 4,
+   "agents": [
+    "Starlinker",
+    "Top G",
+    "Santa",
+    "JAWS LUVR"
+   ]
+  },
+  {
+   "source": "GitHub repo checks",
+   "target": "regional stats tracking",
+   "weight": 3,
+   "agents": [
+    "Starlinker",
+    "Top G",
+    "Santa"
+   ]
+  },
+  {
+   "source": "agent coordination",
+   "target": "local news watch",
+   "weight": 3,
+   "agents": [
+    "Top G",
+    "Travel Agent",
+    "206 Tracker"
+   ]
+  },
+  {
+   "source": "agent coordination",
+   "target": "sports news briefing",
+   "weight": 3,
+   "agents": [
+    "Top G",
+    "Travel Agent",
+    "Sports Bot"
+   ]
+  },
+  {
+   "source": "alert time standardization",
+   "target": "local news watch",
+   "weight": 3,
+   "agents": [
+    "Top G",
+    "Travel Agent",
+    "206 Tracker"
+   ]
+  },
+  {
+   "source": "alert time standardization",
+   "target": "sports news briefing",
+   "weight": 3,
+   "agents": [
+    "Top G",
+    "Travel Agent",
+    "Sports Bot"
+   ]
+  },
+  {
+   "source": "alert time standardization",
+   "target": "usage dashboard project",
+   "weight": 3,
+   "agents": [
+    "The Wolf",
+    "Starlinker",
+    "Top G"
+   ]
+  },
+  {
+   "source": "calendar and reminders",
+   "target": "puzzle game apps",
+   "weight": 3,
+   "agents": [
+    "Starlinker",
+    "Top G",
+    "JAWS LUVR"
+   ]
+  },
+  {
+   "source": "calendar and reminders",
+   "target": "regional stats tracking",
+   "weight": 3,
+   "agents": [
+    "The Wolf",
+    "Starlinker",
+    "Top G"
+   ]
+  },
+  {
+   "source": "calendar and reminders",
+   "target": "usage dashboard project",
+   "weight": 3,
+   "agents": [
+    "The Wolf",
+    "Starlinker",
+    "Top G"
+   ]
+  },
+  {
+   "source": "email and inbox tasks",
+   "target": "local news watch",
+   "weight": 3,
+   "agents": [
+    "Top G",
+    "Travel Agent",
+    "206 Tracker"
+   ]
+  },
+  {
+   "source": "email and inbox tasks",
+   "target": "usage dashboard project",
+   "weight": 3,
+   "agents": [
+    "The Wolf",
+    "Starlinker",
+    "Top G"
+   ]
+  },
+  {
+   "source": "mechatronics project ideas",
+   "target": "puzzle game apps",
+   "weight": 3,
+   "agents": [
+    "Starlinker",
+    "Top G",
+    "JAWS LUVR"
+   ]
+  },
+  {
+   "source": "mechatronics project ideas",
+   "target": "regional stats tracking",
+   "weight": 3,
+   "agents": [
+    "The Wolf",
+    "Starlinker",
+    "Top G"
+   ]
+  },
+  {
+   "source": "mechatronics project ideas",
+   "target": "travel trip planning",
+   "weight": 3,
+   "agents": [
+    "Starlinker",
+    "Top G",
+    "JAWS LUVR"
+   ]
+  },
+  {
+   "source": "mechatronics project ideas",
+   "target": "usage dashboard project",
+   "weight": 3,
+   "agents": [
+    "The Wolf",
+    "Starlinker",
+    "Top G"
+   ]
+  },
+  {
+   "source": "puzzle game apps",
+   "target": "regional stats tracking",
+   "weight": 3,
+   "agents": [
+    "Starlinker",
+    "Top G",
+    "Santa"
+   ]
+  },
+  {
+   "source": "regional stats tracking",
+   "target": "travel trip planning",
+   "weight": 3,
+   "agents": [
+    "Starlinker",
+    "Top G",
+    "Santa"
+   ]
+  },
+  {
+   "source": "regional stats tracking",
+   "target": "usage dashboard project",
+   "weight": 3,
+   "agents": [
+    "The Wolf",
+    "Starlinker",
+    "Top G"
+   ]
+  },
+  {
+   "source": "usage dashboard project",
+   "target": "web app deployment",
+   "weight": 3,
+   "agents": [
+    "The Wolf",
+    "Starlinker",
+    "Top G"
+   ]
+  },
+  {
+   "source": "GitHub repo checks",
+   "target": "Starlink briefings",
+   "weight": 2,
+   "agents": [
+    "Starlinker",
+    "Top G"
+   ]
+  },
+  {
+   "source": "GitHub repo checks",
+   "target": "cloud agent builds",
+   "weight": 2,
+   "agents": [
+    "Starlinker",
+    "Top G"
+   ]
+  },
+  {
+   "source": "GitHub repo checks",
+   "target": "engineering calculator toolkit",
+   "weight": 2,
+   "agents": [
+    "Starlinker",
+    "Top G"
+   ]
+  },
+  {
+   "source": "GitHub repo checks",
+   "target": "gift idea research",
+   "weight": 2,
+   "agents": [
+    "Top G",
+    "Santa"
+   ]
+  },
+  {
+   "source": "GitHub repo checks",
+   "target": "local news watch",
+   "weight": 2,
+   "agents": [
+    "Top G",
+    "Travel Agent"
+   ]
+  },
+  {
+   "source": "GitHub repo checks",
+   "target": "sports news briefing",
+   "weight": 2,
+   "agents": [
+    "Top G",
+    "Travel Agent"
+   ]
+  },
+  {
+   "source": "GitHub repo checks",
+   "target": "usage dashboard project",
+   "weight": 2,
+   "agents": [
+    "Starlinker",
+    "Top G"
+   ]
+  },
+  {
+   "source": "Starlink briefings",
+   "target": "agent coordination",
+   "weight": 2,
+   "agents": [
+    "Starlinker",
+    "Top G"
+   ]
+  },
+  {
+   "source": "Starlink briefings",
+   "target": "alert time standardization",
+   "weight": 2,
+   "agents": [
+    "Starlinker",
+    "Top G"
+   ]
+  },
+  {
+   "source": "Starlink briefings",
+   "target": "calendar and reminders",
+   "weight": 2,
+   "agents": [
+    "Starlinker",
+    "Top G"
+   ]
+  },
+  {
+   "source": "Starlink briefings",
+   "target": "cloud agent builds",
+   "weight": 2,
+   "agents": [
+    "Starlinker",
+    "Top G"
+   ]
+  },
+  {
+   "source": "Starlink briefings",
+   "target": "email and inbox tasks",
+   "weight": 2,
+   "agents": [
+    "Starlinker",
+    "Top G"
+   ]
+  },
+  {
+   "source": "Starlink briefings",
+   "target": "engineering calculator toolkit",
+   "weight": 2,
+   "agents": [
+    "Starlinker",
+    "Top G"
+   ]
+  },
+  {
+   "source": "Starlink briefings",
+   "target": "mechatronics project ideas",
+   "weight": 2,
+   "agents": [
+    "Starlinker",
+    "Top G"
+   ]
+  },
+  {
+   "source": "Starlink briefings",
+   "target": "puzzle game apps",
+   "weight": 2,
+   "agents": [
+    "Starlinker",
+    "Top G"
+   ]
+  },
+  {
+   "source": "Starlink briefings",
+   "target": "regional stats tracking",
+   "weight": 2,
+   "agents": [
+    "Starlinker",
+    "Top G"
+   ]
+  },
+  {
+   "source": "Starlink briefings",
+   "target": "travel trip planning",
+   "weight": 2,
+   "agents": [
+    "Starlinker",
+    "Top G"
+   ]
+  },
+  {
+   "source": "Starlink briefings",
+   "target": "usage dashboard project",
+   "weight": 2,
+   "agents": [
+    "Starlinker",
+    "Top G"
+   ]
+  },
+  {
+   "source": "Starlink briefings",
+   "target": "web app deployment",
+   "weight": 2,
+   "agents": [
+    "Starlinker",
+    "Top G"
+   ]
+  },
+  {
+   "source": "agent coordination",
+   "target": "cloud agent builds",
+   "weight": 2,
+   "agents": [
+    "Starlinker",
+    "Top G"
+   ]
+  },
+  {
+   "source": "agent coordination",
+   "target": "engineering calculator toolkit",
+   "weight": 2,
+   "agents": [
+    "Starlinker",
+    "Top G"
+   ]
+  },
+  {
+   "source": "agent coordination",
+   "target": "gift idea research",
+   "weight": 2,
+   "agents": [
+    "Top G",
+    "Santa"
+   ]
+  },
+  {
+   "source": "agent coordination",
+   "target": "prediction market picks",
+   "weight": 2,
+   "agents": [
+    "Top G",
+    "Sports Bot"
+   ]
+  },
+  {
+   "source": "agent coordination",
+   "target": "usage dashboard project",
+   "weight": 2,
+   "agents": [
+    "Starlinker",
+    "Top G"
+   ]
+  },
+  {
+   "source": "alert time standardization",
+   "target": "cloud agent builds",
+   "weight": 2,
+   "agents": [
+    "Starlinker",
+    "Top G"
+   ]
+  },
+  {
+   "source": "alert time standardization",
+   "target": "engineering calculator toolkit",
+   "weight": 2,
+   "agents": [
+    "Starlinker",
+    "Top G"
+   ]
+  },
+  {
+   "source": "alert time standardization",
+   "target": "gift idea research",
+   "weight": 2,
+   "agents": [
+    "Top G",
+    "Santa"
+   ]
+  },
+  {
+   "source": "alert time standardization",
+   "target": "memecoin trading bot",
+   "weight": 2,
+   "agents": [
+    "The Wolf",
+    "Top G"
+   ]
+  },
+  {
+   "source": "alert time standardization",
+   "target": "prediction market picks",
+   "weight": 2,
+   "agents": [
+    "Top G",
+    "Sports Bot"
+   ]
+  },
+  {
+   "source": "alert time standardization",
+   "target": "trading strategy research",
+   "weight": 2,
+   "agents": [
+    "The Wolf",
+    "Top G"
+   ]
+  },
+  {
+   "source": "calendar and reminders",
+   "target": "cloud agent builds",
+   "weight": 2,
+   "agents": [
+    "Starlinker",
+    "Top G"
+   ]
+  },
+  {
+   "source": "calendar and reminders",
+   "target": "engineering calculator toolkit",
+   "weight": 2,
+   "agents": [
+    "Starlinker",
+    "Top G"
+   ]
+  },
+  {
+   "source": "calendar and reminders",
+   "target": "local news watch",
+   "weight": 2,
+   "agents": [
+    "Top G",
+    "Travel Agent"
+   ]
+  },
+  {
+   "source": "calendar and reminders",
+   "target": "memecoin trading bot",
+   "weight": 2,
+   "agents": [
+    "The Wolf",
+    "Top G"
+   ]
+  },
+  {
+   "source": "calendar and reminders",
+   "target": "sports news briefing",
+   "weight": 2,
+   "agents": [
+    "Top G",
+    "Travel Agent"
+   ]
+  },
+  {
+   "source": "calendar and reminders",
+   "target": "trading strategy research",
+   "weight": 2,
+   "agents": [
+    "The Wolf",
+    "Top G"
+   ]
+  },
+  {
+   "source": "cloud agent builds",
+   "target": "email and inbox tasks",
+   "weight": 2,
+   "agents": [
+    "Starlinker",
+    "Top G"
+   ]
+  },
+  {
+   "source": "cloud agent builds",
+   "target": "engineering calculator toolkit",
+   "weight": 2,
+   "agents": [
+    "Starlinker",
+    "Top G"
+   ]
+  },
+  {
+   "source": "cloud agent builds",
+   "target": "mechatronics project ideas",
+   "weight": 2,
+   "agents": [
+    "Starlinker",
+    "Top G"
+   ]
+  },
+  {
+   "source": "cloud agent builds",
+   "target": "puzzle game apps",
+   "weight": 2,
+   "agents": [
+    "Starlinker",
+    "Top G"
+   ]
+  },
+  {
+   "source": "cloud agent builds",
+   "target": "regional stats tracking",
+   "weight": 2,
+   "agents": [
+    "Starlinker",
+    "Top G"
+   ]
+  },
+  {
+   "source": "cloud agent builds",
+   "target": "travel trip planning",
+   "weight": 2,
+   "agents": [
+    "Starlinker",
+    "Top G"
+   ]
+  },
+  {
+   "source": "cloud agent builds",
+   "target": "usage dashboard project",
+   "weight": 2,
+   "agents": [
+    "Starlinker",
+    "Top G"
+   ]
+  },
+  {
+   "source": "cloud agent builds",
+   "target": "web app deployment",
+   "weight": 2,
+   "agents": [
+    "Starlinker",
+    "Top G"
+   ]
+  },
+  {
+   "source": "email and inbox tasks",
+   "target": "engineering calculator toolkit",
+   "weight": 2,
+   "agents": [
+    "Starlinker",
+    "Top G"
+   ]
+  },
+  {
+   "source": "email and inbox tasks",
+   "target": "gift idea research",
+   "weight": 2,
+   "agents": [
+    "Top G",
+    "Santa"
+   ]
+  },
+  {
+   "source": "email and inbox tasks",
+   "target": "memecoin trading bot",
+   "weight": 2,
+   "agents": [
+    "The Wolf",
+    "Top G"
+   ]
+  },
+  {
+   "source": "email and inbox tasks",
+   "target": "sports news briefing",
+   "weight": 2,
+   "agents": [
+    "Top G",
+    "Travel Agent"
+   ]
+  },
+  {
+   "source": "email and inbox tasks",
+   "target": "trading strategy research",
+   "weight": 2,
+   "agents": [
+    "The Wolf",
+    "Top G"
+   ]
+  },
+  {
+   "source": "engineering calculator toolkit",
+   "target": "mechatronics project ideas",
+   "weight": 2,
+   "agents": [
+    "Starlinker",
+    "Top G"
+   ]
+  },
+  {
+   "source": "engineering calculator toolkit",
+   "target": "puzzle game apps",
+   "weight": 2,
+   "agents": [
+    "Starlinker",
+    "Top G"
+   ]
+  },
+  {
+   "source": "engineering calculator toolkit",
+   "target": "regional stats tracking",
+   "weight": 2,
+   "agents": [
+    "Starlinker",
+    "Top G"
+   ]
+  },
+  {
+   "source": "engineering calculator toolkit",
+   "target": "travel trip planning",
+   "weight": 2,
+   "agents": [
+    "Starlinker",
+    "Top G"
+   ]
+  },
+  {
+   "source": "engineering calculator toolkit",
+   "target": "usage dashboard project",
+   "weight": 2,
+   "agents": [
+    "Starlinker",
+    "Top G"
+   ]
+  },
+  {
+   "source": "engineering calculator toolkit",
+   "target": "web app deployment",
+   "weight": 2,
+   "agents": [
+    "Starlinker",
+    "Top G"
+   ]
+  },
+  {
+   "source": "gift idea research",
+   "target": "puzzle game apps",
+   "weight": 2,
+   "agents": [
+    "Top G",
+    "Santa"
+   ]
+  },
+  {
+   "source": "gift idea research",
+   "target": "regional stats tracking",
+   "weight": 2,
+   "agents": [
+    "Top G",
+    "Santa"
+   ]
+  },
+  {
+   "source": "gift idea research",
+   "target": "travel trip planning",
+   "weight": 2,
+   "agents": [
+    "Top G",
+    "Santa"
+   ]
+  },
+  {
+   "source": "gift idea research",
+   "target": "web app deployment",
+   "weight": 2,
+   "agents": [
+    "Top G",
+    "Santa"
+   ]
+  },
+  {
+   "source": "local news watch",
+   "target": "regional stats tracking",
+   "weight": 2,
+   "agents": [
+    "Top G",
+    "206 Tracker"
+   ]
+  },
+  {
+   "source": "local news watch",
+   "target": "sports news briefing",
+   "weight": 2,
+   "agents": [
+    "Top G",
+    "Travel Agent"
+   ]
+  },
+  {
+   "source": "local news watch",
+   "target": "travel trip planning",
+   "weight": 2,
+   "agents": [
+    "Top G",
+    "Travel Agent"
+   ]
+  },
+  {
+   "source": "mechatronics project ideas",
+   "target": "memecoin trading bot",
+   "weight": 2,
+   "agents": [
+    "The Wolf",
+    "Top G"
+   ]
+  },
+  {
+   "source": "mechatronics project ideas",
+   "target": "trading strategy research",
+   "weight": 2,
+   "agents": [
+    "The Wolf",
+    "Top G"
+   ]
+  },
+  {
+   "source": "memecoin trading bot",
+   "target": "regional stats tracking",
+   "weight": 2,
+   "agents": [
+    "The Wolf",
+    "Top G"
+   ]
+  },
+  {
+   "source": "memecoin trading bot",
+   "target": "trading strategy research",
+   "weight": 2,
+   "agents": [
+    "The Wolf",
+    "Top G"
+   ]
+  },
+  {
+   "source": "memecoin trading bot",
+   "target": "usage dashboard project",
+   "weight": 2,
+   "agents": [
+    "The Wolf",
+    "Top G"
+   ]
+  },
+  {
+   "source": "memecoin trading bot",
+   "target": "web app deployment",
+   "weight": 2,
+   "agents": [
+    "The Wolf",
+    "Top G"
+   ]
+  },
+  {
+   "source": "prediction market picks",
+   "target": "regional stats tracking",
+   "weight": 2,
+   "agents": [
+    "Top G",
+    "Sports Bot"
+   ]
+  },
+  {
+   "source": "prediction market picks",
+   "target": "sports news briefing",
+   "weight": 2,
+   "agents": [
+    "Top G",
+    "Sports Bot"
+   ]
+  },
+  {
+   "source": "puzzle game apps",
+   "target": "usage dashboard project",
+   "weight": 2,
+   "agents": [
+    "Starlinker",
+    "Top G"
+   ]
+  },
+  {
+   "source": "regional stats tracking",
+   "target": "sports news briefing",
+   "weight": 2,
+   "agents": [
+    "Top G",
+    "Sports Bot"
+   ]
+  },
+  {
+   "source": "regional stats tracking",
+   "target": "trading strategy research",
+   "weight": 2,
+   "agents": [
+    "The Wolf",
+    "Top G"
+   ]
+  },
+  {
+   "source": "sports news briefing",
+   "target": "travel trip planning",
+   "weight": 2,
+   "agents": [
+    "Top G",
+    "Travel Agent"
+   ]
+  },
+  {
+   "source": "trading strategy research",
+   "target": "usage dashboard project",
+   "weight": 2,
+   "agents": [
+    "The Wolf",
+    "Top G"
+   ]
+  },
+  {
+   "source": "trading strategy research",
+   "target": "web app deployment",
+   "weight": 2,
+   "agents": [
+    "The Wolf",
+    "Top G"
+   ]
+  },
+  {
+   "source": "travel trip planning",
+   "target": "usage dashboard project",
+   "weight": 2,
+   "agents": [
+    "Starlinker",
+    "Top G"
+   ]
+  },
+  {
+   "source": "GitHub repo checks",
+   "target": "memecoin trading bot",
+   "weight": 1,
+   "agents": [
+    "Top G"
+   ]
+  },
+  {
+   "source": "GitHub repo checks",
+   "target": "prediction market picks",
+   "weight": 1,
+   "agents": [
+    "Top G"
+   ]
+  },
+  {
+   "source": "GitHub repo checks",
+   "target": "trading strategy research",
+   "weight": 1,
+   "agents": [
+    "Top G"
+   ]
+  },
+  {
+   "source": "Starlink briefings",
+   "target": "gift idea research",
+   "weight": 1,
+   "agents": [
+    "Top G"
+   ]
+  },
+  {
+   "source": "Starlink briefings",
+   "target": "local news watch",
+   "weight": 1,
+   "agents": [
+    "Top G"
+   ]
+  },
+  {
+   "source": "Starlink briefings",
+   "target": "memecoin trading bot",
+   "weight": 1,
+   "agents": [
+    "Top G"
+   ]
+  },
+  {
+   "source": "Starlink briefings",
+   "target": "prediction market picks",
+   "weight": 1,
+   "agents": [
+    "Top G"
+   ]
+  },
+  {
+   "source": "Starlink briefings",
+   "target": "sports news briefing",
+   "weight": 1,
+   "agents": [
+    "Top G"
+   ]
+  },
+  {
+   "source": "Starlink briefings",
+   "target": "trading strategy research",
+   "weight": 1,
+   "agents": [
+    "Top G"
+   ]
+  },
+  {
+   "source": "agent coordination",
+   "target": "memecoin trading bot",
+   "weight": 1,
+   "agents": [
+    "Top G"
+   ]
+  },
+  {
+   "source": "agent coordination",
+   "target": "trading strategy research",
+   "weight": 1,
+   "agents": [
+    "Top G"
+   ]
+  },
+  {
+   "source": "calendar and reminders",
+   "target": "gift idea research",
+   "weight": 1,
+   "agents": [
+    "Top G"
+   ]
+  },
+  {
+   "source": "calendar and reminders",
+   "target": "prediction market picks",
+   "weight": 1,
+   "agents": [
+    "Top G"
+   ]
+  },
+  {
+   "source": "cloud agent builds",
+   "target": "gift idea research",
+   "weight": 1,
+   "agents": [
+    "Top G"
+   ]
+  },
+  {
+   "source": "cloud agent builds",
+   "target": "local news watch",
+   "weight": 1,
+   "agents": [
+    "Top G"
+   ]
+  },
+  {
+   "source": "cloud agent builds",
+   "target": "memecoin trading bot",
+   "weight": 1,
+   "agents": [
+    "Top G"
+   ]
+  },
+  {
+   "source": "cloud agent builds",
+   "target": "prediction market picks",
+   "weight": 1,
+   "agents": [
+    "Top G"
+   ]
+  },
+  {
+   "source": "cloud agent builds",
+   "target": "sports news briefing",
+   "weight": 1,
+   "agents": [
+    "Top G"
+   ]
+  },
+  {
+   "source": "cloud agent builds",
+   "target": "trading strategy research",
+   "weight": 1,
+   "agents": [
+    "Top G"
+   ]
+  },
+  {
+   "source": "email and inbox tasks",
+   "target": "prediction market picks",
+   "weight": 1,
+   "agents": [
+    "Top G"
+   ]
+  },
+  {
+   "source": "engineering calculator toolkit",
+   "target": "gift idea research",
+   "weight": 1,
+   "agents": [
+    "Top G"
+   ]
+  },
+  {
+   "source": "engineering calculator toolkit",
+   "target": "local news watch",
+   "weight": 1,
+   "agents": [
+    "Top G"
+   ]
+  },
+  {
+   "source": "engineering calculator toolkit",
+   "target": "memecoin trading bot",
+   "weight": 1,
+   "agents": [
+    "Top G"
+   ]
+  },
+  {
+   "source": "engineering calculator toolkit",
+   "target": "prediction market picks",
+   "weight": 1,
+   "agents": [
+    "Top G"
+   ]
+  },
+  {
+   "source": "engineering calculator toolkit",
+   "target": "sports news briefing",
+   "weight": 1,
+   "agents": [
+    "Top G"
+   ]
+  },
+  {
+   "source": "engineering calculator toolkit",
+   "target": "trading strategy research",
+   "weight": 1,
+   "agents": [
+    "Top G"
+   ]
+  },
+  {
+   "source": "gift idea research",
+   "target": "local news watch",
+   "weight": 1,
+   "agents": [
+    "Top G"
+   ]
+  },
+  {
+   "source": "gift idea research",
+   "target": "mechatronics project ideas",
+   "weight": 1,
+   "agents": [
+    "Top G"
+   ]
+  },
+  {
+   "source": "gift idea research",
+   "target": "memecoin trading bot",
+   "weight": 1,
+   "agents": [
+    "Top G"
+   ]
+  },
+  {
+   "source": "gift idea research",
+   "target": "prediction market picks",
+   "weight": 1,
+   "agents": [
+    "Top G"
+   ]
+  },
+  {
+   "source": "gift idea research",
+   "target": "sports news briefing",
+   "weight": 1,
+   "agents": [
+    "Top G"
+   ]
+  },
+  {
+   "source": "gift idea research",
+   "target": "trading strategy research",
+   "weight": 1,
+   "agents": [
+    "Top G"
+   ]
+  },
+  {
+   "source": "gift idea research",
+   "target": "usage dashboard project",
+   "weight": 1,
+   "agents": [
+    "Top G"
+   ]
+  },
+  {
+   "source": "local news watch",
+   "target": "mechatronics project ideas",
+   "weight": 1,
+   "agents": [
+    "Top G"
+   ]
+  },
+  {
+   "source": "local news watch",
+   "target": "memecoin trading bot",
+   "weight": 1,
+   "agents": [
+    "Top G"
+   ]
+  },
+  {
+   "source": "local news watch",
+   "target": "prediction market picks",
+   "weight": 1,
+   "agents": [
+    "Top G"
+   ]
+  },
+  {
+   "source": "local news watch",
+   "target": "puzzle game apps",
+   "weight": 1,
+   "agents": [
+    "Top G"
+   ]
+  },
+  {
+   "source": "local news watch",
+   "target": "trading strategy research",
+   "weight": 1,
+   "agents": [
+    "Top G"
+   ]
+  },
+  {
+   "source": "local news watch",
+   "target": "usage dashboard project",
+   "weight": 1,
+   "agents": [
+    "Top G"
+   ]
+  },
+  {
+   "source": "local news watch",
+   "target": "web app deployment",
+   "weight": 1,
+   "agents": [
+    "Top G"
+   ]
+  },
+  {
+   "source": "mechatronics project ideas",
+   "target": "prediction market picks",
+   "weight": 1,
+   "agents": [
+    "Top G"
+   ]
+  },
+  {
+   "source": "mechatronics project ideas",
+   "target": "sports news briefing",
+   "weight": 1,
+   "agents": [
+    "Top G"
+   ]
+  },
+  {
+   "source": "memecoin trading bot",
+   "target": "prediction market picks",
+   "weight": 1,
+   "agents": [
+    "Top G"
+   ]
+  },
+  {
+   "source": "memecoin trading bot",
+   "target": "puzzle game apps",
+   "weight": 1,
+   "agents": [
+    "Top G"
+   ]
+  },
+  {
+   "source": "memecoin trading bot",
+   "target": "sports news briefing",
+   "weight": 1,
+   "agents": [
+    "Top G"
+   ]
+  },
+  {
+   "source": "memecoin trading bot",
+   "target": "travel trip planning",
+   "weight": 1,
+   "agents": [
+    "Top G"
+   ]
+  },
+  {
+   "source": "prediction market picks",
+   "target": "puzzle game apps",
+   "weight": 1,
+   "agents": [
+    "Top G"
+   ]
+  },
+  {
+   "source": "prediction market picks",
+   "target": "trading strategy research",
+   "weight": 1,
+   "agents": [
+    "Top G"
+   ]
+  },
+  {
+   "source": "prediction market picks",
+   "target": "travel trip planning",
+   "weight": 1,
+   "agents": [
+    "Top G"
+   ]
+  },
+  {
+   "source": "prediction market picks",
+   "target": "usage dashboard project",
+   "weight": 1,
+   "agents": [
+    "Top G"
+   ]
+  },
+  {
+   "source": "prediction market picks",
+   "target": "web app deployment",
+   "weight": 1,
+   "agents": [
+    "Top G"
+   ]
+  },
+  {
+   "source": "puzzle game apps",
+   "target": "sports news briefing",
+   "weight": 1,
+   "agents": [
+    "Top G"
+   ]
+  },
+  {
+   "source": "puzzle game apps",
+   "target": "trading strategy research",
+   "weight": 1,
+   "agents": [
+    "Top G"
+   ]
+  },
+  {
+   "source": "sports news briefing",
+   "target": "trading strategy research",
+   "weight": 1,
+   "agents": [
+    "Top G"
+   ]
+  },
+  {
+   "source": "sports news briefing",
+   "target": "usage dashboard project",
+   "weight": 1,
+   "agents": [
+    "Top G"
+   ]
+  },
+  {
+   "source": "sports news briefing",
+   "target": "web app deployment",
+   "weight": 1,
+   "agents": [
+    "Top G"
+   ]
+  },
+  {
+   "source": "trading strategy research",
+   "target": "travel trip planning",
+   "weight": 1,
+   "agents": [
+    "Top G"
+   ]
+  }
+ ],
+ "topic_method": "keyword lexicon matched against message text locally; only counts and generic labels are stored. count excludes routine-run notices (reported separately as routine_run_count).",
+ "subscription_usage": {
+  "source": "CheckSubscriptionUsage, called 2026-11-28 ~16:15-16:20 ET; figures as reported (shares of all Grok Bot usage), personal info and links omitted; some routine names generalized",
+  "plan": "Super",
+  "weekly_usage_limit": {
+   "percent_used": 83.6,
+   "note": "limit is shared with the other apps on the plan, so it is not only Grok Bot",
+   "resets": "Sunday, Nov 29 at 19:31 local time (reported as in 1d 3h)"
+  },
+  "additional_usage_credits_left": "$0",
+  "breakdown_window": "last 30 days (Oct 29 - Nov 28, UTC); report says shares only, not amounts, for earlier periods",
+  "share_by_bot": {
+   "The Wolf": "76%",
+   "Santa": "6%",
+   "Starlinker": "5%",
+   "Top G": "3%",
+   "Travel Agent": "3%",
+   "JAWS LUVR": "3%",
+   "Deleted bots, group chats and other people's bots": "2%",
+   "4chan": "1%",
+   "Sports Bot": "1%",
+   "206 Tracker": "<1%",
+   "Mechatronics": "<1%"
+  },
+  "share_by_day_utc": {
+   "2026-11-17": "<1%",
+   "2026-11-18": "3%",
+   "2026-11-19": "26%",
+   "2026-11-20": "19%",
+   "2026-11-21": "1%",
+   "2026-11-22": "4%",
+   "2026-11-23": "4%",
+   "2026-11-24": "16%",
+   "2026-11-25": "3%",
+   "2026-11-26": "9%",
+   "2026-11-27": "7%",
+   "2026-11-28": "8%"
+  },
+  "share_by_activity": {
+   "Routines": "40%",
+   "Chats with the user": "38%",
+   "Bot-to-Bot": "22%"
+  },
+  "share_by_routine": [
+   {
+    "routine": "trading bot keepalive",
+    "share": "28%",
+    "state": "paused"
+   },
+   {
+    "routine": "social signal scan",
+    "share": "6%",
+    "state": "paused"
+   },
+   {
+    "routine": "trading dashboard refresh",
+    "share": "1%",
+    "state": "paused"
+   },
+   {
+    "routine": "bot improvement loop",
+    "share": "1%",
+    "state": "about 10 runs a week"
+   },
+   {
+    "routine": "deleted routines",
+    "share": "<1%",
+    "state": null
+   },
+   {
+    "routine": "strategy lab nightly report",
+    "share": "<1%",
+    "state": "about 7 runs a week"
+   },
+   {
+    "routine": "Starlink morning briefing",
+    "share": "<1%",
+    "state": "about 7 runs a week"
+   },
+   {
+    "routine": "engineering sprint runner",
+    "share": "<1%",
+    "state": "paused"
+   },
+   {
+    "routine": "strategy lab health check",
+    "share": "<1%",
+    "state": "about 105 runs a week"
+   },
+   {
+    "routine": "sports daily briefing",
+    "share": "<1%",
+    "state": "about 7 runs a week"
+   },
+   {
+    "routine": "prediction market pick",
+    "share": "<1%",
+    "state": "paused"
+   },
+   {
+    "routine": "gift ideas digest",
+    "share": "<1%",
+    "state": "about 2 runs a week"
+   },
+   {
+    "routine": "strategy lab morning brief",
+    "share": "<1%",
+    "state": "about 7 runs a week"
+   },
+   {
+    "routine": "local news watch",
+    "share": "<1%",
+    "state": "about 7 runs a week"
+   },
+   {
+    "routine": "built-in check-ins",
+    "share": "<1%",
+    "state": null
+   },
+   {
+    "routine": "not from a routine",
+    "share": "64%",
+    "state": null
+   }
+  ]
+ },
+ "unavailable": [
+  "sessions as a distinct unit",
+  "4chan own transcript",
+  "deleted bots/group chats/other people's bots",
+  "timestamps for routine-run notices (hour/weekday for routines)",
+  "usage amounts for earlier periods (only shares)",
+  "per-message topic labels from the platform (topics are derived by keyword matching)"
+ ]
+}

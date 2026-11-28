@@ -1,0 +1,16 @@
+/* Fraunces by Undercase Type and Outfit by The Outfit Project Authors.
+   Latin subsets. SIL Open Font License 1.1 — see fonts/OFL.txt. */
+@font-face {
+  font-family: "Fraunces";
+  font-style: normal;
+  font-weight: 500 700;
+  font-display: swap;
+  src: url("../fonts/fraunces-560.woff2") format("woff2");
+}
+@font-face {
+  font-family: "Outfit";
+  font-style: normal;
+  font-weight: 400 600;
+  font-display: swap;
+  src: url("../fonts/outfit-400.woff2") format("woff2");
+}
