@@ -6,7 +6,8 @@ import {
 const DATE = ["date", "day", "dt"];
 const WEEK = ["week", "week_start", "period"];
 const AGENT = ["agent", "bot", "name"];
-const COUNT = ["messages", "count", "message_count", "messages_searchtranscripts", "n", "hits", "value", "runs"];
+const COUNT = ["messages", "count", "message_count", "messages_searchtranscripts", "n", "hits", "value", "runs", "mentions", "primary_count"];
+const MESSAGE_METRICS = ["finn_messages", "bot_messages_to_finn", "bot_to_bot_in", "bot_to_bot_out", "routine_runs", "background_completions", "delegations_started", "system_prompts"];
 
 function rowsOf(file) {
   return asRows(file.data) || [];
@@ -76,6 +77,9 @@ function jsonTree(value, depth = 0) {
 function renderMessages(file) {
   const weekly = /week/i.test(file.name);
   const rows = rowsOf(file);
+  if (rows[0] && MESSAGE_METRICS.some((metric) => col(rows[0], [metric]) != null)) {
+    return renderMessageMetrics(file, rows, weekly);
+  }
   const pivot = pivotRows(rows, {
     x: (row) => textOf(col(row, weekly ? WEEK.concat(DATE) : DATE.concat(WEEK)) || ""),
     series: (row) => textOf(col(row, AGENT) || ""),
@@ -111,7 +115,7 @@ function renderTopicTrends(file) {
   const pivot = pivotRows(rows, {
     x: (row) => textOf(col(row, WEEK.concat(DATE)) || ""),
     series: (row) => textOf(col(row, ["topic", "label"]) || ""),
-    value: (row) => num(col(row, ["count", "hits", "n", "value"])),
+    value: (row) => num(col(row, ["mentions", "count", "hits", "n", "value"])),
   });
   pivot.labels = pivot.labels.filter(Boolean);
   pivot.series = pivot.series.filter((item) => item.name);
@@ -151,7 +155,7 @@ function renderRequestTypes(file) {
   const pivot = pivotRows(rows, {
     x: (row) => textOf(col(row, AGENT) || ""),
     series: (row) => textOf(col(row, ["request_type", "type", "turn_type", "kind"]) || ""),
-    value: (row) => num(col(row, ["count", "n", "turns", "value"])),
+    value: (row) => num(col(row, ["primary_count", "count", "n", "turns", "value"])),
     color: (name, index) => colorFor(name, index),
   });
   if (!pivot.labels.length || !pivot.series.length) return generic(file, "Expected agent, request type, and count columns. Showing the file as stored.");
@@ -246,6 +250,18 @@ function shareItems(file) {
 }
 
 function renderShares(file) {
+  const rows = rowsOf(file);
+  if (rows.length > 12 && col(rows[0], ["activity"]) != null && col(rows[0], ["period", "snapshot"]) != null) {
+    const view = section({
+      id: fileId(file.name),
+      nav: "Usage shares",
+      kicker: "Ongoing series",
+      title: "Usage shares",
+      lede: `Each row is a reported share from data/${file.name}. “<1%” is stored as written.`,
+    });
+    view.body.append(el("div", { class: "panel" }, [tableFromRows(rows)]));
+    return view;
+  }
   const items = shareItems(file);
   if (!items.length) return generic(file, "Expected a name and a share. Showing the file as stored.");
   const view = section({
@@ -263,9 +279,13 @@ function renderShares(file) {
 
 const OUTCOME_FIELDS = [
   ["corrections", ["corrections", "correction"], "count"],
+  ["that's wrong", ["thats_wrong"], "count"],
   ["re-asks", ["reasks", "re_asks", "re-asks", "reask"], "count"],
   ["abandoned asks", ["abandoned", "abandoned_asks"], "count"],
-  ["minutes to result", ["median_minutes_to_result", "minutes_to_result", "median_minutes", "time_to_result"], "minutes"],
+  ["status checks", ["status_checks"], "count"],
+  ["tasks reopened", ["tasks_reopened"], "count"],
+  ["minutes to done", ["median_minutes_task_to_done"], "minutes"],
+  ["minutes to result", ["median_minutes_to_result", "median_minutes_delegation_to_result", "minutes_to_result", "median_minutes", "time_to_result"], "minutes"],
 ];
 
 function renderOutcomes(file) {
@@ -391,6 +411,11 @@ function renderCloud(file) {
   const rows = rowsOf(file);
   const fields = [
     ["Runs", ["runs", "cloud_runs", "n"]],
+    ["Launches ok", ["launches_ok"]],
+    ["Launches failed", ["launches_failed"]],
+    ["Follow-ups", ["follow_up_replies"]],
+    ["Status checks", ["status_checks"]],
+    ["Cancels", ["cancels"]],
     ["PRs opened", ["prs_opened", "opened", "prs"]],
     ["PRs merged", ["prs_merged", "merged"]],
     ["PRs closed", ["prs_closed", "closed"]],
@@ -423,7 +448,7 @@ function renderCloud(file) {
 function renderMisroutes(file) {
   const rows = rowsOf(file).map((row) => ({
     from: textOf(col(row, ["from", "from_agent", "source"]) || ""),
-    to: textOf(col(row, ["to", "to_agent", "target"]) || ""),
+    to: textOf(col(row, ["to", "to_agent", "target"]) || col(row, ["agent"]) || ""),
     count: num(col(row, ["count", "n", "weight"])),
   })).filter((row) => row.from && row.to && row.count != null);
   if (!rows.length) return generic(file, "Expected from, to, and count columns. Showing the file as stored.");
@@ -444,6 +469,13 @@ function renderMisroutes(file) {
     track.append(el("span", { class: "fill", style: `width:${(row.count / max) * 100}%;background:#d86b9a` }));
     line.append(track, el("b", { class: "num" }, [fmt(row.count)]));
     panel.append(line);
+  }
+  const all = rowsOf(file);
+  if (all.length > rows.length) {
+    const more = el("details");
+    more.append(el("summary", {}, ["All misroute rows"]));
+    more.append(tableFromRows(all));
+    panel.append(more);
   }
   view.body.append(panel);
   return view;
@@ -611,7 +643,7 @@ function renderInsights(file) {
   const title = titleMatch ? titleMatch[1].replace(/[*_`]/g, "").trim() : (insights ? "Insights" : titleFromName(file.name));
   const view = section({
     id: insights ? "insights" : fileId(file.name),
-    nav: insights ? "Insights" : title,
+    nav: insights ? "Insights" : (/readme\.md$/i.test(file.name) ? "Schema" : title),
     kicker: "Notes",
     title,
     lede: `From data/${file.name}.`,
@@ -626,6 +658,173 @@ function sum(values) {
   return values.reduce((total, value) => total + value, 0);
 }
 
+function renderMessageMetrics(file, rows, weekly) {
+  const periodNames = weekly ? ["iso_week", "week", "week_start", "date"] : ["date", "day", "iso_week", "week"];
+  const labels = [];
+  const sums = Object.fromEntries(MESSAGE_METRICS.map((metric) => [metric, new Map()]));
+  for (const row of rows) {
+    const label = textOf(col(row, periodNames) || "");
+    if (!label) continue;
+    if (!labels.includes(label)) labels.push(label);
+    for (const metric of MESSAGE_METRICS) {
+      const value = num(col(row, [metric]));
+      if (value == null) continue;
+      sums[metric].set(label, (sums[metric].get(label) || 0) + value);
+    }
+  }
+  const series = MESSAGE_METRICS.filter((metric) => [...sums[metric].values()].some((value) => value > 0)).map((metric, index) => ({
+    name: metric.replaceAll("_", " "),
+    color: colorFor(metric, index),
+    values: labels.map((label) => sums[metric].get(label) || 0),
+  }));
+  if (!labels.length || !series.length) return generic(file, "Expected a period and message counts. Showing the file as stored.");
+  const view = section({
+    id: fileId(file.name),
+    nav: weekly ? "Weekly messages" : "Daily messages",
+    kicker: "Ongoing series",
+    title: weekly ? "Messages by week" : "Messages by day",
+    lede: `Counts from data/${file.name}, summed across agents. This is separate from the transcript-search chart above.`,
+  });
+  const panel = el("div", { class: "panel" });
+  const chart = el("div");
+  panel.append(chart);
+  view.body.append(panel);
+  mountStackedBar(chart, {
+    labels,
+    series,
+    allowNormalize: true,
+    aria: weekly ? "Weekly message kinds" : "Daily message kinds",
+  });
+  return view;
+}
+
+function renderImportance(file) {
+  const agents = file.data?.agents;
+  if (!agents || typeof agents !== "object") return generic(file);
+  const rows = Object.entries(agents)
+    .map(([agent, value]) => ({ agent, ...value }))
+    .filter((row) => num(row.score) != null)
+    .sort((a, b) => b.score - a.score);
+  if (!rows.length) return null;
+  const view = section({
+    id: "importance",
+    nav: "Importance",
+    kicker: "Scores",
+    title: "Importance",
+    lede: "Scores from data/importance.json. 4chan is not scored.",
+  });
+  const panel = el("div", { class: "panel" });
+  const chart = el("div");
+  panel.append(chart);
+  if (file.data.formula) panel.append(el("p", { class: "note" }, [file.data.formula]));
+  panel.append(dataTable(
+    ["Agent", "Score", "Active days", "Direct asks", "Outputs acted on"],
+    rows.map((row) => [row.agent, String(row.score), fmt(num(row.active_days) ?? 0), fmt(num(row.finn_direct_asks) ?? 0), fmt(num(row.outputs_acted_on) ?? 0)]),
+  ));
+  view.body.append(panel);
+  mountStackedBar(chart, {
+    labels: rows.map((row) => row.agent),
+    series: [{ name: "Score", color: "#e4a15a", values: rows.map((row) => row.score) }],
+    aria: "Importance score by agent",
+    height: 280,
+  });
+  return view;
+}
+
+export function renderBudget(files) {
+  const budgetFile = files.find((file) => /budget\.csv$/i.test(file.name));
+  const actualFile = files.find((file) => /actuals\.csv$/i.test(file.name));
+  if (!budgetFile || !actualFile) return null;
+  const budgets = rowsOf(budgetFile).map((row) => ({
+    agent: textOf(col(row, AGENT) || ""),
+    budget: num(col(row, ["budget_share_pct", "budget"])),
+    note: textOf(col(row, ["note"]) || ""),
+  })).filter((row) => row.agent && row.budget != null);
+  const actuals = rowsOf(actualFile).map((row) => ({
+    week: textOf(col(row, ["iso_week", "week"]) || ""),
+    agent: textOf(col(row, AGENT) || ""),
+    actual: num(col(row, ["actual_share_pct", "actual"])),
+    reported: textOf(col(row, ["reported"]) || ""),
+    source: textOf(col(row, ["source"]) || ""),
+  })).filter((row) => row.week && row.agent && row.actual != null);
+  if (!budgets.length || !actuals.length) return null;
+  const subscription = actuals.filter((row) => row.source.startsWith("CheckSubscription"));
+  const weeks = [...new Set(subscription.map((row) => row.week))].sort();
+  const latest = weeks[weeks.length - 1] || [...new Set(actuals.map((row) => row.week))].sort().pop();
+  const latestRows = (subscription.length ? subscription : actuals).filter((row) => row.week === latest);
+  const actualByAgent = new Map(latestRows.map((row) => [row.agent, row]));
+  const items = budgets.map((row) => ({ ...row, actual: actualByAgent.get(row.agent)?.actual ?? null }));
+  for (const row of latestRows) {
+    if (!items.some((item) => item.agent === row.agent)) items.push({ agent: row.agent, budget: null, actual: row.actual, note: "" });
+  }
+  const view = section({
+    id: "budget",
+    nav: "Budget",
+    kicker: "Plan",
+    title: "Budget vs actual",
+    lede: `Latest week in the file is ${latest}. Actual is the subscription share when that source is present. A bar turns red when actual is over 120% of budget.`,
+  });
+  const panel = el("div", { class: "panel" });
+  panel.append(drawBudgetBars(items));
+  const source = latestRows.find((row) => row.source)?.source;
+  if (source) panel.append(el("p", { class: "note" }, [source]));
+  if (weeks.length > 1) {
+    panel.append(el("h3", {}, ["Subscription share by week"]));
+    const chart = el("div");
+    panel.append(chart);
+    const agents = [...new Set(subscription.map((row) => row.agent))];
+    mountStackedBar(chart, {
+      labels: weeks,
+      series: agents.map((agent, index) => ({
+        name: agent,
+        color: colorFor(agent, index),
+        values: weeks.map((week) => subscription.find((row) => row.week === week && row.agent === agent)?.actual || 0),
+      })),
+      aria: "Subscription usage share by week and agent",
+    });
+  }
+  const svg = files.find((file) => file.name.endsWith(".svg"));
+  if (svg) {
+    panel.append(el("img", { src: `data/${svg.name}`, alt: "Budget versus actual chart shipped with the dataset" }));
+  }
+  const history = el("details");
+  history.append(el("summary", {}, ["All actual rows"]));
+  history.append(dataTable(
+    ["Week", "Agent", "Actual %", "Reported", "Source"],
+    actuals.map((row) => [row.week, row.agent, String(row.actual), row.reported, row.source]),
+  ));
+  panel.append(history);
+  view.body.append(panel);
+  return view;
+}
+
+function drawBudgetBars(items) {
+  const host = el("div", { class: "hscroll" });
+  const d3 = window.d3;
+  const width = 720;
+  const rowH = 32;
+  const labelW = 168;
+  const height = 28 + items.length * rowH;
+  const max = Math.max(...items.flatMap((item) => [item.budget || 0, item.actual || 0]), 1);
+  const scale = (value) => ((value || 0) / max) * (width - labelW - 56);
+  const svg = d3.select(host).append("svg").attr("role", "img").attr("aria-label", "Budget share versus actual share by agent").attr("width", width).attr("height", height);
+  svg.append("text").attr("x", labelW).attr("y", 14).attr("fill", "#a39c90").attr("font-size", 11).text("Budget");
+  svg.append("text").attr("x", labelW + 70).attr("y", 14).attr("fill", "#a39c90").attr("font-size", 11).text("Actual");
+  items.forEach((item, index) => {
+    const y = 24 + index * rowH;
+    svg.append("text").attr("x", 0).attr("y", y + 14).attr("fill", "#f3efe6").attr("font-size", 13).text(item.note ? `${item.agent} (${item.note})` : item.agent);
+    if (item.budget != null) {
+      svg.append("rect").attr("x", labelW).attr("y", y).attr("width", Math.max(scale(item.budget), item.budget ? 2 : 0)).attr("height", 8).attr("rx", 2).attr("fill", "#e4a15a");
+    }
+    if (item.actual != null) {
+      const over = item.budget != null && item.actual > item.budget * 1.2;
+      svg.append("rect").attr("x", labelW).attr("y", y + 12).attr("width", Math.max(scale(item.actual), item.actual ? 2 : 0)).attr("height", 8).attr("rx", 2).attr("fill", over ? "#e07a6a" : "#7eb6d6");
+      svg.append("text").attr("x", labelW + scale(Math.max(item.budget || 0, item.actual)) + 8).attr("y", y + 18).attr("fill", "#a39c90").attr("font-size", 11).text(`${item.actual}/${item.budget ?? "—"}`);
+    }
+  });
+  return host;
+}
+
 const ROUTES = [
   [/^messages_(daily|weekly)\./i, renderMessages],
   [/^topic_trends\./i, renderTopicTrends],
@@ -636,7 +835,8 @@ const ROUTES = [
   [/^projects\./i, renderProjects],
   [/^cloud_runs\./i, renderCloud],
   [/^misroutes\./i, renderMisroutes],
-  [/^insights\.md$/i, renderInsights],
+  [/(^|\/)importance\.json$/i, renderImportance],
+  [/(^|\/)insights\.md$/i, renderInsights],
   [/\.md$/i, renderInsights],
 ];
 
@@ -651,8 +851,8 @@ export function renderExtraFile(file) {
 }
 
 export const EXTRA_SLOTS = {
-  afterHero: (name) => /\.md$/i.test(name),
+  afterHero: (name) => /(^|\/)insights\.md$/i.test(name),
   afterTime: (name) => /^(messages_|topic_trends\.)/i.test(name),
-  afterAgents: (name) => /^(request_types\.|routines\.)/i.test(name),
+  afterAgents: (name) => /^(request_types\.|routines\.|importance\.json$)/i.test(name),
   afterPlan: (name) => /^(usage_shares\.|outcomes\.|projects\.|cloud_runs\.|misroutes\.)/i.test(name),
 };

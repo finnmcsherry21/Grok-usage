@@ -1,0 +1,60 @@
+{
+ "generated_et": "2026-11-28T16:58",
+ "first_event_et": "2026-11-17T14:41:00",
+ "last_event_et": "2026-11-28T16:39:00",
+ "agents_read": {
+  "Starlinker": {
+   "transcript_entries": 467,
+   "aliases": []
+  },
+  "The Wolf": {
+   "transcript_entries": 1459,
+   "aliases": [
+    "Trader Bot"
+   ]
+  },
+  "JAWS LUVR": {
+   "transcript_entries": 285,
+   "aliases": []
+  },
+  "Top G": {
+   "transcript_entries": 557,
+   "aliases": [
+    "General"
+   ]
+  },
+  "Mechatronics": {
+   "transcript_entries": 51,
+   "aliases": []
+  },
+  "Santa": {
+   "transcript_entries": 391,
+   "aliases": []
+  },
+  "Travel Agent": {
+   "transcript_entries": 211,
+   "aliases": []
+  },
+  "Basketballer": {
+   "transcript_entries": 75,
+   "aliases": [
+    "Sports Bot"
+   ]
+  },
+  "206 Tracker": {
+   "transcript_entries": 64,
+   "aliases": []
+  }
+ },
+ "not_readable": [
+  "4chan (the collecting bot; its own transcript is not readable from any bot)",
+  "deleted bots, group chats, other people's bots"
+ ],
+ "timestamp_quality": {
+  "exact": 424,
+  "turn_start": 790,
+  "interpolated": 111,
+  "parsed_from_notice": 477
+ },
+ "events": 1802
+}

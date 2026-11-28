@@ -1,0 +1,25 @@
+agent,routine,frequency,schedule_tz,timing,status,config_changes,runs_observed_in_transcript,usage_share_30d,reported_cadence,source
+Starlinker,Starlink morning briefing,daily,America/Los_Angeles,flexible,active,3,0,<1%,about 7 runs a week,transcript
+The Wolf,social signal scan,multiple times daily,UTC/default,flexible,paused,3,51,6%,paused,transcript
+The Wolf,trading dashboard refresh,daily,UTC/default,flexible,paused,4,0,1%,paused,transcript
+The Wolf,trading bot keepalive,every 5m,UTC/default,,paused,2,447,27%,paused,transcript
+The Wolf,strategy lab health check,multiple times daily,UTC/default,flexible,active,5,2,<1%,about 35 runs a week,transcript
+The Wolf,strategy lab morning brief,daily,UTC/default,flexible,active,6,0,<1%,about 7 runs a week,transcript
+The Wolf,strategy lab nightly report,daily,UTC/default,flexible,active,5,0,<1%,about 7 runs a week,transcript
+The Wolf,trading weekly review,weekly,UTC/default,flexible,active,5,0,,,transcript
+The Wolf,trading weekly summary,weekly,America/Los_Angeles,flexible,active,2,0,,,transcript
+JAWS LUVR,puzzle email digest,weekly,America/Los_Angeles,exact,active,4,0,,,transcript
+Top G,bot improvement loop,several days a week,UTC/default,flexible,active,5,0,<1%,about 10 runs a week,transcript
+Top G,engineering sprint runner,every 5m,UTC/default,,paused,7,10,<1%,paused,transcript
+Top G,tool news watch,monthly,America/Los_Angeles,,active,2,0,,,transcript
+Top G,monthly style review,monthly,UTC/default,flexible,active,2,0,,,transcript
+Top G,agent review and cleanup,weekly,America/Los_Angeles,flexible,active,2,0,,,transcript
+Mechatronics,mechatronics project digest,weekly,America/Los_Angeles,flexible,active,5,0,,,transcript
+Santa,gift ideas digest,event or unspecified,UTC/default,flexible,active,5,0,<1%,about 2 runs a week,transcript
+Travel Agent,trip events refresh,monthly or semi-monthly,America/Los_Angeles,exact,active,4,0,,,transcript
+Travel Agent,local news watch,daily,America/Los_Angeles,flexible,active,4,1,<1%,about 7 runs a week,transcript
+Basketballer,sports daily briefing,daily,America/Los_Angeles,flexible,active,4,0,<1%,about 7 runs a week,transcript
+Basketballer,prediction market pick,daily,America/Los_Angeles,flexible,paused,2,0,<1%,paused,transcript
+206 Tracker,regional stats morning drop,daily,America/Los_Angeles,exact,active,5,0,,,transcript
+4chan,repo health check,monthly or semi-monthly,,,active,,,,,4chan chat (manual)
+4chan,privacy opt-out scan,unknown,,,deleted,,,,,4chan chat (manual)

@@ -1,0 +1,60 @@
+{
+ "formula": "score = 100 * (0.3 * active_days/max_active_days + 0.4 * finn_direct_asks/max_finn_direct_asks + 0.3 * outputs_acted_on/max_outputs_acted_on). active_days = distinct ET days with a Finn message, bot message to Finn, or routine run. finn_direct_asks = Finn-typed turns (widget answers excluded). outputs_acted_on = Finn turns that directly follow a bot message to Finn and are not corrections (he engaged with the output). 4chan not scored (transcript unreadable).",
+ "computed": "2026-11-28T16:58",
+ "agents": {
+  "The Wolf": {
+   "score": 100.0,
+   "active_days": 12,
+   "finn_direct_asks": 32,
+   "outputs_acted_on": 34
+  },
+  "Santa": {
+   "score": 71.8,
+   "active_days": 4,
+   "finn_direct_asks": 29,
+   "outputs_acted_on": 29
+  },
+  "Top G": {
+   "score": 68.1,
+   "active_days": 4,
+   "finn_direct_asks": 26,
+   "outputs_acted_on": 29
+  },
+  "JAWS LUVR": {
+   "score": 63.3,
+   "active_days": 3,
+   "finn_direct_asks": 27,
+   "outputs_acted_on": 25
+  },
+  "Starlinker": {
+   "score": 46.6,
+   "active_days": 5,
+   "finn_direct_asks": 16,
+   "outputs_acted_on": 16
+  },
+  "Travel Agent": {
+   "score": 45.4,
+   "active_days": 4,
+   "finn_direct_asks": 17,
+   "outputs_acted_on": 16
+  },
+  "Basketballer": {
+   "score": 23.5,
+   "active_days": 5,
+   "finn_direct_asks": 6,
+   "outputs_acted_on": 4
+  },
+  "206 Tracker": {
+   "score": 10.1,
+   "active_days": 1,
+   "finn_direct_asks": 4,
+   "outputs_acted_on": 3
+  },
+  "Mechatronics": {
+   "score": 8.0,
+   "active_days": 1,
+   "finn_direct_asks": 3,
+   "outputs_acted_on": 2
+  }
+ }
+}

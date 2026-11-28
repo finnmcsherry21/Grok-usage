@@ -19,7 +19,7 @@ Every number is taken from the file. Replacing `data/usage.json` and refreshing 
 
 ## Adding later datasets
 
-The page also loads any other `.csv`, `.json`, or `.md` file listed in `data/catalog.json`. A missing file is not shown. `scripts/write_catalog.py` rewrites the catalog from whatever is in `data/`; the Pages workflow runs it before deploy, so pushing a new file to `main` is enough for the live site. Locally, run `python3 scripts/write_catalog.py` after adding a file.
+The current extract’s extra files are already in `data/` (see `data/README.md`). The page also loads any other `.csv`, `.json`, or `.md` file listed in `data/catalog.json`. A missing file is not shown. `scripts/write_catalog.py` rewrites the catalog from whatever is in `data/`; the Pages workflow runs it before deploy, so pushing a new file to `main` is enough for the live site. Locally, run `python3 scripts/write_catalog.py` after adding a file.
 
 Panels stay hidden until their file exists. Recognized names:
 

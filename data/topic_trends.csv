@@ -1,0 +1,29 @@
+iso_week,topic,mentions,share_pct,agents,change_vs_prev_week_pp
+2026-W47,alert time standardization,1,0.6,1,
+2026-W47,calendar and reminders,3,1.7,1,
+2026-W47,email tasks,63,34.8,1,
+2026-W47,mechatronics and robotics projects,7,3.9,1,
+2026-W47,memecoin trading bot,81,44.8,1,
+2026-W47,regional stats drops,3,1.7,1,
+2026-W47,trading strategy research,21,11.6,1,
+2026-W47,web deployment,2,1.1,1,
+2026-W48,GitHub repos and health checks,148,15.4,6,15.4
+2026-W48,Starlink work and briefings,63,6.5,4,6.5
+2026-W48,alert time standardization,45,4.7,9,4.1
+2026-W48,bot coordination and rules,10,1.0,7,1.0
+2026-W48,calendar and reminders,15,1.6,5,-0.1
+2026-W48,cloud agent builds,27,2.8,2,2.8
+2026-W48,email tasks,111,11.5,9,-23.3
+2026-W48,engineering calculator toolkit,104,10.8,2,10.8
+2026-W48,flight window viewer,2,0.2,1,0.2
+2026-W48,gift ideas and shopping,33,3.4,3,3.4
+2026-W48,local news watch,2,0.2,2,0.2
+2026-W48,mechatronics and robotics projects,33,3.4,6,-0.5
+2026-W48,memecoin trading bot,73,7.6,2,-37.2
+2026-W48,puzzle and word games,81,8.4,4,8.4
+2026-W48,regional stats drops,22,2.3,5,0.6
+2026-W48,sports news and picks,35,3.6,4,3.6
+2026-W48,trading strategy research,63,6.5,2,-5.1
+2026-W48,travel trip planning,57,5.9,7,5.9
+2026-W48,usage dashboard and analytics,16,1.7,2,1.7
+2026-W48,web deployment,24,2.5,5,1.4

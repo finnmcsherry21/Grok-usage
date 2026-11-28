@@ -1,0 +1,55 @@
+snapshot,period,bot,activity,share,share_num
+2026-11-28,last_30_days,The Wolf,total,73%,73.0
+2026-11-28,last_30_days,The Wolf,Routines,36%,36.0
+2026-11-28,last_30_days,The Wolf,Chats with the user,19%,19.0
+2026-11-28,last_30_days,The Wolf,Bot-to-Bot,18%,18.0
+2026-11-28,last_30_days,Santa,total,5%,5.0
+2026-11-28,last_30_days,Santa,Chats with the user,5%,5.0
+2026-11-28,last_30_days,Santa,Routines,<1%,0.5
+2026-11-28,last_30_days,Santa,Bot-to-Bot,<1%,0.5
+2026-11-28,last_30_days,Starlinker,total,5%,5.0
+2026-11-28,last_30_days,Starlinker,Chats with the user,3%,3.0
+2026-11-28,last_30_days,Starlinker,Bot-to-Bot,2%,2.0
+2026-11-28,last_30_days,Starlinker,Routines,<1%,0.5
+2026-11-28,last_30_days,Top G,total,4%,4.0
+2026-11-28,last_30_days,Top G,Chats with the user,2%,2.0
+2026-11-28,last_30_days,Top G,Routines,1%,1.0
+2026-11-28,last_30_days,Top G,Bot-to-Bot,1%,1.0
+2026-11-28,last_30_days,4chan,total,4%,4.0
+2026-11-28,last_30_days,4chan,Bot-to-Bot,3%,3.0
+2026-11-28,last_30_days,4chan,Chats with the user,1%,1.0
+2026-11-28,last_30_days,Travel Agent,total,3%,3.0
+2026-11-28,last_30_days,Travel Agent,Chats with the user,3%,3.0
+2026-11-28,last_30_days,Travel Agent,Bot-to-Bot,<1%,0.5
+2026-11-28,last_30_days,Travel Agent,Routines,<1%,0.5
+2026-11-28,last_30_days,JAWS LUVR,total,3%,3.0
+2026-11-28,last_30_days,JAWS LUVR,Chats with the user,3%,3.0
+2026-11-28,last_30_days,JAWS LUVR,Bot-to-Bot,<1%,0.5
+2026-11-28,last_30_days,"Deleted bots, group chats and other people's bots",total,1%,1.0
+2026-11-28,last_30_days,"Deleted bots, group chats and other people's bots",Chats with the user,1%,1.0
+2026-11-28,last_30_days,"Deleted bots, group chats and other people's bots",Routines,<1%,0.5
+2026-11-28,last_30_days,"Deleted bots, group chats and other people's bots",Bot-to-Bot,<1%,0.5
+2026-11-28,last_30_days,Basketballer,total,1%,1.0
+2026-11-28,last_30_days,Basketballer,Routines,1%,1.0
+2026-11-28,last_30_days,Basketballer,Chats with the user,<1%,0.5
+2026-11-28,last_30_days,Basketballer,Bot-to-Bot,<1%,0.5
+2026-11-28,last_30_days,206 Tracker,total,1%,1.0
+2026-11-28,last_30_days,206 Tracker,Chats with the user,1%,1.0
+2026-11-28,last_30_days,206 Tracker,Bot-to-Bot,<1%,0.5
+2026-11-28,last_30_days,Mechatronics,total,<1%,0.5
+2026-11-28,last_30_days,Mechatronics,Chats with the user,<1%,0.5
+2026-11-28,last_30_days,Mechatronics,Bot-to-Bot,<1%,0.5
+2026-11-28,this_week,The Wolf,total,46%,46.0
+2026-11-28,this_week,Santa,total,11%,11.0
+2026-11-28,this_week,Starlinker,total,9%,9.0
+2026-11-28,this_week,Top G,total,8%,8.0
+2026-11-28,this_week,4chan,total,8%,8.0
+2026-11-28,this_week,Travel Agent,total,6%,6.0
+2026-11-28,this_week,JAWS LUVR,total,6%,6.0
+2026-11-28,this_week,"Deleted bots, group chats and other people's bots",total,2%,2.0
+2026-11-28,this_week,Basketballer,total,2%,2.0
+2026-11-28,this_week,206 Tracker,total,1%,1.0
+2026-11-28,this_week,Mechatronics,total,1%,1.0
+2026-11-28,this_week,ALL,Bot-to-Bot,49%,49.0
+2026-11-28,this_week,ALL,Chats with the user,43%,43.0
+2026-11-28,this_week,ALL,Routines,8%,8.0

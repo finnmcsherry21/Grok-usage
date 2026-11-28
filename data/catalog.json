@@ -1,5 +1,27 @@
 {
   "files": [
-    "usage.json"
+    "README.md",
+    "budget/actuals.csv",
+    "budget/budget.csv",
+    "budget/budget_vs_actual.svg",
+    "cloud_runs.csv",
+    "coverage.json",
+    "hour_weekday.csv",
+    "importance.json",
+    "insights.md",
+    "messages_daily.csv",
+    "messages_weekly.csv",
+    "misroutes.csv",
+    "outcomes.csv",
+    "projects.csv",
+    "pull_requests.json",
+    "request_types.csv",
+    "routines.csv",
+    "subscription_snapshot.json",
+    "topic_shift.json",
+    "topic_trends.csv",
+    "turn_types.csv",
+    "usage.json",
+    "usage_shares.csv"
   ]
 }

@@ -1,0 +1,16 @@
+project,kind,created,last_push,commits,pages_live,prs_total,prs_merged,prs_open,prs_closed_unmerged,status
+custom-crossword-maker,public GitHub repo,2026-11-26,2026-11-26,5,True,0,0,0,0,shipped (GitHub Pages live)
+Grok-usage,public GitHub repo,2026-11-28,2026-11-28,2,False,1,1,0,0,shipped (code published)
+Machine-Learning-Machine-Vision---ME-4452-Cal-Poly-SLO,public GitHub repo,2026-09-02,2026-11-05,10,False,0,0,0,0,pre-Grok-Bot coursework
+Mechatronics-II-Romi-Code,public GitHub repo,2026-11-02,2026-11-20,23,False,0,0,0,0,pre-Grok-Bot coursework
+melina-connections,public GitHub repo,2026-11-27,2026-11-27,1,True,0,0,0,0,shipped (GitHub Pages live)
+melina-note,public GitHub repo,2026-11-27,2026-11-28,2,False,0,0,0,0,shipped (code published)
+melina-strands,public GitHub repo,2026-11-26,2026-11-27,3,True,0,0,0,0,shipped (GitHub Pages live)
+plane-window-view,public GitHub repo,2026-11-28,2026-11-28,1,False,0,0,0,0,in progress
+engineering calculator toolkit,box-only project (Starlinker),,,,,,,,,built by cloud agent; private
+trading strategy lab (paper only),box-only project (The Wolf),,,,,,,,,running via routines
+memecoin trading bot (paper),box-only project (The Wolf),,,,,,,,,paused
+regional stats plot generator,box-only project (206 Tracker),,,,,,,,,running via routine
+local-business sample websites,box-only project (Top G),,,,,,,,,built; not published
+countdown web page,box-only project (JAWS LUVR),,,,,,,,,built; not published
+Arduino message-screen gadget,box-only project (JAWS LUVR),,,,,,,,,code published in melina-note repo

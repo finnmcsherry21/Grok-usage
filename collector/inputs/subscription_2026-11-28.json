@@ -1,0 +1,70 @@
+{
+ "snapshot_et": "2026-11-28T16:55:00-05:00",
+ "source": "CheckSubscriptionUsage (no args; bot x activity, bot x routine, day x activity for last_30_days; bot, activity, routine for this_week). Shares of all Grok Bot usage; routine names generalized.",
+ "plan": "Super",
+ "weekly_limit_percent_used_all_apps": 86.1,
+ "weekly_limit_percent_used_by_grok_bot": 20.4,
+ "weekly_limit_note": "limit is shared with the other apps on the plan; Grok Bot used 20.4 of the 86.1 points used",
+ "weekly_limit_resets_et": "2026-11-29T19:31:00-05:00",
+ "additional_credits_left_usd": 0,
+ "last_30_days": {
+  "window_utc": "2026-10-29/2026-11-28",
+  "by_bot_activity": {
+   "The Wolf": {"total": "73%", "Routines": "36%", "Chats with the user": "19%", "Bot-to-Bot": "18%"},
+   "Santa": {"total": "5%", "Chats with the user": "5%", "Routines": "<1%", "Bot-to-Bot": "<1%"},
+   "Starlinker": {"total": "5%", "Chats with the user": "3%", "Bot-to-Bot": "2%", "Routines": "<1%"},
+   "Top G": {"total": "4%", "Chats with the user": "2%", "Routines": "1%", "Bot-to-Bot": "1%"},
+   "4chan": {"total": "4%", "Bot-to-Bot": "3%", "Chats with the user": "1%"},
+   "Travel Agent": {"total": "3%", "Chats with the user": "3%", "Bot-to-Bot": "<1%", "Routines": "<1%"},
+   "JAWS LUVR": {"total": "3%", "Chats with the user": "3%", "Bot-to-Bot": "<1%"},
+   "Deleted bots, group chats and other people's bots": {"total": "1%", "Chats with the user": "1%", "Routines": "<1%", "Bot-to-Bot": "<1%"},
+   "Basketballer": {"total": "1%", "Routines": "1%", "Chats with the user": "<1%", "Bot-to-Bot": "<1%"},
+   "206 Tracker": {"total": "1%", "Chats with the user": "1%", "Bot-to-Bot": "<1%"},
+   "Mechatronics": {"total": "<1%", "Chats with the user": "<1%", "Bot-to-Bot": "<1%"}
+  },
+  "by_bot_routine": [
+   ["The Wolf","trading bot keepalive","27%","paused"],
+   ["The Wolf","social signal scan","6%","paused"],
+   ["The Wolf","trading dashboard refresh","1%","paused"],
+   ["The Wolf","strategy lab nightly report","<1%","about 7 runs a week"],
+   ["The Wolf","strategy lab health check","<1%","about 35 runs a week"],
+   ["The Wolf","strategy lab morning brief","<1%","about 7 runs a week"],
+   ["The Wolf","not from a routine","39%",""],
+   ["Santa","gift ideas digest","<1%","about 2 runs a week"],
+   ["Santa","not from a routine","5%",""],
+   ["Starlinker","Starlink morning briefing","<1%","about 7 runs a week"],
+   ["Starlinker","not from a routine","5%",""],
+   ["Top G","bot improvement loop","<1%","about 10 runs a week"],
+   ["Top G","engineering sprint runner","<1%","paused"],
+   ["Top G","built-in check-ins","<1%",""],
+   ["Top G","not from a routine","4%",""],
+   ["Travel Agent","local news watch","<1%","about 7 runs a week"],
+   ["Travel Agent","not from a routine","3%",""],
+   ["Basketballer","sports daily briefing","<1%","about 7 runs a week"],
+   ["Basketballer","prediction market pick","<1%","paused"],
+   ["Basketballer","not from a routine","1%",""],
+   ["Deleted bots, group chats and other people's bots","deleted routines","<1%",""]
+  ],
+  "by_day_activity_utc": {
+   "2026-11-17": {"total": "<1%", "Chats with the user": "<1%"},
+   "2026-11-18": {"total": "3%", "Chats with the user": "3%", "Routines": "<1%"},
+   "2026-11-19": {"total": "25%", "Routines": "16%", "Chats with the user": "9%"},
+   "2026-11-20": {"total": "18%", "Routines": "18%", "Chats with the user": "<1%"},
+   "2026-11-21": {"total": "1%", "Chats with the user": "1%", "Routines": "<1%"},
+   "2026-11-22": {"total": "4%", "Chats with the user": "3%", "Routines": "1%"},
+   "2026-11-23": {"total": "4%", "Chats with the user": "3%", "Routines": "1%"},
+   "2026-11-24": {"total": "15%", "Bot-to-Bot": "9%", "Chats with the user": "5%", "Routines": "1%"},
+   "2026-11-25": {"total": "3%", "Bot-to-Bot": "2%", "Routines": "1%", "Chats with the user": "<1%"},
+   "2026-11-26": {"total": "9%", "Chats with the user": "7%", "Bot-to-Bot": "1%", "Routines": "1%"},
+   "2026-11-27": {"total": "7%", "Bot-to-Bot": "3%", "Chats with the user": "3%", "Routines": "1%"},
+   "2026-11-28": {"total": "11%", "Bot-to-Bot": "8%", "Chats with the user": "3%", "Routines": "<1%"}
+  }
+ },
+ "this_week": {
+  "window_utc": "2026-11-23/2026-11-28",
+  "by_bot": {"The Wolf": "46%", "Santa": "11%", "Starlinker": "9%", "Top G": "8%", "4chan": "8%", "Travel Agent": "6%", "JAWS LUVR": "6%", "Deleted bots, group chats and other people's bots": "2%", "Basketballer": "2%", "206 Tracker": "1%", "Mechatronics": "1%"},
+  "by_activity": {"Bot-to-Bot": "49%", "Chats with the user": "43%", "Routines": "8%"},
+  "by_routine": [["bot improvement loop","1%","about 10 runs a week"],["strategy lab nightly report","1%","about 7 runs a week"],["Starlink morning briefing","1%","about 7 runs a week"],["engineering sprint runner","<1%","paused"],["strategy lab health check","<1%","about 35 runs a week"],["sports daily briefing","<1%","about 7 runs a week"],["prediction market pick","<1%","paused"],["gift ideas digest","<1%","about 2 runs a week"],["deleted routines","<1%",""],["strategy lab morning brief","<1%","about 7 runs a week"],["local news watch","<1%","about 7 runs a week"],["built-in check-ins","<1%",""],["not from a routine","97%",""]]
+ },
+ "previous_snapshot": {"snapshot_et": "2026-11-28T16:15:00-05:00", "weekly_limit_percent_used_all_apps": 83.6}
+}

@@ -1,0 +1,45 @@
+{
+ "2026-W47": {
+  "top5": [
+   "memecoin trading bot",
+   "email tasks",
+   "trading strategy research",
+   "mechatronics and robotics projects",
+   "calendar and reminders"
+  ]
+ },
+ "2026-W48": {
+  "top5": [
+   "GitHub repos and health checks",
+   "email tasks",
+   "engineering calculator toolkit",
+   "puzzle and word games",
+   "memecoin trading bot"
+  ],
+  "new_topics": [
+   "GitHub repos and health checks",
+   "Starlink work and briefings",
+   "bot coordination and rules",
+   "cloud agent builds",
+   "engineering calculator toolkit",
+   "flight window viewer",
+   "gift ideas and shopping",
+   "local news watch",
+   "puzzle and word games",
+   "sports news and picks",
+   "travel trip planning",
+   "usage dashboard and analytics"
+  ],
+  "dropped_topics": [],
+  "risers": [
+   "GitHub repos and health checks",
+   "engineering calculator toolkit",
+   "puzzle and word games"
+  ],
+  "fallers": [
+   "memecoin trading bot",
+   "email tasks",
+   "trading strategy research"
+  ]
+ }
+}

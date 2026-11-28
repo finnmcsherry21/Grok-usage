@@ -1,4 +1,4 @@
-import { renderExtraFile, EXTRA_SLOTS } from "./extra.js";
+import { renderBudget, renderExtraFile, EXTRA_SLOTS } from "./extra.js";
 import {
   agentOrder, colorFor, dataTable, eachDate, el, fmt, formatDay, formatGenerated,
   formatRange, heatColor, hideTip, mountHeat, mountShareList, mountStackedBar,
@@ -32,6 +32,7 @@ async function loadExtra(name) {
     }
   }
   if (name.endsWith(".csv")) return { name, kind: "csv", text, data: parseCSV(text) };
+  if (name.endsWith(".svg")) return { name, kind: "svg", text, data: null };
   return { name, kind: "text", text, data: null };
 }
 
@@ -85,6 +86,8 @@ function render(usage, extraFiles) {
   blocks.push(...viewsFor(take(remaining, EXTRA_SLOTS.afterAgents)));
   blocks.push(renderClock(usage));
   blocks.push(renderPlan(usage));
+  const budgetView = renderBudget(take(remaining, (name) => name.startsWith("budget/")));
+  if (budgetView) blocks.push(budgetView);
   blocks.push(...viewsFor(take(remaining, EXTRA_SLOTS.afterPlan)));
   blocks.push(...viewsFor(remaining));
   blocks.push(renderNotes(usage));

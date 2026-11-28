@@ -8,6 +8,7 @@ export const NAMED_COLORS = {
   "JAWS LUVR": "#3cbfa0",
   "Travel Agent": "#8fa86a",
   "Sports Bot": "#a497e0",
+  Basketballer: "#a497e0",
   "206 Tracker": "#5ec8d8",
   Mechatronics: "#d4a08c",
   "4chan": "#8d887f",

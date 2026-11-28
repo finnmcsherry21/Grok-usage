@@ -8,13 +8,13 @@ import json
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1] / "data"
-ALLOW = {".csv", ".json", ".md"}
+ALLOW = {".csv", ".json", ".md", ".svg"}
 
 
 def main():
     names = sorted(
-        p.name
-        for p in ROOT.iterdir()
+        p.relative_to(ROOT).as_posix()
+        for p in ROOT.rglob("*")
         if p.is_file() and p.suffix.lower() in ALLOW and p.name != "catalog.json"
     )
     (ROOT / "catalog.json").write_text(
