@@ -1,6 +1,6 @@
 # Grok Bot usage
 
-Static dashboard of Finn’s Grok Bot usage. The live page is [https://finnmcsherry21.github.io/Grok-usage/](https://finnmcsherry21.github.io/Grok-usage/).
+Static dashboard of Finn’s Grok Bot usage. The live page is [https://finnmcsherry21.github.io/Grok-usage/](https://finnmcsherry21.github.io/Grok-usage/), published from `main` by GitHub Actions.
 
 It reads aggregates from `data/` in the browser. There is no backend, and the repository does not contain transcript text.
 
@@ -53,4 +53,4 @@ Place names that were removed from the published aggregates are not in `collecto
 
 ## Publish
 
-`.github/workflows/pages.yml` deploys the repo root with `actions/deploy-pages` on every push to `main`. The Pages source has to be **GitHub Actions** (Settings → Pages → Build and deployment → Source).
+`.github/workflows/pages.yml` deploys the repo root with `actions/deploy-pages` on every push to `main`. Pages is set to build with GitHub Actions.
