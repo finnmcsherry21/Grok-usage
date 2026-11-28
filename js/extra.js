@@ -801,26 +801,28 @@ export function renderBudget(files) {
 function drawBudgetBars(items) {
   const host = el("div", { class: "hscroll" });
   const d3 = window.d3;
-  const width = 720;
-  const rowH = 32;
-  const labelW = 168;
+  const width = 640;
+  const rowH = 34;
+  const labelW = 132;
   const height = 28 + items.length * rowH;
   const max = Math.max(...items.flatMap((item) => [item.budget || 0, item.actual || 0]), 1);
-  const scale = (value) => ((value || 0) / max) * (width - labelW - 56);
-  const svg = d3.select(host).append("svg").attr("role", "img").attr("aria-label", "Budget share versus actual share by agent").attr("width", width).attr("height", height);
+  const scale = (value) => ((value || 0) / max) * (width - labelW - 64);
+  const short = (name) => (name.length > 18 ? `${name.slice(0, 16)}…` : name);
+  const svg = d3.select(host).append("svg").attr("role", "img").attr("aria-label", "Budget share versus actual share by agent").attr("width", width).attr("height", height).attr("viewBox", `0 0 ${width} ${height}`);
   svg.append("text").attr("x", labelW).attr("y", 14).attr("fill", "#a39c90").attr("font-size", 11).text("Budget");
-  svg.append("text").attr("x", labelW + 70).attr("y", 14).attr("fill", "#a39c90").attr("font-size", 11).text("Actual");
+  svg.append("text").attr("x", labelW + 64).attr("y", 14).attr("fill", "#a39c90").attr("font-size", 11).text("Actual");
   items.forEach((item, index) => {
     const y = 24 + index * rowH;
-    svg.append("text").attr("x", 0).attr("y", y + 14).attr("fill", "#f3efe6").attr("font-size", 13).text(item.note ? `${item.agent} (${item.note})` : item.agent);
+    const label = item.note ? `${short(item.agent)} (${item.note})` : short(item.agent);
+    svg.append("text").attr("x", 0).attr("y", y + 14).attr("fill", "#f3efe6").attr("font-size", 12).text(label).append("title").text(item.agent);
     if (item.budget != null) {
       svg.append("rect").attr("x", labelW).attr("y", y).attr("width", Math.max(scale(item.budget), item.budget ? 2 : 0)).attr("height", 8).attr("rx", 2).attr("fill", "#e4a15a");
     }
     if (item.actual != null) {
       const over = item.budget != null && item.actual > item.budget * 1.2;
       svg.append("rect").attr("x", labelW).attr("y", y + 12).attr("width", Math.max(scale(item.actual), item.actual ? 2 : 0)).attr("height", 8).attr("rx", 2).attr("fill", over ? "#e07a6a" : "#7eb6d6");
-      svg.append("text").attr("x", labelW + scale(Math.max(item.budget || 0, item.actual)) + 8).attr("y", y + 18).attr("fill", "#a39c90").attr("font-size", 11).text(`${item.actual}/${item.budget ?? "—"}`);
     }
+    svg.append("text").attr("x", width - 4).attr("y", y + 16).attr("text-anchor", "end").attr("fill", "#a39c90").attr("font-size", 11).text(item.actual == null ? "" : `${item.actual}/${item.budget ?? "—"}`);
   });
   return host;
 }
