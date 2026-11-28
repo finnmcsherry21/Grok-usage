@@ -105,6 +105,12 @@ function renderHero(usage) {
   header.append(el("h1", {}, [days.length ? formatRange(days[0], days[days.length - 1]) : "Usage"]));
   const bits = [usage.timezone, usage.generated_at ? `collected ${formatGenerated(usage.generated_at)}` : "", "counts only, no transcript text"].filter(Boolean);
   header.append(el("p", { class: "dek" }, [bits.join(" · ")]));
+  header.append(el("a", {
+    class: "setup-link",
+    href: "https://github.com/finnmcsherry21/Grok-usage/blob/main/playbook/AGENT_WEB_SETUP.md",
+    target: "_blank",
+    rel: "noopener noreferrer",
+  }, ["Set up your own agent web"]));
   const kpis = el("div", { class: "kpis" });
   const cards = [
     [usage.totals?.messages_searchtranscripts, "Messages"],

@@ -4,6 +4,10 @@ Static dashboard of Finn’s Grok Bot usage. The live page is [https://finnmcshe
 
 It reads aggregates from `data/` in the browser. There is no backend, and the repository does not contain transcript text.
 
+## Set up your own agent web
+
+[playbook/AGENT_WEB_SETUP.md](playbook/AGENT_WEB_SETUP.md) is a copy-paste prompt that turns one Grok Bot into a small team of specialist bots, with the personal details left as placeholders. [playbook/REFRESH.md](playbook/REFRESH.md) is how to refresh that playbook once a month without publishing private data.
+
 ## What the page shows
 
 From `data/usage.json` (17–28 November 2026, America/New_York):

@@ -71,6 +71,17 @@ h2 { margin: 4px 0 8px; font-size: clamp(28px, 4vw, 40px); line-height: 1.05; }
 h3 { margin: 0 0 8px; font-size: 22px; letter-spacing: -0.02em; }
 .dek, .lede { color: var(--muted); max-width: 68ch; }
 .dek { margin: 14px 0 0; }
+.setup-link {
+  display: inline-block;
+  margin-top: 16px;
+  padding: 8px 14px;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  color: var(--ink);
+  text-decoration: none;
+  background: rgba(228, 161, 90, 0.14);
+}
+.setup-link:hover { border-color: var(--brass); }
 .lede { margin: 0 0 14px; }
 
 .kpis {
