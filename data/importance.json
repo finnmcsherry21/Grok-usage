@@ -1,59 +1,65 @@
 {
  "formula": "score = 100 * (0.3 * active_days/max_active_days + 0.4 * finn_direct_asks/max_finn_direct_asks + 0.3 * outputs_acted_on/max_outputs_acted_on). active_days = distinct ET days with a Finn message, bot message to Finn, or routine run. finn_direct_asks = Finn-typed turns (widget answers excluded). outputs_acted_on = Finn turns that directly follow a bot message to Finn and are not corrections (he engaged with the output). 4chan not scored (transcript unreadable).",
- "computed": "2026-11-28T16:58",
+ "computed": "2026-11-30T06:09",
  "agents": {
   "The Wolf": {
-   "score": 100.0,
-   "active_days": 12,
-   "finn_direct_asks": 32,
-   "outputs_acted_on": 34
-  },
-  "Santa": {
-   "score": 71.8,
-   "active_days": 4,
-   "finn_direct_asks": 29,
-   "outputs_acted_on": 29
+   "score": 84.7,
+   "active_days": 13,
+   "finn_direct_asks": 35,
+   "outputs_acted_on": 37
   },
   "Top G": {
-   "score": 68.1,
-   "active_days": 4,
-   "finn_direct_asks": 26,
-   "outputs_acted_on": 29
+   "score": 83.8,
+   "active_days": 6,
+   "finn_direct_asks": 45,
+   "outputs_acted_on": 47
   },
-  "JAWS LUVR": {
-   "score": 63.3,
-   "active_days": 3,
-   "finn_direct_asks": 27,
-   "outputs_acted_on": 25
+  "Santa": {
+   "score": 56.5,
+   "active_days": 5,
+   "finn_direct_asks": 29,
+   "outputs_acted_on": 30
   },
   "Starlinker": {
-   "score": 46.6,
-   "active_days": 5,
-   "finn_direct_asks": 16,
-   "outputs_acted_on": 16
+   "score": 51.3,
+   "active_days": 7,
+   "finn_direct_asks": 23,
+   "outputs_acted_on": 23
+  },
+  "JAWS LUVR": {
+   "score": 49.8,
+   "active_days": 4,
+   "finn_direct_asks": 27,
+   "outputs_acted_on": 26
   },
   "Travel Agent": {
-   "score": 45.4,
-   "active_days": 4,
-   "finn_direct_asks": 17,
-   "outputs_acted_on": 16
+   "score": 41.4,
+   "active_days": 5,
+   "finn_direct_asks": 20,
+   "outputs_acted_on": 19
+  },
+  "Mechatronics": {
+   "score": 35.4,
+   "active_days": 2,
+   "finn_direct_asks": 21,
+   "outputs_acted_on": 19
   },
   "Basketballer": {
-   "score": 23.5,
-   "active_days": 5,
+   "score": 22.4,
+   "active_days": 6,
    "finn_direct_asks": 6,
-   "outputs_acted_on": 4
+   "outputs_acted_on": 5
   },
   "206 Tracker": {
-   "score": 10.1,
+   "score": 7.8,
    "active_days": 1,
    "finn_direct_asks": 4,
    "outputs_acted_on": 3
   },
-  "Mechatronics": {
-   "score": 8.0,
+  "Home improvement bot": {
+   "score": 7.1,
    "active_days": 1,
-   "finn_direct_asks": 3,
+   "finn_direct_asks": 4,
    "outputs_acted_on": 2
   }
  }

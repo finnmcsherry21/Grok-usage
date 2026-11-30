@@ -1,5 +1,6 @@
 agent,launches_ok,launches_failed,follow_up_replies,status_checks,cancels,source
-Starlinker,1,0,22,2,0,transcript
 Top G,1,0,0,2,2,transcript
+Starlinker,2,0,25,3,0,transcript
 Santa,0,5,0,2,0,transcript
-4chan,2,,,,,"4chan chat (manual, lower bound)"
+Travel Agent,1,0,1,0,0,transcript
+4chan,5,,,,,"4chan chat (manual, lower bound)"

@@ -1,11 +1,12 @@
 agent,finn_requests,corrections,thats_wrong,retry_after_connection_fix,re_asks,status_checks,bot_questions_dismissed,tasks_tracked,tasks_done,tasks_for_review,tasks_open,tasks_canceled,tasks_reopened,median_minutes_task_to_done,median_minutes_delegation_to_result,delegations_measured
-Starlinker,16,1,0,0,0,0,0,4,3,1,0,0,1,6.0,5.5,4
-The Wolf,32,2,0,0,0,0,0,6,5,0,1,0,2,14.0,8.0,36
-JAWS LUVR,27,2,0,2,0,0,0,4,4,0,0,0,2,9.0,6.0,10
-Top G,26,1,0,0,0,0,1,6,2,0,3,1,2,1.0,1.0,1
-Mechatronics,3,1,0,0,0,0,0,1,1,0,0,0,0,3.0,3.0,2
+Top G,45,4,0,0,0,0,1,9,5,0,3,1,2,0.5,5.0,5
+Starlinker,23,1,0,0,0,0,0,4,3,1,0,0,1,6.0,5.0,5
+The Wolf,35,2,0,0,0,0,0,6,5,0,1,0,2,14.0,8.0,33
 Santa,29,0,0,3,0,0,0,11,10,0,0,1,2,6.0,7.0,17
-Travel Agent,17,3,0,0,0,0,0,3,3,0,0,0,3,12.0,6.0,8
+Home improvement bot,4,2,0,0,0,0,0,1,1,0,0,0,0,7.0,6.5,2
+Mechatronics,21,2,0,0,0,0,2,2,1,1,0,0,1,4.0,7.0,6
 Basketballer,6,2,0,0,0,0,0,0,0,0,0,0,0,,,0
 206 Tracker,4,1,0,0,0,0,0,1,1,0,0,0,0,9.0,7.0,1
-ALL,160,13,0,5,0,0,1,36,29,1,4,2,12,7.0,7.0,79
+JAWS LUVR,27,2,0,2,0,0,0,4,4,0,0,0,2,9.0,6.0,10
+Travel Agent,20,3,0,0,0,0,0,4,3,1,0,0,3,14.5,7.0,9
+ALL,214,19,0,5,0,0,3,42,33,3,4,2,13,6.5,6.0,88

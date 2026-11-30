@@ -1,42 +1,31 @@
 agent,request_type,primary_count,any_count
-Starlinker,build_code,2,2
+Top G,bot_admin,10,10
+Top G,build_code,12,20
+Top G,data_stats,0,3
+Top G,email_messaging,1,1
+Top G,finance_trading,1,4
+Top G,other,18,18
+Top G,research_question,1,14
+Top G,scheduling_reminders,1,3
+Top G,shopping_gifts,0,4
+Top G,sports,0,2
+Top G,travel,1,4
+Starlinker,build_code,8,8
 Starlinker,data_stats,0,2
 Starlinker,email_messaging,1,1
 Starlinker,other,5,5
 Starlinker,research_question,4,8
-Starlinker,scheduling_reminders,1,1
+Starlinker,scheduling_reminders,2,2
 Starlinker,shopping_gifts,3,3
 The Wolf,bot_admin,1,1
-The Wolf,build_code,7,8
+The Wolf,build_code,8,9
 The Wolf,data_stats,0,4
 The Wolf,email_messaging,0,1
-The Wolf,finance_trading,9,15
-The Wolf,other,9,9
+The Wolf,finance_trading,9,16
+The Wolf,other,11,11
 The Wolf,research_question,6,18
 The Wolf,scheduling_reminders,0,1
 The Wolf,shopping_gifts,0,4
-JAWS LUVR,build_code,18,18
-JAWS LUVR,data_stats,0,1
-JAWS LUVR,email_messaging,1,4
-JAWS LUVR,other,6,6
-JAWS LUVR,research_question,2,8
-JAWS LUVR,scheduling_reminders,0,1
-Top G,bot_admin,4,4
-Top G,build_code,9,11
-Top G,data_stats,0,1
-Top G,email_messaging,1,1
-Top G,finance_trading,1,3
-Top G,other,9,9
-Top G,research_question,0,8
-Top G,scheduling_reminders,1,3
-Top G,shopping_gifts,0,2
-Top G,sports,0,1
-Top G,travel,1,3
-Mechatronics,build_code,1,1
-Mechatronics,finance_trading,1,1
-Mechatronics,research_question,0,1
-Mechatronics,scheduling_reminders,1,1
-Mechatronics,travel,0,1
 Santa,build_code,11,11
 Santa,data_stats,0,2
 Santa,email_messaging,1,3
@@ -44,12 +33,17 @@ Santa,other,8,8
 Santa,research_question,5,10
 Santa,shopping_gifts,3,4
 Santa,travel,1,1
-Travel Agent,build_code,2,2
-Travel Agent,other,3,3
-Travel Agent,research_question,7,8
-Travel Agent,scheduling_reminders,1,1
-Travel Agent,sports,0,1
-Travel Agent,travel,4,5
+Home improvement bot,email_messaging,1,1
+Home improvement bot,other,3,3
+Mechatronics,build_code,6,6
+Mechatronics,data_stats,0,1
+Mechatronics,email_messaging,1,1
+Mechatronics,finance_trading,1,1
+Mechatronics,other,9,9
+Mechatronics,research_question,2,6
+Mechatronics,scheduling_reminders,1,1
+Mechatronics,shopping_gifts,1,1
+Mechatronics,travel,0,1
 Basketballer,build_code,2,2
 Basketballer,finance_trading,1,1
 Basketballer,other,1,1
@@ -61,3 +55,15 @@ Basketballer,sports,2,4
 206 Tracker,other,1,1
 206 Tracker,research_question,0,1
 206 Tracker,scheduling_reminders,1,1
+JAWS LUVR,build_code,18,18
+JAWS LUVR,data_stats,0,1
+JAWS LUVR,email_messaging,1,4
+JAWS LUVR,other,6,6
+JAWS LUVR,research_question,2,8
+JAWS LUVR,scheduling_reminders,0,1
+Travel Agent,build_code,4,4
+Travel Agent,other,4,4
+Travel Agent,research_question,7,9
+Travel Agent,scheduling_reminders,1,1
+Travel Agent,sports,0,1
+Travel Agent,travel,4,5

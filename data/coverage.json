@@ -1,48 +1,52 @@
 {
- "generated_et": "2026-11-28T16:58",
+ "generated_et": "2026-11-30T06:09",
  "first_event_et": "2026-11-17T14:41:00",
- "last_event_et": "2026-11-28T16:39:00",
+ "last_event_et": "2026-11-30T08:41:00",
  "agents_read": {
-  "Starlinker": {
-   "transcript_entries": 467,
-   "aliases": []
-  },
-  "The Wolf": {
-   "transcript_entries": 1459,
-   "aliases": [
-    "Trader Bot"
-   ]
-  },
-  "JAWS LUVR": {
-   "transcript_entries": 285,
-   "aliases": []
-  },
   "Top G": {
-   "transcript_entries": 557,
+   "transcript_entries": 854,
    "aliases": [
     "General"
    ]
   },
-  "Mechatronics": {
-   "transcript_entries": 51,
+  "Starlinker": {
+   "transcript_entries": 686,
    "aliases": []
+  },
+  "The Wolf": {
+   "transcript_entries": 1547,
+   "aliases": [
+    "Trader Bot"
+   ]
   },
   "Santa": {
-   "transcript_entries": 391,
+   "transcript_entries": 434,
    "aliases": []
   },
-  "Travel Agent": {
-   "transcript_entries": 211,
+  "Home improvement bot": {
+   "transcript_entries": 61,
+   "aliases": []
+  },
+  "Mechatronics": {
+   "transcript_entries": 202,
    "aliases": []
   },
   "Basketballer": {
-   "transcript_entries": 75,
+   "transcript_entries": 116,
    "aliases": [
     "Sports Bot"
    ]
   },
   "206 Tracker": {
-   "transcript_entries": 64,
+   "transcript_entries": 92,
+   "aliases": []
+  },
+  "JAWS LUVR": {
+   "transcript_entries": 300,
+   "aliases": []
+  },
+  "Travel Agent": {
+   "transcript_entries": 298,
    "aliases": []
   }
  },
@@ -51,10 +55,10 @@
   "deleted bots, group chats, other people's bots"
  ],
  "timestamp_quality": {
-  "exact": 424,
-  "turn_start": 790,
-  "interpolated": 111,
-  "parsed_from_notice": 477
+  "exact": 551,
+  "turn_start": 998,
+  "interpolated": 142,
+  "parsed_from_notice": 476
  },
- "events": 1802
+ "events": 2167
 }
