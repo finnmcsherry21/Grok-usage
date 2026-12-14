@@ -25,7 +25,7 @@ PRE_BOT_REPOS={'Machine-Learning-Machine-Vision---ME-4452-Cal-Poly-SLO','Mechatr
 # 4chan chat itself and must be updated by hand by whoever runs the refresh from 4chan).
 FOURCHAN_KNOWN={
  'finn_messages_lower_bound':46,   # message ids t0u..t45u seen as of 2026-11-30
- 'cloud_agent_launches_known':['finnmcsherry21/Grok-usage','finnmcsherry21/plane-window-view','finnmcsherry21/starlinker','finnmcsherry21/fraternity-family-tree','(private repo)'],
+ 'cloud_agent_launches_known':['finnmcsherry21/Grok-usage','finnmcsherry21/plane-window-view','finnmcsherry21/starlinker','finnmcsherry21/fraternity-family-tree','finnmcsherry21/family-tree','(private repo)'],
  'routines_known':[{'label':'repo health check','frequency':'biweekly','status':'active'},
                    {'label':'privacy opt-out scan','frequency':'unknown','status':'deleted'},
                    {'label':'usage data refresh','frequency':'weekly','status':'active'},

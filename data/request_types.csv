@@ -1,69 +1,88 @@
 agent,request_type,primary_count,any_count
-Top G,bot_admin,10,10
-Top G,build_code,12,20
-Top G,data_stats,0,3
-Top G,email_messaging,1,1
-Top G,finance_trading,1,4
-Top G,other,18,18
-Top G,research_question,1,14
-Top G,scheduling_reminders,1,3
-Top G,shopping_gifts,0,4
-Top G,sports,0,2
-Top G,travel,1,4
-Starlinker,build_code,8,8
-Starlinker,data_stats,0,2
-Starlinker,email_messaging,1,1
-Starlinker,other,5,5
-Starlinker,research_question,4,8
-Starlinker,scheduling_reminders,2,2
-Starlinker,shopping_gifts,3,3
+Travel Agent,build_code,4,4
+Travel Agent,email_messaging,1,2
+Travel Agent,finance_trading,1,1
+Travel Agent,other,8,8
+Travel Agent,research_question,13,17
+Travel Agent,scheduling_reminders,1,1
+Travel Agent,sports,0,1
+Travel Agent,travel,7,8
 The Wolf,bot_admin,1,1
 The Wolf,build_code,8,9
-The Wolf,data_stats,0,4
-The Wolf,email_messaging,0,1
-The Wolf,finance_trading,9,16
-The Wolf,other,11,11
-The Wolf,research_question,6,18
+The Wolf,data_stats,1,5
+The Wolf,email_messaging,1,2
+The Wolf,finance_trading,11,18
+The Wolf,other,13,13
+The Wolf,research_question,7,20
 The Wolf,scheduling_reminders,0,1
 The Wolf,shopping_gifts,0,4
-Santa,build_code,11,11
-Santa,data_stats,0,2
-Santa,email_messaging,1,3
-Santa,other,8,8
-Santa,research_question,5,10
-Santa,shopping_gifts,3,4
-Santa,travel,1,1
-Home improvement bot,email_messaging,1,1
-Home improvement bot,other,3,3
-Mechatronics,build_code,6,6
-Mechatronics,data_stats,0,1
-Mechatronics,email_messaging,1,1
-Mechatronics,finance_trading,1,1
-Mechatronics,other,9,9
-Mechatronics,research_question,2,6
-Mechatronics,scheduling_reminders,1,1
-Mechatronics,shopping_gifts,1,1
-Mechatronics,travel,0,1
+Creator bot,build_code,10,10
+Creator bot,data_stats,2,2
+Creator bot,email_messaging,4,4
+Creator bot,finance_trading,0,2
+Creator bot,other,30,30
+Creator bot,research_question,2,6
+Creator bot,scheduling_reminders,2,3
 Basketballer,build_code,2,2
 Basketballer,finance_trading,1,1
 Basketballer,other,1,1
 Basketballer,research_question,0,3
-Basketballer,scheduling_reminders,0,2
+Basketballer,scheduling_reminders,1,3
 Basketballer,sports,2,4
+Mechatronics,bot_admin,3,3
+Mechatronics,build_code,35,35
+Mechatronics,data_stats,2,10
+Mechatronics,email_messaging,6,7
+Mechatronics,finance_trading,1,1
+Mechatronics,other,79,79
+Mechatronics,research_question,33,56
+Mechatronics,scheduling_reminders,3,3
+Mechatronics,shopping_gifts,1,4
+Mechatronics,travel,0,1
+Top G,bot_admin,12,12
+Top G,build_code,21,31
+Top G,data_stats,0,5
+Top G,email_messaging,2,3
+Top G,finance_trading,1,7
+Top G,other,46,46
+Top G,research_question,11,31
+Top G,scheduling_reminders,2,6
+Top G,shopping_gifts,0,6
+Top G,sports,0,4
+Top G,travel,1,4
 206 Tracker,data_stats,1,2
 206 Tracker,finance_trading,1,1
 206 Tracker,other,1,1
 206 Tracker,research_question,0,1
 206 Tracker,scheduling_reminders,1,1
+206 Tracker,shopping_gifts,1,1
+Starlinker,build_code,9,9
+Starlinker,data_stats,0,2
+Starlinker,email_messaging,1,2
+Starlinker,other,5,5
+Starlinker,research_question,4,10
+Starlinker,scheduling_reminders,2,2
+Starlinker,shopping_gifts,3,3
+Starlinker,sports,1,1
+Santa,build_code,16,16
+Santa,data_stats,0,2
+Santa,email_messaging,1,3
+Santa,other,11,11
+Santa,research_question,5,11
+Santa,shopping_gifts,6,8
+Santa,travel,1,1
 JAWS LUVR,build_code,18,18
-JAWS LUVR,data_stats,0,1
-JAWS LUVR,email_messaging,1,4
+JAWS LUVR,data_stats,0,4
+JAWS LUVR,email_messaging,4,7
 JAWS LUVR,other,6,6
 JAWS LUVR,research_question,2,8
 JAWS LUVR,scheduling_reminders,0,1
-Travel Agent,build_code,4,4
-Travel Agent,other,4,4
-Travel Agent,research_question,7,9
-Travel Agent,scheduling_reminders,1,1
-Travel Agent,sports,0,1
-Travel Agent,travel,4,5
+Builder bot,build_code,1,1
+Builder bot,data_stats,1,1
+Builder bot,finance_trading,0,1
+Builder bot,other,4,4
+Builder bot,research_question,1,1
+Home improvement bot,build_code,1,1
+Home improvement bot,data_stats,1,1
+Home improvement bot,email_messaging,3,3
+Home improvement bot,other,7,7

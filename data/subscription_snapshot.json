@@ -1,112 +1,26 @@
 {
- "snapshot_et": "2026-11-30T08:50:00-05:00",
- "source": "CheckSubscriptionUsage (no args; bot x activity, bot x routine, day x activity for last_30_days; bot, activity, routine for this_week). Shares of all Grok Bot usage; routine names generalized.",
+ "snapshot_et": "2026-12-14T08:37:00-05:00",
+ "source": "CheckSubscriptionUsage (no args; bot x activity for last_30_days; bot and activity and routine for this_week). Shares of all Grok Bot usage; routine names generalized. The last_30_days bot x routine and day x activity breakdowns were unavailable on 2026-12-14, so those two are left empty rather than carried over.",
  "plan": "Super",
- "weekly_limit_percent_used_all_apps": 30.2,
- "weekly_limit_percent_used_by_grok_bot": 3.5,
- "weekly_limit_note": "limit is shared with the other apps on the plan; Grok Bot used 3.5 of the 30.2 points used",
- "weekly_limit_resets_et": "2026-12-06T19:31:00-05:00",
+ "weekly_limit_percent_used_all_apps": 9.6,
+ "weekly_limit_percent_used_by_grok_bot": 7.2,
+ "weekly_limit_note": "limit is shared with the other apps on the plan; Grok Bot used 7.2 of the 9.6 points used",
+ "weekly_limit_resets_et": "2026-12-20T19:31:00-05:00",
  "additional_credits_left_usd": 0,
  "previous_snapshot": {
-  "snapshot_et": "2026-11-28T16:55:00-05:00",
-  "weekly_limit_percent_used_all_apps": 86.1
+  "snapshot_et": "2026-11-30T08:50:00-05:00",
+  "weekly_limit_percent_used_all_apps": 30.2
  },
- "by_day_activity_utc_30d": {
-  "2026-11-17": {
-   "total": "<1%",
-   "Chats with the user": "<1%"
-  },
-  "2026-11-18": {
-   "total": "2%",
-   "Chats with the user": "2%",
-   "Routines": "<1%"
-  },
-  "2026-11-19": {
-   "total": "22%",
-   "Routines": "14%",
-   "Chats with the user": "8%"
-  },
-  "2026-11-20": {
-   "total": "16%",
-   "Routines": "16%",
-   "Chats with the user": "<1%"
-  },
-  "2026-11-21": {
-   "total": "1%",
-   "Chats with the user": "1%",
-   "Routines": "<1%"
-  },
-  "2026-11-22": {
-   "total": "3%",
-   "Chats with the user": "2%",
-   "Routines": "1%"
-  },
-  "2026-11-23": {
-   "total": "4%",
-   "Chats with the user": "3%",
-   "Routines": "1%"
-  },
-  "2026-11-24": {
-   "total": "14%",
-   "Bot-to-Bot": "9%",
-   "Chats with the user": "4%",
-   "Routines": "1%"
-  },
-  "2026-11-25": {
-   "total": "2%",
-   "Bot-to-Bot": "2%",
-   "Routines": "<1%",
-   "Chats with the user": "<1%"
-  },
-  "2026-11-26": {
-   "total": "8%",
-   "Chats with the user": "7%",
-   "Bot-to-Bot": "1%",
-   "Routines": "<1%"
-  },
-  "2026-11-27": {
-   "total": "6%",
-   "Bot-to-Bot": "3%",
-   "Chats with the user": "3%",
-   "Routines": "<1%"
-  },
-  "2026-11-28": {
-   "total": "14%",
-   "Bot-to-Bot": "9%",
-   "Chats with the user": "5%",
-   "Routines": "<1%"
-  },
-  "2026-11-30": {
-   "total": "8%",
-   "Chats with the user": "6%",
-   "Bot-to-Bot": "2%",
-   "Routines": "<1%"
-  }
- },
+ "by_day_activity_utc_30d": {},
  "this_week_by_routine": [
   [
-   "strategy lab nightly report",
-   "1%",
-   "about 7 runs a week"
-  ],
-  [
-   "deleted routines",
-   "1%",
-   ""
-  ],
-  [
    "usage data refresh",
-   "<1%",
+   "1%",
    "about 1 run a week"
   ],
   [
-   "other routine",
-   "<1%",
-   "paused"
-  ],
-  [
    "not from a routine",
-   "98%",
+   "99%",
    ""
   ]
  ]

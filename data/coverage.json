@@ -1,52 +1,60 @@
 {
- "generated_et": "2026-11-30T06:09",
+ "generated_et": "2026-12-14T05:38",
  "first_event_et": "2026-11-17T14:41:00",
- "last_event_et": "2026-11-30T08:41:00",
+ "last_event_et": "2026-12-14T03:42:00",
  "agents_read": {
-  "Top G": {
-   "transcript_entries": 854,
-   "aliases": [
-    "General"
-   ]
-  },
-  "Starlinker": {
-   "transcript_entries": 686,
+  "Travel Agent": {
+   "transcript_entries": 523,
    "aliases": []
   },
   "The Wolf": {
-   "transcript_entries": 1547,
+   "transcript_entries": 1778,
    "aliases": [
     "Trader Bot"
    ]
   },
-  "Santa": {
-   "transcript_entries": 434,
-   "aliases": []
-  },
-  "Home improvement bot": {
-   "transcript_entries": 61,
-   "aliases": []
-  },
-  "Mechatronics": {
-   "transcript_entries": 202,
+  "Creator bot": {
+   "transcript_entries": 727,
    "aliases": []
   },
   "Basketballer": {
-   "transcript_entries": 116,
+   "transcript_entries": 164,
    "aliases": [
     "Sports Bot"
    ]
   },
+  "Mechatronics": {
+   "transcript_entries": 2128,
+   "aliases": []
+  },
+  "Top G": {
+   "transcript_entries": 1494,
+   "aliases": [
+    "General"
+   ]
+  },
   "206 Tracker": {
-   "transcript_entries": 92,
+   "transcript_entries": 168,
+   "aliases": []
+  },
+  "Starlinker": {
+   "transcript_entries": 778,
+   "aliases": []
+  },
+  "Santa": {
+   "transcript_entries": 559,
    "aliases": []
   },
   "JAWS LUVR": {
-   "transcript_entries": 300,
+   "transcript_entries": 454,
    "aliases": []
   },
-  "Travel Agent": {
-   "transcript_entries": 298,
+  "Builder bot": {
+   "transcript_entries": 188,
+   "aliases": []
+  },
+  "Home improvement bot": {
+   "transcript_entries": 236,
    "aliases": []
   }
  },
@@ -55,10 +63,10 @@
   "deleted bots, group chats, other people's bots"
  ],
  "timestamp_quality": {
-  "exact": 551,
-  "turn_start": 998,
-  "interpolated": 142,
-  "parsed_from_notice": 476
+  "exact": 1283,
+  "turn_start": 2045,
+  "interpolated": 227,
+  "parsed_from_notice": 483
  },
- "events": 2167
+ "events": 4038
 }

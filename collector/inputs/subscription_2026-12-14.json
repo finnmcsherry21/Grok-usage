@@ -1,0 +1,140 @@
+{
+ "snapshot_et": "2026-12-14T08:37:00-05:00",
+ "source": "CheckSubscriptionUsage (no args; bot x activity for last_30_days; bot and activity and routine for this_week). Shares of all Grok Bot usage; routine names generalized. The last_30_days bot x routine and day x activity breakdowns were unavailable on 2026-12-14, so those two are left empty rather than carried over.",
+ "plan": "Super",
+ "weekly_limit_percent_used_all_apps": 9.6,
+ "weekly_limit_percent_used_by_grok_bot": 7.2,
+ "weekly_limit_note": "limit is shared with the other apps on the plan; Grok Bot used 7.2 of the 9.6 points used",
+ "weekly_limit_resets_et": "2026-12-20T19:31:00-05:00",
+ "additional_credits_left_usd": 0,
+ "last_30_days": {
+  "window_utc": "2026-11-14/2026-12-14",
+  "by_bot_activity": {
+   "Mechatronics": {
+    "total": "39%",
+    "Chats with the user": "37%",
+    "Routines": "1%",
+    "Bot-to-Bot": "1%"
+   },
+   "The Wolf": {
+    "total": "22%",
+    "Routines": "10%",
+    "Chats with the user": "6%",
+    "Bot-to-Bot": "6%"
+   },
+   "4chan": {
+    "total": "12%",
+    "Chats with the user": "10%",
+    "Bot-to-Bot": "1%",
+    "Routines": "1%"
+   },
+   "Creator bot": {
+    "total": "5%",
+    "Chats with the user": "5%",
+    "Routines": "<1%",
+    "Bot-to-Bot": "<1%"
+   },
+   "Travel Agent": {
+    "total": "5%",
+    "Chats with the user": "4%",
+    "Routines": "1%",
+    "Bot-to-Bot": "<1%"
+   },
+   "Santa": {
+    "total": "4%",
+    "Chats with the user": "4%",
+    "Routines": "<1%",
+    "Bot-to-Bot": "<1%"
+   },
+   "Top G": {
+    "total": "4%",
+    "Chats with the user": "3%",
+    "Routines": "1%",
+    "Bot-to-Bot": "<1%"
+   },
+   "JAWS LUVR": {
+    "total": "3%",
+    "Chats with the user": "3%",
+    "Bot-to-Bot": "<1%",
+    "Routines": "<1%"
+   },
+   "Starlinker": {
+    "total": "2%",
+    "Chats with the user": "1%",
+    "Bot-to-Bot": "1%",
+    "Routines": "<1%"
+   },
+   "Home improvement bot": {
+    "total": "1%",
+    "Chats with the user": "1%",
+    "Routines": "<1%",
+    "Bot-to-Bot": "<1%"
+   },
+   "Builder bot": {
+    "total": "1%",
+    "Chats with the user": "1%"
+   },
+   "206 Tracker": {
+    "total": "1%",
+    "Routines": "1%",
+    "Chats with the user": "<1%",
+    "Bot-to-Bot": "<1%"
+   },
+   "Basketballer": {
+    "total": "1%",
+    "Routines": "1%",
+    "Chats with the user": "<1%",
+    "Bot-to-Bot": "<1%"
+   },
+   "Deleted bots, group chats and other people's bots": {
+    "total": "<1%",
+    "Chats with the user": "<1%",
+    "Routines": "<1%",
+    "Bot-to-Bot": "<1%"
+   },
+   "Unlisted new bot": {
+    "total": "<1%",
+    "Chats with the user": "<1%"
+   }
+  },
+  "by_bot_routine": [],
+  "by_day_activity_utc": {}
+ },
+ "this_week": {
+  "window_utc": "2026-12-14/2026-12-14",
+  "by_bot": {
+   "JAWS LUVR": "37%",
+   "Travel Agent": "20%",
+   "Builder bot": "16%",
+   "The Wolf": "7%",
+   "Top G": "5%",
+   "Mechatronics": "5%",
+   "4chan": "5%",
+   "Home improvement bot": "3%",
+   "Creator bot": "2%",
+   "Unlisted new bot": "<1%",
+   "Deleted bots, group chats and other people's bots": "<1%"
+  },
+  "by_activity": {
+   "Chats with the user": "96%",
+   "Bot-to-Bot": "2%",
+   "Routines": "2%"
+  },
+  "by_routine": [
+   [
+    "usage data refresh",
+    "1%",
+    "about 1 run a week"
+   ],
+   [
+    "not from a routine",
+    "99%",
+    ""
+   ]
+  ]
+ },
+ "previous_snapshot": {
+  "snapshot_et": "2026-11-30T08:50:00-05:00",
+  "weekly_limit_percent_used_all_apps": 30.2
+ }
+}

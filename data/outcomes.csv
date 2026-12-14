@@ -1,12 +1,14 @@
 agent,finn_requests,corrections,thats_wrong,retry_after_connection_fix,re_asks,status_checks,bot_questions_dismissed,tasks_tracked,tasks_done,tasks_for_review,tasks_open,tasks_canceled,tasks_reopened,median_minutes_task_to_done,median_minutes_delegation_to_result,delegations_measured
-Top G,45,4,0,0,0,0,1,9,5,0,3,1,2,0.5,5.0,5
-Starlinker,23,1,0,0,0,0,0,4,3,1,0,0,1,6.0,5.0,5
-The Wolf,35,2,0,0,0,0,0,6,5,0,1,0,2,14.0,8.0,33
-Santa,29,0,0,3,0,0,0,11,10,0,0,1,2,6.0,7.0,17
-Home improvement bot,4,2,0,0,0,0,0,1,1,0,0,0,0,7.0,6.5,2
-Mechatronics,21,2,0,0,0,0,2,2,1,1,0,0,1,4.0,7.0,6
-Basketballer,6,2,0,0,0,0,0,0,0,0,0,0,0,,,0
-206 Tracker,4,1,0,0,0,0,0,1,1,0,0,0,0,9.0,7.0,1
-JAWS LUVR,27,2,0,2,0,0,0,4,4,0,0,0,2,9.0,6.0,10
-Travel Agent,20,3,0,0,0,0,0,4,3,1,0,0,3,14.5,7.0,9
-ALL,214,19,0,5,0,0,3,42,33,3,4,2,13,6.5,6.0,88
+Travel Agent,35,3,0,0,0,0,0,9,8,1,0,0,4,12.0,7.0,9
+The Wolf,42,3,0,0,0,0,0,9,7,0,2,0,2,14.0,8.0,36
+Creator bot,50,2,0,0,0,0,0,7,4,3,0,0,1,8.0,,0
+Basketballer,7,2,0,0,0,0,0,0,0,0,0,0,0,,,0
+Mechatronics,163,20,2,1,4,0,2,25,20,1,3,1,5,10.0,44.5,46
+Top G,96,10,1,0,0,0,1,14,10,0,3,1,2,2.0,4.5,6
+206 Tracker,5,1,0,0,0,0,0,1,1,0,0,0,0,9.0,7.0,1
+Starlinker,25,1,0,0,0,0,0,5,4,1,0,0,1,6.0,5.0,5
+Santa,40,2,0,3,0,0,0,15,12,0,2,1,3,6.0,7.0,21
+JAWS LUVR,30,2,0,2,1,0,0,5,5,0,0,0,2,10.0,6.0,10
+Builder bot,7,0,0,0,0,0,0,6,6,0,0,0,0,4.5,,0
+Home improvement bot,12,2,0,0,0,0,0,3,3,0,0,0,0,17.0,6.5,2
+ALL,512,48,3,6,5,0,3,99,80,6,10,3,20,7.0,8.5,136

@@ -45,35 +45,83 @@
  "2026-W49": {
   "top5": [
    "GitHub repos and health checks",
-   "web deployment",
-   "alert time standardization",
-   "engineering calculator toolkit",
-   "Starlink work and briefings"
+   "mechatronics and robotics projects",
+   "email tasks",
+   "Starlink work and briefings",
+   "alert time standardization"
   ],
   "new_topics": [],
   "dropped_topics": [
-   "bot coordination and rules",
-   "calendar and reminders",
-   "flight window viewer",
-   "gift ideas and shopping",
-   "local news watch",
+   "local news watch"
+  ],
+  "risers": [
    "mechatronics and robotics projects",
+   "GitHub repos and health checks",
+   "email tasks"
+  ],
+  "fallers": [
+   "engineering calculator toolkit",
    "memecoin trading bot",
+   "alert time standardization"
+  ]
+ },
+ "2026-W50": {
+  "top5": [
+   "mechatronics and robotics projects",
+   "email tasks",
+   "GitHub repos and health checks",
+   "Starlink work and briefings",
+   "travel trip planning"
+  ],
+  "new_topics": [
+   "privacy and data brokers"
+  ],
+  "dropped_topics": [
+   "cloud agent builds",
+   "flight window viewer"
+  ],
+  "risers": [
+   "mechatronics and robotics projects",
+   "travel trip planning",
+   "email tasks"
+  ],
+  "fallers": [
+   "GitHub repos and health checks",
+   "usage dashboard and analytics",
+   "puzzle and word games"
+  ]
+ },
+ "2026-W51": {
+  "top5": [
+   "GitHub repos and health checks",
+   "email tasks",
+   "mechatronics and robotics projects",
+   "web deployment",
+   "engineering calculator toolkit"
+  ],
+  "new_topics": [
+   "cloud agent builds"
+  ],
+  "dropped_topics": [
+   "alert time standardization",
+   "gift ideas and shopping",
+   "memecoin trading bot",
+   "privacy and data brokers",
    "puzzle and word games",
    "regional stats drops",
    "sports news and picks",
-   "travel trip planning",
+   "trading strategy research",
    "usage dashboard and analytics"
   ],
   "risers": [
    "GitHub repos and health checks",
-   "web deployment",
-   "cloud agent builds"
+   "calendar and reminders",
+   "web deployment"
   ],
   "fallers": [
-   "puzzle and word games",
-   "memecoin trading bot",
-   "travel trip planning"
+   "mechatronics and robotics projects",
+   "Starlink work and briefings",
+   "gift ideas and shopping"
   ]
  }
 }

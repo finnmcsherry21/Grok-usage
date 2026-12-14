@@ -1,51 +1,61 @@
 agent,turn_type,count
-Top G,user_direct,51
-Top G,routine_run,10
-Top G,bot_to_bot,76
-Top G,background_task,28
-Top G,system,15
-Starlinker,user_direct,24
-Starlinker,routine_run,0
-Starlinker,bot_to_bot,16
-Starlinker,background_task,30
-Starlinker,system,13
-The Wolf,user_direct,39
-The Wolf,routine_run,501
-The Wolf,bot_to_bot,25
-The Wolf,background_task,71
-The Wolf,system,12
-Santa,user_direct,30
-Santa,routine_run,0
-Santa,bot_to_bot,9
-Santa,background_task,13
-Santa,system,9
-Home improvement bot,user_direct,4
-Home improvement bot,routine_run,0
-Home improvement bot,bot_to_bot,5
-Home improvement bot,background_task,1
-Home improvement bot,system,4
-Mechatronics,user_direct,22
-Mechatronics,routine_run,0
-Mechatronics,bot_to_bot,8
-Mechatronics,background_task,4
-Mechatronics,system,12
-Basketballer,user_direct,7
-Basketballer,routine_run,0
-Basketballer,bot_to_bot,8
-Basketballer,background_task,5
-Basketballer,system,3
-206 Tracker,user_direct,4
-206 Tracker,routine_run,0
-206 Tracker,bot_to_bot,8
-206 Tracker,background_task,1
-206 Tracker,system,3
-JAWS LUVR,user_direct,28
-JAWS LUVR,routine_run,0
-JAWS LUVR,bot_to_bot,7
-JAWS LUVR,background_task,8
-JAWS LUVR,system,6
-Travel Agent,user_direct,22
-Travel Agent,routine_run,1
-Travel Agent,bot_to_bot,9
+Travel Agent,user_direct,37
+Travel Agent,routine_run,12
+Travel Agent,bot_to_bot,10
 Travel Agent,background_task,10
-Travel Agent,system,7
+Travel Agent,system,27
+The Wolf,user_direct,46
+The Wolf,routine_run,508
+The Wolf,bot_to_bot,31
+The Wolf,background_task,84
+The Wolf,system,43
+Creator bot,user_direct,57
+Creator bot,routine_run,0
+Creator bot,bot_to_bot,1
+Creator bot,background_task,0
+Creator bot,system,61
+Basketballer,user_direct,8
+Basketballer,routine_run,0
+Basketballer,bot_to_bot,9
+Basketballer,background_task,8
+Basketballer,system,14
+Mechatronics,user_direct,170
+Mechatronics,routine_run,1
+Mechatronics,bot_to_bot,11
+Mechatronics,background_task,38
+Mechatronics,system,145
+Top G,user_direct,107
+Top G,routine_run,15
+Top G,bot_to_bot,88
+Top G,background_task,33
+Top G,system,44
+206 Tracker,user_direct,5
+206 Tracker,routine_run,0
+206 Tracker,bot_to_bot,9
+206 Tracker,background_task,4
+206 Tracker,system,15
+Starlinker,user_direct,26
+Starlinker,routine_run,0
+Starlinker,bot_to_bot,19
+Starlinker,background_task,34
+Starlinker,system,26
+Santa,user_direct,41
+Santa,routine_run,0
+Santa,bot_to_bot,10
+Santa,background_task,17
+Santa,system,15
+JAWS LUVR,user_direct,31
+JAWS LUVR,routine_run,1
+JAWS LUVR,bot_to_bot,8
+JAWS LUVR,background_task,8
+JAWS LUVR,system,32
+Builder bot,user_direct,7
+Builder bot,routine_run,0
+Builder bot,bot_to_bot,0
+Builder bot,background_task,0
+Builder bot,system,23
+Home improvement bot,user_direct,12
+Home improvement bot,routine_run,1
+Home improvement bot,bot_to_bot,8
+Home improvement bot,background_task,1
+Home improvement bot,system,22

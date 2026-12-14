@@ -1,35 +1,39 @@
 agent,record_type,from_agent,finn_requests,count,share_pct,relayed_finn_requests,detail
-Top G,out_of_specialty_asks,,45,0,0.0,,
-Starlinker,out_of_specialty_asks,,23,4,17.4,,shopping_gifts:3;email_messaging:1
-The Wolf,out_of_specialty_asks,,35,0,0.0,,
-Santa,out_of_specialty_asks,,29,2,6.9,,travel:1;email_messaging:1
-Home improvement bot,out_of_specialty_asks,,4,0,0.0,,
-Mechatronics,out_of_specialty_asks,,21,3,14.3,,finance_trading:1;shopping_gifts:1;email_messaging:1
-Basketballer,out_of_specialty_asks,,6,2,33.3,,build_code:2
-206 Tracker,out_of_specialty_asks,,4,1,25.0,,finance_trading:1
-JAWS LUVR,out_of_specialty_asks,,27,0,0.0,,
-Travel Agent,out_of_specialty_asks,,20,4,20.0,,build_code:4
-Top G,bot_to_bot_received,The Wolf,,26,,1,
-The Wolf,bot_to_bot_received,Top G,,25,,4,
-Top G,bot_to_bot_received,Starlinker,,24,,4,
-Starlinker,bot_to_bot_received,Top G,,16,,3,
-Santa,bot_to_bot_received,Top G,,9,,4,
-Travel Agent,bot_to_bot_received,Top G,,9,,3,
-Mechatronics,bot_to_bot_received,Top G,,8,,3,
-Basketballer,bot_to_bot_received,Top G,,8,,3,
-206 Tracker,bot_to_bot_received,Top G,,8,,3,
-JAWS LUVR,bot_to_bot_received,Top G,,7,,3,
-Top G,bot_to_bot_received,4chan,,5,,0,
-Home improvement bot,bot_to_bot_received,Top G,,5,,1,
-Top G,bot_to_bot_received,Mechatronics,,4,,0,
+Travel Agent,out_of_specialty_asks,,35,6,17.1,,build_code:4;finance_trading:1;email_messaging:1
+The Wolf,out_of_specialty_asks,,42,1,2.4,,email_messaging:1
+Creator bot,out_of_specialty_asks,,50,0,0.0,,
+Basketballer,out_of_specialty_asks,,7,2,28.6,,build_code:2
+Mechatronics,out_of_specialty_asks,,163,10,6.1,,email_messaging:6;data_stats:2;finance_trading:1;shopping_gifts:1
+Top G,out_of_specialty_asks,,96,0,0.0,,
+206 Tracker,out_of_specialty_asks,,5,2,40.0,,finance_trading:1;shopping_gifts:1
+Starlinker,out_of_specialty_asks,,25,5,20.0,,shopping_gifts:3;email_messaging:1;sports:1
+Santa,out_of_specialty_asks,,40,2,5.0,,travel:1;email_messaging:1
+JAWS LUVR,out_of_specialty_asks,,30,0,0.0,,
+Builder bot,out_of_specialty_asks,,7,0,0.0,,
+Home improvement bot,out_of_specialty_asks,,12,0,0.0,,
+The Wolf,bot_to_bot_received,Top G,,31,,5,
+Top G,bot_to_bot_received,The Wolf,,30,,1,
+Top G,bot_to_bot_received,Starlinker,,28,,4,
+Starlinker,bot_to_bot_received,Top G,,19,,4,
+Mechatronics,bot_to_bot_received,Top G,,11,,5,
+Travel Agent,bot_to_bot_received,Top G,,10,,4,
+Santa,bot_to_bot_received,Top G,,10,,5,
+Basketballer,bot_to_bot_received,Top G,,9,,4,
+206 Tracker,bot_to_bot_received,Top G,,9,,4,
+JAWS LUVR,bot_to_bot_received,Top G,,8,,4,
+Home improvement bot,bot_to_bot_received,Top G,,8,,2,
+Top G,bot_to_bot_received,4chan,,7,,0,
+Top G,bot_to_bot_received,Mechatronics,,5,,0,
 Top G,bot_to_bot_received,206 Tracker,,4,,2,
 Top G,bot_to_bot_received,JAWS LUVR,,4,,0,
 Top G,bot_to_bot_received,Basketballer,,4,,0,
 Top G,bot_to_bot_received,Santa,,2,,0,
+Creator bot,bot_to_bot_received,Top G,,1,,1,
 Top G,bot_to_bot_received,deleted bot,,1,,0,
 Top G,bot_to_bot_received,Home improvement bot,,1,,0,
 Top G,bot_to_bot_received,Travel Agent,,1,,0,
-4chan,bot_to_bot_sent_to_unreadable,Top G,,17,,,
+Top G,bot_to_bot_received,Creator bot,,1,,0,
+4chan,bot_to_bot_sent_to_unreadable,Top G,,22,,,
 other/unreadable bot,bot_to_bot_sent_to_unreadable,Starlinker,,5,,,
 other/unreadable bot,bot_to_bot_sent_to_unreadable,JAWS LUVR,,4,,,
 deleted bot,bot_to_bot_sent_to_unreadable,Top G,,1,,,
