@@ -1,9 +1,6 @@
 {
   "files": [
     "README.md",
-    "budget/actuals.csv",
-    "budget/budget.csv",
-    "budget/budget_vs_actual.svg",
     "cloud_runs.csv",
     "coverage.json",
     "hour_weekday.csv",

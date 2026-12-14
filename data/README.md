@@ -25,9 +25,6 @@ These are aggregate counts, shares and generic topic labels describing how Finn 
 | cloud_runs.csv | agent | launches_ok, launches_failed, follow_up_replies, status_checks, cancels |
 | misroutes.csv | record | `out_of_specialty_asks` (requests whose primary type is outside the bot's specialty, from collector/config.py), `bot_to_bot_received` (pair counts, plus how many relay a request from Finn), `bot_to_bot_sent_to_unreadable` |
 | importance.json | agent | score 0–100 plus its inputs. The formula is stored in the file. |
-| budget/budget.csv | agent | budget_share_pct (starting budget set by Finn; edit it by hand, the collector never overwrites it) |
-| budget/actuals.csv | iso_week × agent × source | actual_share_pct. `CheckSubscriptionUsage this_week` is the real usage share; `transcript event share` is a proxy that excludes 4chan. Append-only, one new real row set each week. |
-| budget/budget_vs_actual.svg | chart | budget bars vs the actual share this week. Red means more than 120% of budget. |
 | coverage.json | run | date range, transcript entries per bot, timestamp quality, unreadable sources |
 | insights.md | text | suggestions backed by the files above |
 

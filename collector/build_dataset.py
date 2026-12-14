@@ -7,7 +7,7 @@ from config import *
 PRIVATE=os.environ.get('GU_PRIVATE','/workspace/grok-usage-data/private_scratch/')
 OUT=os.environ.get('GU_OUT','/workspace/grok-usage-data/dataset/')
 COLL=os.path.dirname(os.path.abspath(__file__))
-os.makedirs(OUT+'budget',exist_ok=True)
+os.makedirs(OUT,exist_ok=True)
 E=[json.loads(l) for l in open(PRIVATE+'events.jsonl')]
 META=json.load(open(PRIVATE+'_meta.json'))
 ROUT=json.load(open(PRIVATE+'routines.json')); TASKS=json.load(open(PRIVATE+'tasks.json')); CLOUD=json.load(open(PRIVATE+'cloud.json'))
@@ -180,26 +180,6 @@ outp=collections.Counter((e['agent'],e['target']) for e in E if e['kind']=='send
 for (s,r),n in outp.most_common():
     if r in('4chan','other/unreadable bot','deleted bot'): rows.append({'agent':r,'record_type':'bot_to_bot_sent_to_unreadable','from_agent':s,'count':n})
 wcsv('misroutes.csv',rows,['agent','record_type','from_agent','finn_requests','count','share_pct','relayed_finn_requests','detail'])
-# ---------- budget ----------
-BUDGET={'The Wolf':25,'Starlinker':15,'Top G':15,'4chan':15,'Travel Agent':8,'Santa':7,'JAWS LUVR':5,'Mechatronics':4,'Basketballer':3,'206 Tracker':2,'reserve':1}
-bp=OUT+'budget/budget.csv'
-if not os.path.exists(bp):
-    wcsv('budget/budget.csv',[{'agent':a,'budget_share_pct':v,'note':'seasonal' if a=='Santa' else ''} for a,v in BUDGET.items()],['agent','budget_share_pct','note'])
-BUD={r['agent']:float(r['budget_share_pct']) for r in csv.DictReader(open(bp))}
-act=[]
-tw_=SUB['this_week']; wk=week(dt(SUB['snapshot_et']).replace(tzinfo=None))
-for b,v in tw_['by_bot'].items(): act.append({'iso_week':wk,'agent':b,'actual_share_pct':pct(v),'reported':v,'source':'CheckSubscriptionUsage this_week (snapshot '+SUB['snapshot_et'][:10]+')'})
-# transcript proxy: share of non-system events per week (excludes 4chan)
-for w in sorted({k[0] for k in weekly}):
-    tot_e=sum(sum(weekly[(w,a)].values())-weekly[(w,a)]['system_prompts'] for a in AG)
-    for a in AG:
-        n=sum(weekly[(w,a)].values())-weekly[(w,a)]['system_prompts']
-        if n: act.append({'iso_week':w,'agent':a,'actual_share_pct':round(100*n/tot_e,1),'reported':'','source':'transcript event share (proxy; 4chan excluded)'})
-p=OUT+'budget/actuals.csv'
-keys={(r['iso_week'],r['source'][:20]) for r in act}
-if os.path.exists(p): act=[r for r in csv.DictReader(open(p)) if (r['iso_week'],r['source'][:20]) not in keys]+act
-act.sort(key=lambda r:(r['iso_week'],r['source'],r['agent']))
-wcsv('budget/actuals.csv',act,['iso_week','agent','actual_share_pct','reported','source'])
 # ---------- importance ----------
 days=collections.defaultdict(set)
 for e in E:
@@ -221,20 +201,6 @@ for a in AG:
     imp[a]={'score':round(s,1),'active_days':dcount[a],'finn_direct_asks':direct[a],'outputs_acted_on':acted[a]}
 json.dump({'formula':'score = 100 * (0.3 * active_days/max_active_days + 0.4 * finn_direct_asks/max_finn_direct_asks + 0.3 * outputs_acted_on/max_outputs_acted_on). active_days = distinct ET days with a Finn message, bot message to Finn, or routine run. finn_direct_asks = Finn-typed turns (widget answers excluded). outputs_acted_on = Finn turns that directly follow a bot message to Finn and are not corrections (he engaged with the output). 4chan not scored (transcript unreadable).',
  'computed':NOW.isoformat(timespec='minutes'),'agents':dict(sorted(imp.items(),key=lambda x:-x[1]['score']))},open(OUT+'importance.json','w'),indent=1)
-# ---------- budget vs actual SVG ----------
-names=list(BUDGET); W=760; rowh=26; H=70+rowh*len(names)
-actmap={r['agent']:float(r['actual_share_pct']) for r in act if r['iso_week']==wk and r['source'].startswith('CheckSub')}
-mx=max(max(BUDGET.values()),max(actmap.values() or [0]))
-sx=lambda v:v/mx*(W-260)
-svg=[f'<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" font-family="sans-serif" font-size="12"><rect width="100%" height="100%" fill="#0d1117"/>',
-     f'<text x="10" y="22" fill="#e6edf3" font-size="15">Grok Bot usage: budget vs actual share, {wk}</text>',
-     '<rect x="10" y="34" width="12" height="10" fill="#30363d" stroke="#8b949e"/><text x="26" y="43" fill="#c9d1d9">budget %</text><rect x="100" y="34" width="12" height="10" fill="#58a6ff"/><text x="116" y="43" fill="#c9d1d9">actual % (CheckSubscriptionUsage this week)</text>']
-for i,a in enumerate(names):
-    y=60+i*rowh; b=BUDGET[a]; v=actmap.get(a,0)
-    col='#f85149' if v>b*1.2 else '#58a6ff'
-    svg+= [f'<text x="10" y="{y+14}" fill="#c9d1d9">{a}</text>',f'<rect x="130" y="{y}" width="{sx(b):.1f}" height="18" fill="#30363d" stroke="#8b949e"/>',
-           f'<rect x="130" y="{y+5}" width="{sx(v):.1f}" height="8" fill="{col}"/>',f'<text x="{140+sx(max(b,v)):.1f}" y="{y+14}" fill="#8b949e">{v:g} / {b:g}</text>']
-svg.append('</svg>'); open(OUT+'budget/budget_vs_actual.svg','w').write('\n'.join(svg))
 # ---------- coverage ----------
 tss=[dt(e['ts']) for e in E if e.get('ts')]
 json.dump({'generated_et':NOW.isoformat(timespec='minutes'),'first_event_et':min(tss).isoformat(),'last_event_et':max(tss).isoformat(),
