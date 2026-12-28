@@ -1,61 +1,65 @@
 {
- "generated_et": "2026-12-14T05:38",
+ "generated_et": "2026-12-29T02:41",
  "first_event_et": "2026-11-17T14:41:00",
- "last_event_et": "2026-12-14T03:42:00",
+ "last_event_et": "2026-12-28T04:15:00",
  "agents_read": {
-  "Travel Agent": {
-   "transcript_entries": 523,
+  "Hey Doc": {
+   "transcript_entries": 240,
    "aliases": []
   },
+  "Home improvement bot": {
+   "transcript_entries": 498,
+   "aliases": []
+  },
+  "Mechatronics": {
+   "transcript_entries": 4370,
+   "aliases": []
+  },
+  "Starlinker": {
+   "transcript_entries": 1011,
+   "aliases": []
+  },
+  "JAWS LUVR": {
+   "transcript_entries": 646,
+   "aliases": []
+  },
+  "Basketballer": {
+   "transcript_entries": 207,
+   "aliases": [
+    "Sports Bot"
+   ]
+  },
   "The Wolf": {
-   "transcript_entries": 1778,
+   "transcript_entries": 2316,
    "aliases": [
     "Trader Bot"
    ]
   },
   "Creator bot": {
-   "transcript_entries": 727,
-   "aliases": []
-  },
-  "Basketballer": {
-   "transcript_entries": 164,
-   "aliases": [
-    "Sports Bot"
-   ]
-  },
-  "Mechatronics": {
-   "transcript_entries": 2128,
-   "aliases": []
-  },
-  "Top G": {
-   "transcript_entries": 1494,
-   "aliases": [
-    "General"
-   ]
-  },
-  "206 Tracker": {
-   "transcript_entries": 168,
-   "aliases": []
-  },
-  "Starlinker": {
-   "transcript_entries": 778,
-   "aliases": []
-  },
-  "Santa": {
-   "transcript_entries": 559,
-   "aliases": []
-  },
-  "JAWS LUVR": {
-   "transcript_entries": 454,
+   "transcript_entries": 1158,
    "aliases": []
   },
   "Builder bot": {
-   "transcript_entries": 188,
+   "transcript_entries": 1549,
    "aliases": []
   },
-  "Home improvement bot": {
-   "transcript_entries": 236,
+  "206 Tracker": {
+   "transcript_entries": 434,
    "aliases": []
+  },
+  "Travel Agent": {
+   "transcript_entries": 1366,
+   "aliases": []
+  },
+  "Santa": {
+   "transcript_entries": 692,
+   "aliases": []
+  },
+  "Top G": {
+   "transcript_entries": 3722,
+   "aliases": [
+    "General"
+   ]
   }
  },
  "not_readable": [
@@ -63,10 +67,10 @@
   "deleted bots, group chats, other people's bots"
  ],
  "timestamp_quality": {
-  "exact": 1283,
-  "turn_start": 2045,
-  "interpolated": 227,
-  "parsed_from_notice": 483
+  "exact": 2688,
+  "turn_start": 3728,
+  "interpolated": 288,
+  "parsed_from_notice": 496
  },
- "events": 4038
+ "events": 7200
 }

@@ -62,7 +62,7 @@
   "fallers": [
    "engineering calculator toolkit",
    "memecoin trading bot",
-   "alert time standardization"
+   "travel trip planning"
   ]
  },
  "2026-W50": {
@@ -82,8 +82,8 @@
   ],
   "risers": [
    "mechatronics and robotics projects",
-   "travel trip planning",
-   "email tasks"
+   "email tasks",
+   "gift ideas and shopping"
   ],
   "fallers": [
    "GitHub repos and health checks",
@@ -94,34 +94,86 @@
  "2026-W51": {
   "top5": [
    "GitHub repos and health checks",
-   "email tasks",
    "mechatronics and robotics projects",
-   "web deployment",
-   "engineering calculator toolkit"
+   "Starlink work and briefings",
+   "travel trip planning",
+   "email tasks"
+  ],
+  "new_topics": [
+   "cloud agent builds"
+  ],
+  "dropped_topics": [
+   "privacy and data brokers"
+  ],
+  "risers": [
+   "GitHub repos and health checks",
+   "travel trip planning",
+   "web deployment"
+  ],
+  "fallers": [
+   "mechatronics and robotics projects",
+   "email tasks",
+   "gift ideas and shopping"
+  ]
+ },
+ "2026-W52": {
+  "top5": [
+   "GitHub repos and health checks",
+   "travel trip planning",
+   "mechatronics and robotics projects",
+   "email tasks",
+   "Starlink work and briefings"
+  ],
+  "new_topics": [
+   "flight window viewer"
+  ],
+  "dropped_topics": [
+   "cloud agent builds"
+  ],
+  "risers": [
+   "travel trip planning",
+   "calendar and reminders",
+   "regional stats drops"
+  ],
+  "fallers": [
+   "GitHub repos and health checks",
+   "Starlink work and briefings",
+   "mechatronics and robotics projects"
+  ]
+ },
+ "2026-W53": {
+  "top5": [
+   "mechatronics and robotics projects",
+   "GitHub repos and health checks",
+   "travel trip planning",
+   "cloud agent builds",
+   "bot coordination and rules"
   ],
   "new_topics": [
    "cloud agent builds"
   ],
   "dropped_topics": [
    "alert time standardization",
+   "calendar and reminders",
+   "email tasks",
+   "engineering calculator toolkit",
+   "flight window viewer",
    "gift ideas and shopping",
    "memecoin trading bot",
-   "privacy and data brokers",
    "puzzle and word games",
-   "regional stats drops",
    "sports news and picks",
    "trading strategy research",
-   "usage dashboard and analytics"
-  ],
-  "risers": [
-   "GitHub repos and health checks",
-   "calendar and reminders",
    "web deployment"
   ],
-  "fallers": [
+  "risers": [
    "mechatronics and robotics projects",
-   "Starlink work and briefings",
-   "gift ideas and shopping"
+   "cloud agent builds",
+   "bot coordination and rules"
+  ],
+  "fallers": [
+   "email tasks",
+   "travel trip planning",
+   "engineering calculator toolkit"
   ]
  }
 }

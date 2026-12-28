@@ -1,22 +1,187 @@
 {
- "snapshot_et": "2026-12-14T08:37:00-05:00",
- "source": "CheckSubscriptionUsage (no args; bot x activity for last_30_days; bot and activity and routine for this_week). Shares of all Grok Bot usage; routine names generalized. The last_30_days bot x routine and day x activity breakdowns were unavailable on 2026-12-14, so those two are left empty rather than carried over.",
+ "snapshot_et": "2026-12-28T08:37:00-05:00",
+ "source": "CheckSubscriptionUsage (no args; bot x activity, bot x routine, and day x activity for last_30_days; bot, activity, and routine for this_week). Shares of all Grok Bot usage; routine names generalized. Activity label Bot is stored as Bot-to-Bot to match earlier snapshots.",
  "plan": "Super",
- "weekly_limit_percent_used_all_apps": 9.6,
- "weekly_limit_percent_used_by_grok_bot": 7.2,
- "weekly_limit_note": "limit is shared with the other apps on the plan; Grok Bot used 7.2 of the 9.6 points used",
- "weekly_limit_resets_et": "2026-12-20T19:31:00-05:00",
+ "weekly_limit_percent_used_all_apps": 8.7,
+ "weekly_limit_percent_used_by_grok_bot": 6.3,
+ "weekly_limit_note": "limit is shared with the other apps on the plan; Grok Bot used 6.3 of the 8.7 points used",
+ "weekly_limit_resets_et": "2027-01-03T19:31:00-05:00",
  "additional_credits_left_usd": 0,
  "previous_snapshot": {
-  "snapshot_et": "2026-11-30T08:50:00-05:00",
-  "weekly_limit_percent_used_all_apps": 30.2
+  "snapshot_et": "2026-12-14T08:37:00-05:00",
+  "weekly_limit_percent_used_all_apps": 9.6
  },
- "by_day_activity_utc_30d": {},
+ "by_day_activity_utc_30d": {
+  "2026-11-28": {
+   "total": "3%",
+   "Bot-to-Bot": "2%",
+   "Chats with the user": "1%",
+   "Routines": "<1%"
+  },
+  "2026-11-30": {
+   "total": "3%",
+   "Chats with the user": "3%",
+   "Bot-to-Bot": "<1%",
+   "Routines": "<1%"
+  },
+  "2026-12-01": {
+   "total": "1%",
+   "Routines": "1%",
+   "Chats with the user": "<1%",
+   "Bot-to-Bot": "<1%"
+  },
+  "2026-12-02": {
+   "total": "<1%",
+   "Routines": "<1%",
+   "Chats with the user": "<1%"
+  },
+  "2026-12-03": {
+   "total": "<1%",
+   "Chats with the user": "<1%",
+   "Routines": "<1%"
+  },
+  "2026-12-04": {
+   "total": "<1%",
+   "Chats with the user": "<1%",
+   "Routines": "<1%"
+  },
+  "2026-12-05": {
+   "total": "15%",
+   "Chats with the user": "15%",
+   "Bot-to-Bot": "<1%",
+   "Routines": "<1%"
+  },
+  "2026-12-06": {
+   "total": "1%",
+   "Chats with the user": "1%",
+   "Routines": "<1%"
+  },
+  "2026-12-07": {
+   "total": "1%",
+   "Routines": "1%",
+   "Bot-to-Bot": "<1%",
+   "Chats with the user": "<1%"
+  },
+  "2026-12-08": {
+   "total": "4%",
+   "Chats with the user": "4%",
+   "Routines": "<1%"
+  },
+  "2026-12-09": {
+   "total": "4%",
+   "Chats with the user": "4%",
+   "Routines": "<1%"
+  },
+  "2026-12-10": {
+   "total": "<1%",
+   "Routines": "<1%",
+   "Chats with the user": "<1%"
+  },
+  "2026-12-11": {
+   "total": "2%",
+   "Chats with the user": "2%",
+   "Routines": "<1%",
+   "Bot-to-Bot": "<1%"
+  },
+  "2026-12-12": {
+   "total": "2%",
+   "Chats with the user": "2%",
+   "Routines": "<1%"
+  },
+  "2026-12-13": {
+   "total": "7%",
+   "Chats with the user": "7%",
+   "Routines": "<1%"
+  },
+  "2026-12-14": {
+   "total": "6%",
+   "Chats with the user": "5%",
+   "Routines": "1%",
+   "Bot-to-Bot": "<1%"
+  },
+  "2026-12-15": {
+   "total": "7%",
+   "Chats with the user": "6%",
+   "Routines": "1%",
+   "Bot-to-Bot": "<1%"
+  },
+  "2026-12-16": {
+   "total": "7%",
+   "Chats with the user": "6%",
+   "Routines": "1%"
+  },
+  "2026-12-17": {
+   "total": "3%",
+   "Chats with the user": "2%",
+   "Routines": "1%"
+  },
+  "2026-12-18": {
+   "total": "1%",
+   "Routines": "1%",
+   "Chats with the user": "<1%"
+  },
+  "2026-12-19": {
+   "total": "4%",
+   "Chats with the user": "3%",
+   "Routines": "1%"
+  },
+  "2026-12-20": {
+   "total": "<1%",
+   "Chats with the user": "<1%",
+   "Routines": "<1%"
+  },
+  "2026-12-21": {
+   "total": "2%",
+   "Chats with the user": "2%"
+  },
+  "2026-12-22": {
+   "total": "6%",
+   "Chats with the user": "6%",
+   "Routines": "<1%"
+  },
+  "2026-12-23": {
+   "total": "3%",
+   "Chats with the user": "3%",
+   "Routines": "<1%",
+   "Bot-to-Bot": "<1%"
+  },
+  "2026-12-24": {
+   "total": "<1%",
+   "Routines": "<1%",
+   "Chats with the user": "<1%"
+  },
+  "2026-12-25": {
+   "total": "<1%",
+   "Routines": "<1%",
+   "Chats with the user": "<1%"
+  },
+  "2026-12-26": {
+   "total": "5%",
+   "Chats with the user": "5%",
+   "Routines": "<1%"
+  },
+  "2026-12-27": {
+   "total": "10%",
+   "Chats with the user": "10%",
+   "Routines": "<1%",
+   "Bot-to-Bot": "<1%"
+  },
+  "2026-12-28": {
+   "total": "3%",
+   "Chats with the user": "3%",
+   "Routines": "<1%"
+  }
+ },
  "this_week_by_routine": [
   [
    "usage data refresh",
    "1%",
    "about 1 run a week"
+  ],
+  [
+   "repo health check",
+   "<1%",
+   "about 7 runs a week"
   ],
   [
    "not from a routine",

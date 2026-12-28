@@ -1,0 +1,632 @@
+{
+ "snapshot_et": "2026-12-28T08:37:00-05:00",
+ "source": "CheckSubscriptionUsage (no args; bot x activity, bot x routine, and day x activity for last_30_days; bot, activity, and routine for this_week). Shares of all Grok Bot usage; routine names generalized. Activity label Bot is stored as Bot-to-Bot to match earlier snapshots.",
+ "plan": "Super",
+ "weekly_limit_percent_used_all_apps": 8.7,
+ "weekly_limit_percent_used_by_grok_bot": 6.3,
+ "weekly_limit_note": "limit is shared with the other apps on the plan; Grok Bot used 6.3 of the 8.7 points used",
+ "weekly_limit_resets_et": "2027-01-03T19:31:00-05:00",
+ "additional_credits_left_usd": 0,
+ "last_30_days": {
+  "window_utc": "2026-11-28/2026-12-28",
+  "by_bot_activity": {
+   "Mechatronics": {
+    "total": "46%",
+    "Chats with the user": "42%",
+    "Routines": "3%",
+    "Bot-to-Bot": "1%"
+   },
+   "Top G": {
+    "total": "14%",
+    "Chats with the user": "12%",
+    "Routines": "2%",
+    "Bot-to-Bot": "<1%"
+   },
+   "4chan": {
+    "total": "9%",
+    "Chats with the user": "8%",
+    "Bot-to-Bot": "1%",
+    "Routines": "<1%"
+   },
+   "Builder bot": {
+    "total": "7%",
+    "Chats with the user": "7%",
+    "Routines": "<1%",
+    "Bot-to-Bot": "<1%"
+   },
+   "Creator bot": {
+    "total": "5%",
+    "Chats with the user": "5%",
+    "Routines": "<1%",
+    "Bot-to-Bot": "<1%"
+   },
+   "Travel Agent": {
+    "total": "4%",
+    "Chats with the user": "3%",
+    "Routines": "1%",
+    "Bot-to-Bot": "<1%"
+   },
+   "The Wolf": {
+    "total": "4%",
+    "Chats with the user": "2%",
+    "Bot-to-Bot": "1%",
+    "Routines": "1%"
+   },
+   "Home improvement bot": {
+    "total": "2%",
+    "Chats with the user": "2%",
+    "Routines": "<1%",
+    "Bot-to-Bot": "<1%"
+   },
+   "Starlinker": {
+    "total": "2%",
+    "Chats with the user": "1%",
+    "Routines": "1%",
+    "Bot-to-Bot": "<1%"
+   },
+   "206 Tracker": {
+    "total": "2%",
+    "Routines": "1%",
+    "Chats with the user": "1%",
+    "Bot-to-Bot": "<1%"
+   },
+   "Santa": {
+    "total": "2%",
+    "Chats with the user": "2%",
+    "Routines": "<1%",
+    "Bot-to-Bot": "<1%"
+   },
+   "JAWS LUVR": {
+    "total": "2%",
+    "Chats with the user": "2%",
+    "Bot-to-Bot": "<1%",
+    "Routines": "<1%"
+   },
+   "Basketballer": {
+    "total": "1%",
+    "Routines": "1%",
+    "Bot-to-Bot": "<1%",
+    "Chats with the user": "<1%"
+   },
+   "Hey Doc": {
+    "total": "<1%",
+    "Chats with the user": "<1%",
+    "Routines": "<1%"
+   },
+   "Deleted bots, group chats and other people's bots": {
+    "total": "<1%",
+    "Chats with the user": "<1%"
+   }
+  },
+  "by_bot_routine": [
+   [
+    "Mechatronics",
+    "Deleted routines",
+    "1%",
+    ""
+   ],
+   [
+    "Mechatronics",
+    "other routine",
+    "1%",
+    "about 7 runs a week"
+   ],
+   [
+    "Mechatronics",
+    "mechatronics project digest",
+    "1%",
+    "about 1 run a week"
+   ],
+   [
+    "Mechatronics",
+    "other routine",
+    "<1%",
+    "paused"
+   ],
+   [
+    "Mechatronics",
+    "tool news watch",
+    "<1%",
+    "paused"
+   ],
+   [
+    "Mechatronics",
+    "Not from a routine",
+    "43%",
+    ""
+   ],
+   [
+    "Top G",
+    "other routine",
+    "1%",
+    "paused"
+   ],
+   [
+    "Top G",
+    "other routine",
+    "<1%",
+    "about 7 runs a week"
+   ],
+   [
+    "Top G",
+    "bot improvement loop",
+    "<1%",
+    ""
+   ],
+   [
+    "Top G",
+    "agent review and cleanup",
+    "<1%",
+    "about 1 run a week"
+   ],
+   [
+    "Top G",
+    "agent review and cleanup",
+    "<1%",
+    "paused"
+   ],
+   [
+    "Top G",
+    "tool news watch",
+    "<1%",
+    "paused"
+   ],
+   [
+    "Top G",
+    "repo health check",
+    "<1%",
+    "paused"
+   ],
+   [
+    "Top G",
+    "Deleted routines",
+    "<1%",
+    ""
+   ],
+   [
+    "Top G",
+    "other routine",
+    "<1%",
+    "about 1 run a week"
+   ],
+   [
+    "Top G",
+    "monthly style review",
+    "<1%",
+    "less than one run a week"
+   ],
+   [
+    "Top G",
+    "Not from a routine",
+    "13%",
+    ""
+   ],
+   [
+    "4chan",
+    "usage data refresh",
+    "<1%",
+    "about 1 run a week"
+   ],
+   [
+    "4chan",
+    "other routine",
+    "<1%",
+    "less than one run a week"
+   ],
+   [
+    "4chan",
+    "Deleted routines",
+    "<1%",
+    ""
+   ],
+   [
+    "4chan",
+    "other routine",
+    "<1%",
+    "paused"
+   ],
+   [
+    "4chan",
+    "Not from a routine",
+    "9%",
+    ""
+   ],
+   [
+    "Builder bot",
+    "other routine",
+    "<1%",
+    "paused"
+   ],
+   [
+    "Builder bot",
+    "Not from a routine",
+    "7%",
+    ""
+   ],
+   [
+    "Creator bot",
+    "other routine",
+    "<1%",
+    "paused"
+   ],
+   [
+    "Creator bot",
+    "repo health check",
+    "<1%",
+    "about 7 runs a week"
+   ],
+   [
+    "Creator bot",
+    "Not from a routine",
+    "5%",
+    ""
+   ],
+   [
+    "Travel Agent",
+    "other routine",
+    "<1%",
+    "paused"
+   ],
+   [
+    "Travel Agent",
+    "local news watch",
+    "<1%",
+    "about 1 run a week"
+   ],
+   [
+    "Travel Agent",
+    "other routine",
+    "<1%",
+    "runs when what it watches for happens"
+   ],
+   [
+    "Travel Agent",
+    "Not from a routine",
+    "4%",
+    ""
+   ],
+   [
+    "The Wolf",
+    "strategy lab morning brief",
+    "1%",
+    "about 7 runs a week"
+   ],
+   [
+    "The Wolf",
+    "Deleted routines",
+    "<1%",
+    ""
+   ],
+   [
+    "The Wolf",
+    "other routine",
+    "<1%",
+    "about 7 runs a week"
+   ],
+   [
+    "The Wolf",
+    "strategy lab nightly report",
+    "<1%",
+    "about 7 runs a week"
+   ],
+   [
+    "The Wolf",
+    "strategy lab health check",
+    "<1%",
+    "paused"
+   ],
+   [
+    "The Wolf",
+    "Not from a routine",
+    "3%",
+    ""
+   ],
+   [
+    "Home improvement bot",
+    "Deleted routines",
+    "<1%",
+    ""
+   ],
+   [
+    "Home improvement bot",
+    "other routine",
+    "<1%",
+    "less than one run a week"
+   ],
+   [
+    "Home improvement bot",
+    "Not from a routine",
+    "2%",
+    ""
+   ],
+   [
+    "Starlinker",
+    "Starlink morning briefing",
+    "<1%",
+    "about 7 runs a week"
+   ],
+   [
+    "Starlinker",
+    "other routine",
+    "<1%",
+    "paused"
+   ],
+   [
+    "Starlinker",
+    "Not from a routine",
+    "2%",
+    ""
+   ],
+   [
+    "206 Tracker",
+    "regional stats morning drop",
+    "1%",
+    "about 7 runs a week"
+   ],
+   [
+    "206 Tracker",
+    "Not from a routine",
+    "1%",
+    ""
+   ],
+   [
+    "Santa",
+    "gift ideas digest",
+    "<1%",
+    "about 1 run a week"
+   ],
+   [
+    "Santa",
+    "gift ideas digest",
+    "<1%",
+    "paused"
+   ],
+   [
+    "Santa",
+    "other routine",
+    "<1%",
+    "about 1 run a week"
+   ],
+   [
+    "Santa",
+    "Not from a routine",
+    "2%",
+    ""
+   ],
+   [
+    "JAWS LUVR",
+    "puzzle email digest",
+    "<1%",
+    "about 1 run a week"
+   ],
+   [
+    "JAWS LUVR",
+    "Not from a routine",
+    "2%",
+    ""
+   ],
+   [
+    "Basketballer",
+    "sports daily briefing",
+    "1%",
+    "about 7 runs a week"
+   ],
+   [
+    "Basketballer",
+    "Not from a routine",
+    "<1%",
+    ""
+   ],
+   [
+    "Hey Doc",
+    "other routine",
+    "<1%",
+    "paused"
+   ],
+   [
+    "Hey Doc",
+    "Not from a routine",
+    "<1%",
+    ""
+   ]
+  ],
+  "by_day_activity_utc": {
+   "2026-11-28": {
+    "total": "3%",
+    "Bot-to-Bot": "2%",
+    "Chats with the user": "1%",
+    "Routines": "<1%"
+   },
+   "2026-11-30": {
+    "total": "3%",
+    "Chats with the user": "3%",
+    "Bot-to-Bot": "<1%",
+    "Routines": "<1%"
+   },
+   "2026-12-01": {
+    "total": "1%",
+    "Routines": "1%",
+    "Chats with the user": "<1%",
+    "Bot-to-Bot": "<1%"
+   },
+   "2026-12-02": {
+    "total": "<1%",
+    "Routines": "<1%",
+    "Chats with the user": "<1%"
+   },
+   "2026-12-03": {
+    "total": "<1%",
+    "Chats with the user": "<1%",
+    "Routines": "<1%"
+   },
+   "2026-12-04": {
+    "total": "<1%",
+    "Chats with the user": "<1%",
+    "Routines": "<1%"
+   },
+   "2026-12-05": {
+    "total": "15%",
+    "Chats with the user": "15%",
+    "Bot-to-Bot": "<1%",
+    "Routines": "<1%"
+   },
+   "2026-12-06": {
+    "total": "1%",
+    "Chats with the user": "1%",
+    "Routines": "<1%"
+   },
+   "2026-12-07": {
+    "total": "1%",
+    "Routines": "1%",
+    "Bot-to-Bot": "<1%",
+    "Chats with the user": "<1%"
+   },
+   "2026-12-08": {
+    "total": "4%",
+    "Chats with the user": "4%",
+    "Routines": "<1%"
+   },
+   "2026-12-09": {
+    "total": "4%",
+    "Chats with the user": "4%",
+    "Routines": "<1%"
+   },
+   "2026-12-10": {
+    "total": "<1%",
+    "Routines": "<1%",
+    "Chats with the user": "<1%"
+   },
+   "2026-12-11": {
+    "total": "2%",
+    "Chats with the user": "2%",
+    "Routines": "<1%",
+    "Bot-to-Bot": "<1%"
+   },
+   "2026-12-12": {
+    "total": "2%",
+    "Chats with the user": "2%",
+    "Routines": "<1%"
+   },
+   "2026-12-13": {
+    "total": "7%",
+    "Chats with the user": "7%",
+    "Routines": "<1%"
+   },
+   "2026-12-14": {
+    "total": "6%",
+    "Chats with the user": "5%",
+    "Routines": "1%",
+    "Bot-to-Bot": "<1%"
+   },
+   "2026-12-15": {
+    "total": "7%",
+    "Chats with the user": "6%",
+    "Routines": "1%",
+    "Bot-to-Bot": "<1%"
+   },
+   "2026-12-16": {
+    "total": "7%",
+    "Chats with the user": "6%",
+    "Routines": "1%"
+   },
+   "2026-12-17": {
+    "total": "3%",
+    "Chats with the user": "2%",
+    "Routines": "1%"
+   },
+   "2026-12-18": {
+    "total": "1%",
+    "Routines": "1%",
+    "Chats with the user": "<1%"
+   },
+   "2026-12-19": {
+    "total": "4%",
+    "Chats with the user": "3%",
+    "Routines": "1%"
+   },
+   "2026-12-20": {
+    "total": "<1%",
+    "Chats with the user": "<1%",
+    "Routines": "<1%"
+   },
+   "2026-12-21": {
+    "total": "2%",
+    "Chats with the user": "2%"
+   },
+   "2026-12-22": {
+    "total": "6%",
+    "Chats with the user": "6%",
+    "Routines": "<1%"
+   },
+   "2026-12-23": {
+    "total": "3%",
+    "Chats with the user": "3%",
+    "Routines": "<1%",
+    "Bot-to-Bot": "<1%"
+   },
+   "2026-12-24": {
+    "total": "<1%",
+    "Routines": "<1%",
+    "Chats with the user": "<1%"
+   },
+   "2026-12-25": {
+    "total": "<1%",
+    "Routines": "<1%",
+    "Chats with the user": "<1%"
+   },
+   "2026-12-26": {
+    "total": "5%",
+    "Chats with the user": "5%",
+    "Routines": "<1%"
+   },
+   "2026-12-27": {
+    "total": "10%",
+    "Chats with the user": "10%",
+    "Routines": "<1%",
+    "Bot-to-Bot": "<1%"
+   },
+   "2026-12-28": {
+    "total": "3%",
+    "Chats with the user": "3%",
+    "Routines": "<1%"
+   }
+  }
+ },
+ "this_week": {
+  "window_utc": "2026-12-28/2026-12-28",
+  "by_bot": {
+   "Top G": "90%",
+   "Home improvement bot": "7%",
+   "Travel Agent": "1%",
+   "4chan": "1%",
+   "Creator bot": "1%",
+   "Mechatronics": "<1%",
+   "Deleted bots, group chats and other people's bots": "<1%"
+  },
+  "by_activity": {
+   "Chats with the user": "99%",
+   "Routines": "1%"
+  },
+  "by_routine": [
+   [
+    "usage data refresh",
+    "1%",
+    "about 1 run a week"
+   ],
+   [
+    "repo health check",
+    "<1%",
+    "about 7 runs a week"
+   ],
+   [
+    "not from a routine",
+    "99%",
+    ""
+   ]
+  ]
+ },
+ "previous_snapshot": {
+  "snapshot_et": "2026-12-14T08:37:00-05:00",
+  "weekly_limit_percent_used_all_apps": 9.6
+ }
+}
